@@ -226,7 +226,7 @@
             "M13 p14 installation"
           ],
           "result": {
-            "ru": "Зафиксированы Ubuntu 24.04 ARM64, компилятор, RMW и версии Jazzy/Harmonic; готовые talker/listener, RViz, сцена тележки и сцена датчика имеют результат PASS/HOLD. Четыре часа — применение знакомых Linux/Git и готовых команд установки, без повторного вводного курса; ознакомление с планом 2 января проводится отдельно.",
+            "ru": "Зафиксированы Ubuntu 24.04 ARM64, компилятор, RMW и версии Jazzy/Harmonic; готовые talker/listener, RViz, сцена тележки и сцена датчика для них предусмотрено решение PASS/HOLD. Четыре часа — применение знакомых Linux/Git и готовых команд установки, без повторного вводного курса; ознакомление с планом 2 января проводится отдельно.",
             "en": "Record Ubuntu 24.04 ARM64, compiler, RMW and Jazzy/Harmonic versions; supplied talker/listener, RViz, cart and sensor scenes have PASS/HOLD results. Four hours apply existing Linux/Git skills and installation commands; 2 January orientation is separate."
           },
           "refs": [
@@ -10848,7 +10848,7 @@
             "M16 C-space/MoveIt task"
           ],
           "result": {
-            "ru": "Используются готовые URDF/SRDF/IK из A1, система координат инструмента и реальные ограничения суставов; модель повторно не создаётся.",
+            "ru": "Используются готовые URDF/SRDF/IK из A1, система координат инструмента и реальные ограничения суставов; модель заново не создаётся.",
             "en": "Use A1 URDF/SRDF/IK, tool frame and actual joint limits; do not create the model again."
           },
           "refs": [
@@ -13575,7 +13575,7 @@
       "tasks": [
         {
           "title": {
-            "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность трёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не являются блокерами.",
+            "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность трёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не блокируют выпуск.",
             "en": "Review core requirements, reproducibility and completeness of all three devices. An unmet criterion means HOLD and reforecast; further-development topics are not blockers."
           },
           "learn": 0,

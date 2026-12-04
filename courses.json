@@ -413,7 +413,7 @@
       "purchase_verified": true,
       "tier": "selected",
       "watch": {
-        "ru": "Tensors, обучение/валидация, classification, свои datasets, CNN и transfer learning.",
+        "ru": "Тензоры, обучение и валидация, классификация, собственные наборы данных, CNN и перенос обучения.",
         "en": "Tensors, training/validation, classification, custom datasets, CNNs and transfer learning."
       },
       "limitations": {
@@ -483,7 +483,7 @@
         "en": "Actor–critic, DDPG, TD3 and SAC with PyTorch."
       },
       "limitations": {
-        "ru": "Дополнение после M18. Старые Gym-зависимости; покрытие PPO, BC/DAgger и sim-to-real этим курсом не подтверждено.",
+        "ru": "Дополнение после M18. Зависимости Gym устарели; этот курс не подтверждает покрытие PPO, BC/DAgger и перенос обучения из симуляции на робота.",
         "en": "Supplement after M18. Older Gym dependencies; PPO, BC/DAgger and sim-to-real coverage is not established."
       }
     },
@@ -701,7 +701,7 @@
       ],
       "status": "strong",
       "note": {
-        "ru": "Основной — ros2_control; model повторно для TF/URDF. Сопоставить модель, реальные единицы и запись стендовых данных.",
+        "ru": "Основной — ros2_control; модель заново используется для TF/URDF. Сопоставить модель, реальные единицы и запись стендовых данных.",
         "en": "Use ros2_control as primary; revisit TF/URDF. Reconcile the model, physical units and recorded bench data."
       },
       "title": {

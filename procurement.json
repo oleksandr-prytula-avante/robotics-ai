@@ -8483,7 +8483,7 @@
       "url": null,
       "seller": null,
       "quantity_text": {
-        "ru": "0 по основному плану. Собрать и проверить 1 узел; только после PASS платы — до 3 одинаковых узлов. Размер партии голых плат уточнить при заказе.",
+        "ru": "В основном плане — 0 ч. Собрать и проверить 1 узел; только после успешной приёмки платы — до 3 одинаковых узлов. Размер партии голых плат уточнить при заказе.",
         "en": "0 in the core plan. Assemble and validate 1 node; only after PCB PASS expand to at most 3 identical nodes. Confirm the bare-board batch size when ordering."
       },
       "status_label": {
@@ -8491,7 +8491,7 @@
         "en": "Planning only: supplier, BOM and quote are not selected. Purchase is optional."
       },
       "classification_label": {
-        "ru": "Факультативно · после T04 PASS",
+        "ru": "Необязательно · после PASS T04",
         "en": "Optional · after T04 PASS"
       },
       "compatibility": {
