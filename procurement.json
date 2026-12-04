@@ -118,10 +118,6 @@
     {
       "id": "wb-eye-protection",
       "quantity": 1
-    },
-    {
-      "id": "wb-workplace",
-      "quantity": 1
     }
   ],
   "items": [
@@ -4291,18 +4287,18 @@
     {
       "id": "wb-workplace",
       "title": {
-        "ru": "Рабочий стол и освещение",
-        "en": "Workbench and task lighting"
+        "ru": "Рабочее освещение",
+        "en": "Task lighting"
       },
       "group": "bench",
       "stage": "M04",
-      "price": 7949.0,
+      "price": 1499.0,
       "currency": "UAH",
       "url": null,
       "seller": null,
       "quantity_text": {
-        "ru": "1 устойчивый стол + 1 регулируемый светильник, если их нет.",
-        "en": "1 stable desk + 1 adjustable lamp if absent."
+        "ru": "1 регулируемый светильник, если подходящего нет.",
+        "en": "1 adjustable lamp if a suitable one is not already available."
       },
       "status_label": {
         "ru": "Подобраны конкретные товары; наличие и доставка указаны для каждого компонента.",
@@ -4313,7 +4309,7 @@
         "en": "Conditional purchase"
       },
       "compatibility": {
-        "ru": "Негорючая рабочая зона для пайки, место под приборы и закреплённый стенд. Светильник должен равномерно освещать плату без бликов.",
+        "ru": "Светильник должен равномерно освещать плату без бликов.",
         "en": "Provide a non-combustible soldering area and space for instruments and a secured rig. Light the board evenly without glare."
       },
       "notes": {
@@ -4330,34 +4326,6 @@
       "added_on": "2026-09-25",
       "market": {
         "components": [
-          {
-            "name": {
-              "ru": "Рабочий стол Stw 321, 1200 × 600 × 850 мм",
-              "en": "Stw 321 workbench, 1200 × 600 × 850 mm"
-            },
-            "url": "https://litpolmebel.uaprom.net/ua/p2357001381-stol-dlya-masterskoj.html",
-            "seller": "Литпол-Україна",
-            "unit_price": 6450.0,
-            "currency": "UAH",
-            "quantity": 1,
-            "unit": "piece",
-            "availability": {
-              "ru": "В наличии по основному предложению продавца при проверке 25.09.2026; остаток подтвердить при заказе.",
-              "en": "In stock in the seller’s primary offer checked on 2026-09-25; confirm remaining stock when ordering."
-            },
-            "checked_on": "2026-09-25",
-            "shipping_to_ukraine": {
-              "ru": "Доставка по Украине Новой почтой; тариф доставки отдельно.",
-              "en": "Nova Poshta delivery within Ukraine; shipping charged separately."
-            },
-            "evidence_note": {
-              "ru": "Цена проверена прямым запросом к карточке продавца 25.09.2026: основное предложение товара, не рекомендации на странице.",
-              "en": "Price checked by a direct request to the seller product page on 2026-09-25: the primary product offer, not related-product recommendations."
-            },
-            "sources": [
-              "https://litpolmebel.uaprom.net/ua/p2357001381-stol-dlya-masterskoj.html"
-            ]
-          },
           {
             "name": {
               "ru": "Настольная лампа VIDEX VL-TF22W, 18 Вт, 900 лм",
@@ -4388,15 +4356,15 @@
           }
         ],
         "scope": {
-          "ru": "Стол и регулируемая лампа, только если подходящего рабочего места ещё нет; всего 7949 грн без доставки.",
-          "en": "Workbench and adjustable lamp only if a suitable workspace is not already available; UAH 7,949 excluding shipping."
+        "ru": "Регулируемая лампа, только если подходящей ещё нет; 1499 грн без доставки.",
+        "en": "Adjustable lamp only if a suitable one is not already available; UAH 1,499 excluding shipping."
         },
         "notes": {
-          "ru": "Существующий устойчивый стол и подходящую лампу можно использовать бесплатно. Перед покупкой проверить габариты и удобство высоты 850 мм; на металлическую столешницу положить коврик из wb-mat-holder. Доставка стола рассчитывается как крупный груз.",
-          "en": "Reuse an existing stable desk and suitable lamp at no cost. Check dimensions and comfort at 850 mm height; cover the metal top with the wb-mat-holder mat. Bench freight is bulky-item shipping."
+        "ru": "Существующий стол использовать повторно. Покупать нужно только подходящий регулируемый светильник, если его нет.",
+        "en": "Use the existing work surface. Purchase only a suitable adjustable lamp if one is not already available."
         },
         "totals": {
-          "UAH": 7949.0
+          "UAH": 1499.0
         }
       }
     },
@@ -9131,7 +9099,7 @@
     }
   ],
   "baseline_hours_unchanged": 2591.6666666666665,
-  "first_basket_subtotal_uah": 23840.5,
+  "first_basket_subtotal_uah": 15891.5,
   "updated_on": "2026-10-04",
   "first_basket_unpriced_rows": 0,
   "budget_note": {

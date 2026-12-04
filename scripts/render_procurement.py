@@ -153,7 +153,7 @@ def first_basket(data):
     out += '</tbody></table></div><div class="note">'
     full = money(data['first_basket_subtotal_uah'],'UAH')
     essential = money(data['first_basket_without_workplace_uah'],'UAH')
-    out += span(bi(f'Указанные комплекты: {full}. Без условной покупки стола и светильника: {essential}. Доставка не включена. У каждой составной строки ниже есть перечень товаров, количества и цены; повторно используемые материалы не прибавляются второй раз.',f'Listed bundles: {full}. Without the conditional desk and lamp purchase: {essential}. Shipping excluded. Each bundle below has product links, quantities and prices; reused materials are not charged twice.'))
+    out += span(bi(f'Указанные комплекты: {full}. Без необязательного рабочего освещения: {essential}. Доставка не включена. У каждой составной строки ниже есть перечень товаров, количества и цены; повторно используемые материалы не прибавляются второй раз.',f'Listed bundles: {full}. Without optional task lighting: {essential}. Shipping excluded. Each bundle below has product links, quantities and prices; reused materials are not charged twice.'))
     return out + '</div></section>'
 
 def subsystem_budget(data):
