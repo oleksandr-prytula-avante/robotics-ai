@@ -1227,7 +1227,7 @@
             "M13 p14 installation"
           ],
           "result": {
-            "ru": "Зафиксированы Ubuntu 24.04 ARM64, компилятор, RMW и версии Jazzy/Harmonic; готовые talker/listener, RViz, сцена тележки и сцена датчика для них предусмотрено решение PASS/HOLD. Четыре часа — применение знакомых Linux/Git и готовых команд установки, без повторного вводного курса; ознакомление с планом 2 января проводится отдельно.",
+            "ru": "Зафиксированы Ubuntu 24.04 ARM64, компилятор, RMW и версии Jazzy/Harmonic; готовые talker/listener, RViz, сцена тележки и сцена датчика имеют результат PASS/HOLD. Четыре часа — применение знакомых Linux/Git и готовых команд установки, без повторного вводного курса; ознакомление с планом 2 января проводится отдельно.",
             "en": "Record Ubuntu 24.04 ARM64, compiler, RMW and Jazzy/Harmonic versions; supplied talker/listener, RViz, cart and sensor scenes have PASS/HOLD results. Four hours apply existing Linux/Git skills and installation commands; 2 January orientation is separate."
           },
           "refs": [
@@ -10936,8 +10936,8 @@
       "schema_version": 1,
       "status": "independent_hardware_core_audit_v4",
       "profile": {
-        "ru": "10 лет опыта с Python/TypeScript, основы C++/Rust; CAD, электроника и механика — новые области. 50 ч/неделю, обязательная программа до 31.12.2027; отложенные материалы сохранены для дальнейшего изучения.",
-        "en": "Ten years Python/TypeScript, basic C++/Rust; CAD, electronics and mechanics are new.50 h/week, core targeted by 2027-12-31; further development retains deferred material."
+        "ru": "10 лет опыта с Python/TypeScript, основы C++/Rust; CAD, электроника и механика — новые области. 40 ч/неделю, обязательная программа до 31.03.2028; отложенные материалы сохранены для дальнейшего изучения.",
+        "en": "Ten years Python/TypeScript, basic C++/Rust; CAD, electronics and mechanics are new.40 h/week, core targeted by 2028-03-31; further development retains deferred material."
       },
       "summary": {
         "ru": "Аппаратное ядро 1 610 ч: общая физическая база 465 ч и реальные проектные блоки 1 145 ч. Из прежних 1 655 ч ровно 45 ч модельной/теоретической широты переносятся в развитие; сборка и физическая приёмка не сокращаются.",
@@ -15128,8 +15128,8 @@
         ]
       },
       "estimate_limits": {
-        "ru": "Это проверка объёма работ и часов, а не гарантия срока. Для завершения обязательной программы до 31.12.2027 нужны общий календарный расчёт, доступные комплектующие и прохождение контрольных проверок. Если нагруженные узлы или питание не проходят испытания, следует использовать резерв либо пересчитать срок, сохранив все проверки.",
-        "en": "This audits scope and hours, not a guaranteed date. Core by 2027-12-31 requires complete calendar scheduling, component availability and passed gates. Failed loaded assemblies or power systems require central reserve or reforecasting, not shortened tests."
+        "ru": "Это проверка объёма работ и часов, а не гарантия срока. Для завершения обязательной программы до 31.03.2028 нужны общий календарный расчёт, доступные комплектующие и прохождение контрольных проверок. Если нагруженные узлы или питание не проходят испытания, следует использовать резерв либо пересчитать срок, сохранив все проверки.",
+        "en": "This audits scope and hours, not a guaranteed date. Core by 2028-03-31 requires complete calendar scheduling, component availability and passed gates. Failed loaded assemblies or power systems require central reserve or reforecasting, not shortened tests."
       },
       "source_files": [
         "work/reestimate_hardware.json",

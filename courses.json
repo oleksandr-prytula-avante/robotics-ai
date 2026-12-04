@@ -731,8 +731,8 @@
       ],
       "status": "partial",
       "note": {
-        "ru": "Повторить дискретизацию и шум. Практический алгоритм — x-io Fusion. Из Advanced Kalman взять только модель состояния, прогноз и коррекцию после разбора наблюдаемости; расширенный курс оставить для D_STATE.",
-        "en": "Review sampling and noise. Use x-io Fusion for the working algorithm. Use only state description, prediction and correction from Advanced Kalman after observability; defer deeper study to D_STATE."
+        "ru": "Основной фильтр — Fusion без магнитометра; Kalman — один ручной шаг для понимания, не вторая реализация. Источники, единицы и проверка — рядом с заданием.",
+        "en": "Use no-magnetometer Fusion; one hand-worked Kalman step explains estimation without a second implementation. Task-linked sources, units and checks are provided."
       },
       "title": {
         "ru": "Практическая IMU-фильтрация и наблюдаемость",
@@ -808,8 +808,8 @@
       ],
       "status": "gap",
       "note": {
-        "ru": "ROS/Gazebo — опора для симуляции. Локальные площадки, достижимость, опорную устойчивость и зазор проверить по маршруту M19-D. Для картирования и последовательности шагов использовать отдельный маршрут Terrain Traversability / Footstep Planning.",
-        "en": "Use ROS/Gazebo for simulation. Work through M19-D for local patches, reachability, stance stability and clearance. Follow the separate Terrain Traversability / Footstep Planning route for mapping and step sequences."
+        "ru": "Походки — статья OpenSHC и собственные фазовые диаграммы; контакт — Tedrake; плоская QP — Boyd/CVXPY. ROS-курс используется для инструментов.",
+        "en": "Use OpenSHC/custom phase diagrams for gait, Tedrake for contact and Boyd/CVXPY for planar QP; ROS courses supply tooling."
       },
       "title": {
         "ru": "Медленная походка, контакты и устойчивость в симуляции",
@@ -1056,8 +1056,8 @@
         "en": "This is contingency/free capacity, not a teaching topic. Select a course only for an identified gap; leave the reserve unallocated."
       },
       "title": {
-        "ru": "Запас на задержки и переделки до конца 2027",
-        "en": "Buffer for delays and rework through 2027"
+        "ru": "Запас на задержки и переделки до конца 2028",
+        "en": "Buffer for delays and rework through 2028"
       }
     }
   },

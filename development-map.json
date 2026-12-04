@@ -461,8 +461,8 @@
       },
       "not_in_core_total": true,
       "estimation_note": {
-        "ru": "Дополнительные 65–105 ч не входят в основную программу и календарь до 31.12.2027; свободных часов в нём нет. Старый объём BC/DAgger расширен на ACT. При выборе этого трека пересчитать сроки. Полная двухрукая ALOHA не является обязательной покупкой.",
-        "en": "The additional 65–105 h are outside the core programme and calendar through 31 December 2027, which has no unallocated hours. ACT extends the previous BC/DAgger scope. Reforecast dates when selecting this track. A complete bimanual ALOHA is not a required purchase."
+        "ru": "Дополнительные 65–105 ч не входят в основную программу и календарь до 31.03.2028; свободных часов в нём нет. Старый объём BC/DAgger расширен на ACT. При выборе этого трека пересчитать сроки. Полная двухрукая ALOHA не является обязательной покупкой.",
+        "en": "The additional 65–105 h are outside the core programme and calendar through 31 March 2028, which has no unallocated hours. ACT extends the previous BC/DAgger scope. Reforecast dates when selecting this track. A complete bimanual ALOHA is not a required purchase."
       },
       "resources": [
         "il-aloha-act",

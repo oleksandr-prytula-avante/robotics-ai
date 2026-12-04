@@ -9,10 +9,10 @@
   "pre_compression_reference": "156da32:estimate.json",
   "base_hours": 2591.6666666666665,
   "base_minutes": 155500,
-  "capacity_hours": 2591.6666666666665,
+  "capacity_hours": 2593.3333333333335,
   "calendar_adjustment": {
     "removed_minutes": 500,
-    "scope": "M01 familiar environment/Python/replay and M24 release organization; learning and physical trials retained"
+    "scope": "Historical comparison only: M01 familiar environment/Python/replay and M24 release organization; active calendar is 40 h/week and learning/physical trials are retained"
   },
   "category_hours": {
     "learn": 701,
@@ -39,8 +39,8 @@
         "verify": 1
       },
       "hours": 4,
-      "reason": "Готовые команды установки и smoke-тесты; знакомые Linux/Git и среда. В 2027 году подготовка и сверка сокращены на 2 ч, новый C++ не затронут.",
-      "reason_en": "Ready-made installation commands and smoke tests use a familiar Linux/Git environment. The 2027 revision cuts setup and checking by two hours and preserves time for new C++ material.",
+      "reason": "Готовые команды установки и smoke-тесты; знакомые Linux/Git и среда. В текущем календаре подготовка и сверка сокращены на 2 ч, новый C++ не затронут.",
+      "reason_en": "Ready-made installation commands and smoke tests use a familiar Linux/Git environment. The active calendar cuts setup and checking by two hours and preserves time for new C++ material.",
       "previous_stage_rationale": {
         "ru": "40 ч получены отбором работ: знакомый Python применяется сразу, а владение ресурсами в C++, физические единицы и настройка среды изучаются отдельно. Обработка потоков данных продолжается в рабочей прошивке. Вводная задача на 14 ч не означает освоения C++: практика продолжается в коде микроконтроллера, адаптере S2 и общем HIL-коде. При выявлении пробелов нужно использовать резерв и пересчитать прогноз.",
         "en": "The 40 h follow selected work: familiar Python is used directly; new C++ boundaries, physical units and environment work remain. Streaming mechanisms continue in real firmware instead of forming a second teaching product. The 14 h introductory C++ task does not establish language proficiency: practice continues in the MCU, S2 adapter and shared HIL code; use contingency and reforecast if gaps appear."

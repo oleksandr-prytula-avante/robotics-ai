@@ -17,7 +17,7 @@ REVIEWED_ON = '2026-11-11'
 # reused infrastructure and reviews of evidence already produced by experiments.
 REVIEW = {
     'M01': [
-        ('1/2/1', 'Готовые команды установки и smoke-тесты; знакомые Linux/Git и среда. В 2027 году подготовка и сверка сокращены на 2 ч, новый C++ не затронут.', 'Ready-made installation commands and smoke tests use a familiar Linux/Git environment. The 2027 revision cuts setup and checking by two hours and preserves time for new C++ material.'),
+        ('1/2/1', 'Готовые команды установки и smoke-тесты; знакомые Linux/Git и среда. В текущем календаре подготовка и сверка сокращены на 2 ч, новый C++ не затронут.', 'Ready-made installation commands and smoke tests use a familiar Linux/Git environment. The active calendar cuts setup and checking by two hours and preserves time for new C++ material.'),
         ('6/4/2', 'Шесть часов нового C++ сохранены; один небольшой компонент вместо учебного приложения.', 'Six hours for new C++ material are preserved. The exercise uses one small component in place of a standalone tutorial app.'),
         ('1/0:30/0:30', 'Python/графики знакомы: готовый скрипт и один контроль. Час изучения единиц и контракта сохранён; снят 1 ч знакомой реализации/сверки.', 'Python and plotting are familiar. Use an existing script and one check. One hour for units and the data contract is preserved, and familiar implementation and checking take one hour less.'),
         ('1/0:30/0:30', 'Знакомое воспроизведение записей на готовом формате; снят 1 ч реализации/сверки. Изучение и физические очередь/watchdog M06 сохранены.', 'Replay uses a familiar workflow and an existing format, cutting one hour of implementation and checking. Learning and the physical queue and watchdog work in M06 are preserved.'),
@@ -291,7 +291,7 @@ def main():
         'basis': 'Nominal planning judgments, not measured population means or a guarantee of mastery. Routine debugging included; no blanket rework allowance.',
         'pre_compression_reference': '156da32:estimate.json',
         'base_hours': total, 'base_minutes':total_minutes, 'capacity_hours':as_hours(capacity),
-        'calendar_adjustment':{'removed_minutes':500,'scope':'M01 familiar environment/Python/replay and M24 release organization; learning and physical trials retained'},
+        'calendar_adjustment':{'removed_minutes':500,'scope':'Historical comparison only: M01 familiar environment/Python/replay and M24 release organization; active calendar is 40 h/week and learning/physical trials are retained'},
         'category_hours': {c: as_hours(sum(round(r['after'][c]*60) for r in reviewed)) for c in ('learn', 'build', 'verify')},
         'tasks': reviewed}
     if prior:
@@ -304,10 +304,10 @@ def main():
         f'11.11.2026 · редакция {VERSION} · средняя рабочая оценка для профиля из плана.', '',
         'Профиль: 10 лет Python/TS, основы C++/Rust, ранее изученная высшая математика; механика, CAD и электроника новые.', '',
         f"Проверены все {len(reviewed)} заданий. Всего **{display_hours(total)} ч**: изучение **{display_hours(report['category_hours']['learn'])}**, реализация **{display_hours(report['category_hours']['build'])}**, проверка **{display_hours(report['category_hours']['verify'])}**. Доступно **{display_hours(as_hours(capacity))} ч** с {START:%d.%m.%Y} по {DEADLINE:%d.%m.%Y}. 2 января — ознакомление; учёба с понедельника, 4 января. Время в формате ч:мин.", '',
-        'Для сохранения 50 ч/неделю в 2027 году сняты 8 ч 20 мин со знакомой подготовки среды, Python/записей и оформления общего выпуска. Все 701 ч изучения и физические испытания сохранены.', '',
+        'Календарь рассчитан на 40 ч/неделю: Пн–Сб по 6 ч 40 мин, воскресенье свободно. Все 701 ч изучения и физические испытания сохранены; знакомая подготовка не вычитается из новых тем.', '',
         'Новые темы не сокращаются пропорционально дедлайну: в каждом задании вне M01 часы изучения не ниже редакции до механического сокращения 120 ч. В M01 сокращены знакомые Python/Linux и обработка записей; шесть часов нового C++ сохранены. Часы — инженерная оценка ограниченного прикладного результата, а не измеренная норма полного освоения дисциплины.', '',
         'Обычная отладка входит в реализацию. Отдельный процент на непредсказуемые переделки не добавлен. Число физических опытов, циклов, нагрузок и критерии допуска сохранены. Экономия проверки означает использование общего анализа и уже полученных доказательств, а не пропуск физических испытаний.', '',
-        'Чтение и выбранные уроки входят в изучение. Перерывы, автономная печать и доставка не считаются активными часами. 50 ч в неделю — продуктивная работа Пн–Сб. Календарь остаётся условным по наличию деталей; план не предполагает мгновенной доставки.', '',
+        'Чтение и выбранные уроки входят в изучение. Перерывы, автономная печать и доставка не считаются активными часами. 40 ч в неделю — продуктивная работа Пн–Сб. Календарь остаётся условным по наличию деталей; план не предполагает мгновенной доставки.', '',
         '## Все задания', '',
         '| Задание | Тема | Было | Изучение | Реализация | Проверка | Всего | Обоснование |',
         '|---|---|---:|---:|---:|---:|---:|---|']

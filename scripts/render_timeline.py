@@ -317,6 +317,13 @@ def main():
                 'unallocated_hours': hours(buffer_minutes), 'months': months, 'items': items, 'segments': all_parts}
     estimate.update(calendar_fields)
     estimate.update(reserve_hours=0, hours=hours(capacity_minutes), padding_hours=hours(buffer_minutes))
+    estimate = substitute(estimate, {
+        '50 ч/неделю, обязательная программа до 31.12.2027;': '40 ч/неделю, обязательная программа до 31.03.2028;',
+        '50 h/week, core targeted by 2027-12-31;': '40 h/week, core targeted by 2028-03-31;',
+        'обязательной программы до 31.12.2027': 'обязательной программы до 31.03.2028',
+        'required programme through 31 December 2027': 'required programme through 31 March 2028',
+            'Core by 2027-12-31': 'Core by 2028-03-31',
+    })
     write_json('estimate.json', estimate)
     write_json('schedule.json', schedule)
 
@@ -335,6 +342,21 @@ def main():
             pages[path] = update_homepage(text, schedule, bi, duration, POLICY)
             continue
         # Refresh all shared navigation and stage date spans, preserving source archives.
+        for before, after in {
+            'до конца 2027 года': 'до 31 марта 2028 года',
+            'к концу 2027 года': 'к 31 марта 2028 года',
+            'through the end of 2027': 'through 31 March 2028',
+            'до конца 2027': 'до 31.03.2028',
+            'до 2027': 'до 31.03.2028',
+            'before the end of 2027': 'before 31 March 2028',
+            'through 2027': 'through 31 March 2028',
+            'Почему этот план укладывается в 2027': 'Почему этот план укладывается до марта 2028',
+            'Why this plan fits within 2027': 'Why this plan fits through March 2028',
+        }.items():
+            text = text.replace(before, after)
+        if path.name == 'changes.html':
+            text = text.replace('Календарь и 2 960 ч сохранены.', 'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — 2 591 ч 40 мин до 31.03.2028.')
+            text = text.replace('The calendar and 2,960 h are unchanged.', 'The archived 2,960 h estimate remains for audit; the active calendar is 2,591 h 40 min through 31 March 2028.')
         nav = ''.join(f'<a class="" href="{m["page"]}">{label(m["page"][7:14])}<small>{duration(m["allocated_minutes"])}</small></a>' for m in months)
         text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'month-links', lambda _s, _a: f'<div class="month-links">{nav}</div>')
         if path.name == 'curriculum.html':
@@ -392,7 +414,7 @@ def main():
                 return '<p>'+POLICY+'</p>'
             if ('40–60' in plain or '40–60' in block) and ('85' in plain or '2,960' in plain or '2 960' in plain):
                 return '<p>'+bi('Опциональная плата хвоста не входит в 340 ч хвоста и 2 720 ч обязательной программы. Если добавить 40–60 ч, запас 88 ч 20 мин уменьшится до 48 ч 20 мин — 28 ч 20 мин; дату завершения нужно пересчитать. Изготовление и доставка требуют отдельного календарного времени.', 'The optional tail PCB is outside the tail’s 340 h and the required programme’s 2,720 h. Adding 40–60 h reduces the 88 h 20 min buffer to 48 h 20 min–28 h 20 min; reforecast completion. Fabrication and delivery require elapsed time.')+'</p>'
-            if (re.search(r'\b85 (?:ч|h)\b|\b300 (?:ч|h)\b|3 045|3,045|Пн–Пт по 9|Mon–Fri 9|60 complete weeks|31\.12\.2026|31 December 2026|18\.12\.2027|18 December 2027', plain)
+            if (re.search(r'\b85 (?:ч|h)\b|\b300 (?:ч|h)\b|3 045|3,045|\b50 ч/нед|\b50 h/week|Пн–Пт по 9|Mon–Fri 9|60 complete weeks|31\.12\.2026|31 December 2026|31\.12\.2027|31 December 2027|18\.12\.2027|18 December 2027', plain)
                     and not any(s in plain for s in ['Редакция 3', 'Revision 3', 'price', 'UAH'])):
                 return '<p>'+POLICY+'</p>'
             return block
@@ -408,7 +430,7 @@ def main():
                       lambda m: f'months/{by_id[m[1]]["start"][:7]}.html#guide-{m[1]}' if m[1] in by_id else f'curriculum.html#{m[1]}', text)
         # These notices use list items or a warning div rather than paragraphs.
         text = replace_elements(text, lambda t, a: t == 'div' and 'warning' in a.get('class', '').split(),
-                                lambda b, a: '<div class="warning">'+POLICY+'</div>' if re.search(r'85 h|85 ч|120 ч чтения|120 h of reading|31\.12\.2026|31 December 2026|18\.12\.2027|18 December 2027', b) or ('2028' in b and ('Старт ' in b or 'Start ' in b)) else b)
+                                lambda b, a: '<div class="warning">'+POLICY+'</div>' if re.search(r'85 h|85 ч|50 h/week|50 ч/нед|120 ч чтения|120 h of reading|31\.12\.2026|31 December 2026|31\.12\.2027|31 December 2027|18\.12\.2027|18 December 2027', b) or ('2028' in b and ('Старт ' in b or 'Start ' in b)) else b)
         text = text.replace('300 ч резерва не превращаются', '88 ч 20 мин запаса не превращаются')
         text = text.replace('The 300 h allowance is not an extra book list.', 'The 88 h 20 min buffer is not an extra book list.')
         if path.name == 'growth.html':
@@ -536,7 +558,7 @@ def main():
                     rows.append('<tr><td>'+bi(ru,en)+f'</td><td>{amount(round(value*60))}</td><td>{refs}</td></tr>')
                 rows += ['<tr><td>'+bi('Обязательная программа','Required programme')+f'</td><td>{amount(core_minutes)}</td><td>{fmt(by_id["G4"]["end"])}</td></tr>',
                          '<tr><td>'+bi('Свободная ёмкость','Unallocated capacity')+'</td><td>0</td><td>'+bi('Средняя рабочая оценка без отдельного процента на переделки','Nominal effort without a blanket rework percentage')+'</td></tr>',
-                         '<tr><td>'+bi('Доступное время','Available capacity')+f'</td><td>{amount(capacity_minutes)}</td><td>'+bi(f'{workday_count} рабочих дней по 8 ч 20 мин',f'{workday_count} workdays at 8 h 20 min')+'</td></tr>']
+                         '<tr><td>'+bi('Доступное время','Available capacity')+f'</td><td>{amount(capacity_minutes)}</td><td>'+bi(f'{workday_count} рабочих дней по 6 ч 40 мин',f'{workday_count} workdays at 6 h 40 min')+'</td></tr>']
                 return '<table><thead><tr><th>'+bi('Часть','Part')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Этапы','Stages')+'</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
             text = replace_elements(text, lambda t, a: t == 'table', method_summary)
             text = re.sub(r'<!-- task-hour-review -->.*?<!-- /task-hour-review -->', '', text, flags=re.S)

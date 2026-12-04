@@ -206,10 +206,21 @@ def update_homepage(source, schedule, bi, duration, policy):
     # The old homepage repeated the same calendar assumptions in three places.
     source = source.replace('<div class="note">' + policy + '</div>', '')
     source = source.replace('<p>' + policy + '</p>', '')
+    for before, after in {
+        'Основная программа до конца 2027': 'Основная программа до 31.03.2028',
+        'Core programme through 2027': 'Core programme through 31 March 2028',
+        'до конца 2027 года': 'до 31 марта 2028 года',
+        'through the end of 2027': 'through 31 March 2028',
+        'до конца 2027': 'до 31.03.2028',
+        'before the end of 2027': 'before 31 March 2028',
+    }.items():
+        source = source.replace(before, after)
+    source = re.sub(r'<strong>50</strong>(<span lang="ru">часов в полной неделе</span><span lang="en">hours per full week</span>)',
+                     r'<strong>40</strong>\1', source)
     chart = render_infographic(schedule, bi, duration)
-    foundation = render_foundation_infographic(bi, schedule)
+    foundation = render_foundation_infographic_v2(bi, schedule)
     chart = '<div class="timeline-tabs" role="tablist"><button type="button" class="button" id="timeline-tab-projects" role="tab" aria-selected="true" aria-controls="timeline">'+bi('Три проекта · 03/2028','Three projects · Mar 2028')+'</button><button type="button" class="button secondary" id="timeline-tab-foundation" role="tab" aria-selected="false" aria-controls="foundation-timeline">'+bi('Сводная таблица · ядро + расширение','Summary table · core + extension')+'</button></div>'+chart+foundation
-    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi('Два режима: три проекта — 31.03.2028; последовательный фундаментальный слой со всеми добавленными темами и резервом 15% — до 30.11.2028. Более глубокие системные темы остаются дальнейшим развитием.', 'Two modes: three projects — 31 March 2028; the sequential foundation layer with all added topics and 15% contingency — through 30 November 2028. Deeper systems topics remain further development.')+'</p></div>', source, count=1, flags=re.S)
+    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi('Два режима: базовые три проекта — 31.03.2028; сводный маршрут со встроенными проектно-полезными темами закрывает G4 08.06.2028, а выбранные специализированные ветки с резервом 15% — 21.10.2028.', 'Two modes: the baseline three projects — 31 March 2028; the summary route with project-enabling topics reaches G4 on 8 June 2028, and the selected specialist branches with 15% contingency finish on 21 October 2028.')+'</p></div>', source, count=1, flags=re.S)
     assumptions = ('<!-- timeline-summary --><details class="roadmap-assumptions" id="timeline-summary"><summary>'
                    + bi('Условия календаря и запас времени', 'Calendar assumptions and buffer')
                    + '</summary><div><p>' + policy + '</p></div></details><!-- /timeline-summary -->')
@@ -217,8 +228,216 @@ def update_homepage(source, schedule, bi, duration, policy):
                   lambda match: match[0] + chart + assumptions, source, count=1, flags=re.S)
 
 
+def render_foundation_infographic_v2(bi, schedule):
+    """Render an integrated 40 h/week route, not a disconnected topic dump.
+
+    The original core stays visible in the first tab.  This mode inserts only the
+    Further development blocks that materially strengthen the three builds at
+    their dependency points; the research-heavy branches remain after G4.
+    """
+    daily_minutes = 400
+    cursor = date.fromisoformat(schedule['start'])
+    used_today = 0
+
+    def allocate(minutes):
+        nonlocal cursor, used_today
+        start = end = cursor
+        stage_started = False
+        if minutes == 0:
+            return start, end
+        remaining = int(minutes)
+        while remaining:
+            if cursor.weekday() == 6:
+                cursor += timedelta(days=1)
+                used_today = 0
+                continue
+            if not stage_started:
+                start = cursor
+                stage_started = True
+            amount = min(remaining, daily_minutes - used_today)
+            remaining -= amount
+            used_today += amount
+            end = cursor
+            if used_today == daily_minutes:
+                cursor += timedelta(days=1)
+                used_today = 0
+        return start, end
+
+    def fmt_hours(minutes):
+        hours, remainder = divmod(int(round(minutes)), 60)
+        return f'{hours} ч' if not remainder else f'{hours} ч {remainder:02d} мин'
+
+    def pair(ru, en=None):
+        return {'ru': ru, 'en': en or ru}
+
+    def extra(code, title, hours, study, outcome, href, placement, reason, en_title=None):
+        return {
+            'code': code, 'title': pair(title, en_title), 'minutes': hours * 60,
+            'study': pair(study), 'outcome': pair(outcome), 'href': href,
+            'placement': pair(placement[0], placement[1]), 'reason': pair(reason[0], reason[1]),
+        }
+
+    # These blocks are deliberately inserted where they improve a real project:
+    # embedded depth before the HIL work, timing/ROS before integration, state
+    # estimation before the four-leg expansion, and evidence before G4.
+    enabling = {
+        'M06': [
+            extra('RTOS-1', 'Embedded C++ и владение ресурсами', 25,
+                  'RAII, linker/map, аллокации, тестируемость', 'Прошивка с unit-тестами',
+                  'https://www.freertos.org/Documentation/02-Kernel/01-About-the-FreeRTOS-kernel',
+                  ('Перед M07', 'Before M07'), ('Нужен для предсказуемой прошивки приводов', 'Needed for predictable actuator firmware'),
+                  'Embedded C++ ownership and resource use'),
+            extra('RTOS-2', 'RTOS primitives', 35,
+                  'Tasks, queues, priorities, timers, watchdog', 'Измеренные latency/jitter',
+                  'https://www.freertos.org/Documentation/02-Kernel/04-RTOS-design/01-Tasks-and-co-routines',
+                  ('Перед M07', 'Before M07'), ('Даёт измеримую realtime-базу для трёх роботов', 'Provides a measurable real-time base for all three robots'),
+                  'RTOS primitives'),
+            extra('RTOS-3', 'Interrupts и DMA', 25,
+                  'ISR, DMA, ring buffers, race conditions', 'Fault-injection протокол',
+                  'https://docs.zephyrproject.org/latest/kernel/services/threads/index.html',
+                  ('Перед M07', 'Before M07'), ('Снижает риск потери измерений и гонок', 'Reduces data-loss and race-condition risk'),
+                  'Interrupts and DMA'),
+            extra('MCU-1/2', 'Два MCU и JTAG/SWD', 65,
+                  'Два семейства MCU, boot/recovery, profiling, debug', 'Одинаковый тест-протокол на двух платах',
+                  'https://docs.platformio.org/en/latest/plus/debugging.html',
+                  ('Перед M07', 'Before M07'), ('Закрывает переносимость и отладку, а не только один контроллер', 'Covers portability and debugging beyond one controller'),
+                  'Two MCUs and JTAG/SWD'),
+        ],
+        'M07': [extra('D-H07', 'Параметрическая идентификация привода', 20,
+                       'Chirp, friction/inertia/delay, independent validation', 'Модель привода с границами экстраполяции',
+                       'growth.html#D-H07-IDENTIFICATION', ('Перед M08', 'Before M08'),
+                       ('Уточняет модель до кинематики и управления', 'Refines the actuator model before kinematics and control'),
+                       'Parametric actuator identification')],
+        'S2': [extra('ROS-PERF', 'ROS middleware и производительность', 30,
+                      'QoS, executors, TF, latency, logging', 'Профиль latency/jitter на реальном интерфейсе',
+                      'growth.html#G-ROS-PERFORMANCE', ('Перед D2', 'Before D2'),
+                      ('Делает ROS-обмен измеримым на всех трёх платформах', 'Makes ROS exchange measurable across all three platforms'),
+                      'ROS middleware and performance')],
+        'M10': [extra('D-FREQ', 'Частотный анализ и настройка', 30,
+                      'Bode, margins, ZOH/Tustin, gain scheduling', 'Измеренная частотная модель и настройка',
+                      'growth.html#D_FREQ', ('Перед M13', 'Before M13'),
+                      ('Улучшает настройку приводов до HIL', 'Improves actuator tuning before HIL'),
+                      'Frequency analysis and tuning')],
+        'M13': [extra('SIM-FID', 'Валидация цифрового двойника', 25,
+                      'Sensor timing, sim-vs-log, model error, replay', 'Отчёт sim-vs-log с измеренными ошибками',
+                      'growth.html#G-SIM-FIDELITY', ('Перед M19', 'Before M19'),
+                      ('Снижает риск, что походка работает только в симуляции', 'Reduces the risk of a gait working only in simulation'),
+                      'Digital-twin validation')],
+        'M19': [extra('D-STATE', 'KF/EKF, LQR и контактное оценивание', 80,
+                      'State space, observability, KF/EKF, LQR, stance/slip', 'Сравнение фильтров и closed-loop оценивания',
+                      'growth.html#D_STATE', ('Перед M22', 'Before M22'),
+                      ('Нужно для устойчивого расширения гексапода', 'Needed for robust hexapod expansion'),
+                      'KF/EKF, LQR and contact-aided estimation')],
+        'M17': [extra('SEC-HRI', 'Безопасность, HRI и ROS-интеграция', 35,
+                      'Threat model, SROS2, HRI, PLC handshake', 'Один проверенный safety/HRI сценарий',
+                      'growth.html#G-SECURITY-HRI', ('Перед M14/G3', 'Before M14/G3'),
+                      ('Закрывает операторский и safety-контур перед приёмкой', 'Closes the operator and safety loop before acceptance'),
+                      'Security, HRI and ROS integration')],
+        'M24': [extra('EVIDENCE', 'Расширенная верификация и evidence', 20,
+                      'Traceability, independent review, release evidence', 'Независимый evidence-пакет перед G4',
+                      'growth.html#G-ENGINEERING-EVIDENCE', ('Перед G4', 'Before G4'),
+                      ('Делает выпуск трёх проектов убедительнее', 'Makes the three-project release more credible'),
+                      'Extended verification and engineering evidence')],
+    }
+
+    # Research-heavy topics stay after G4: they are valuable, but are not
+    # hidden prerequisites for releasing the three bounded machines.
+    post = [
+        extra('D-NUM', 'Численные методы', 30, 'Euler, semi-implicit Euler, RK4, convergence', 'Сравнительный Jupyter-блокнот', 'growth.html#D_NUM', ('После G4', 'After G4'), ('Углубление моделей, не блокирующее выпуск', 'Model-depth work that does not block release'), 'Numerical methods'),
+        extra('D-STATS', 'Статистика и идентификация', 40, 'Monte Carlo, bootstrap, covariance, SVD', 'Независимая серия с оценкой неопределённости', 'growth.html#D_STATS', ('После G4', 'After G4'), ('Расширяет доказательность экспериментов', 'Extends experimental evidence'), 'Statistics and identification'),
+        extra('D-KIN', 'Углублённая кинематика', 25, 'DH, PoE, singularities, IK stress tests', 'Две согласованные реализации FK/IK', 'growth.html#D_KIN', ('После G4', 'After G4'), ('Альтернативная проверка уже работающей кинематики', 'Independent check of working kinematics'), 'Deeper kinematics'),
+        extra('D-DYN', 'Вывод многозвенной динамики', 40, 'Newton–Euler/Lagrange, M/h/g, energy', 'Модель 2R против библиотечного эталона', 'growth.html#D_DYN', ('После G4', 'After G4'), ('Углубляет теорию динамики', 'Deepens dynamics theory'), 'Deriving multibody dynamics'),
+        extra('D-FORCE', 'Force/impedance control и QP', 80, 'Wrench, impedance, friction cones, QP fallback', 'Контактный сценарий с соблюдением ограничений', 'growth.html#D_FORCE', ('После G4', 'After G4'), ('Полезно для следующей версии, но не для базовой приёмки', 'Useful for the next version, not required for baseline acceptance'), 'Force/impedance control and QP'),
+        extra('D-MPC', 'MPC и ограничения', 25, 'Cost, constraints, timeout, safe fallback', 'Воспроизводимый ограниченный MPC', 'growth.html#D_MPC', ('После D-FORCE', 'After D-FORCE'), ('Следует за формулировкой contact-force QP', 'Follows the contact-force QP formulation'), 'MPC and constraints'),
+        extra('ADV-VISION', 'Advanced vision', 50, 'Calibration, depth/3D, uncertainty, geometry', 'Калибровка и 3D-метрики', 'growth.html#G-ADV-VISION', ('После G4', 'After G4'), ('Расширяет классический vision baseline манипулятора', 'Extends the arm’s classical vision baseline'), 'Advanced vision'),
+        extra('CONTACT-ML', 'Contact ML', 35, 'Contact features, episode split, reject/unknown', 'Независимая contact-классификация', 'growth.html#G-CONTACT-ML', ('После ADV-VISION', 'After ADV-VISION'), ('Обучаемый контакт — отдельный риск', 'Learned contact is a separate risk'), 'Contact ML'),
+        extra('IL', 'Imitation learning: BC, DAgger, ACT', 65, 'Demonstrations, BC, DAgger, ACT, interventions', 'Сравнение baseline/BC/ACT на новых эпизодах', 'growth.html#D_IL', ('После CONTACT-ML', 'After CONTACT-ML'), ('Не требуется для единственного core ML-эксперимента', 'Not required for the single bounded core ML experiment'), 'Imitation learning: BC, DAgger and ACT'),
+        extra('SLAM', 'SLAM и локализация', 80, 'TF, odometry, loop closure, map quality, drift', 'Карта и измеренный drift', 'growth.html#G-SLAM', ('После IL', 'After IL'), ('Нужно для автономной мобильной версии, не для базовой походки', 'Needed for an autonomous mobile version, not baseline gait'), 'SLAM and localization'),
+        extra('NAV2', 'Nav2 и автономная навигация', 50, 'Costmaps, planners, controllers, recovery', 'Воспроизводимый маршрут и recovery', 'growth.html#G-NAVIGATION', ('После SLAM', 'After SLAM'), ('Зависит от локализации и карты', 'Depends on localization and mapping'), 'Nav2 and autonomous navigation'),
+        extra('RL', 'PPO/RL и перенос', 60, 'MDP, reward, seeds, OOD, safety shield', 'Learning curves, OOD PASS and safe stop', 'https://spinningup.openai.com/en/latest/', ('После NAV2', 'After NAV2'), ('Исследовательская ветка после классического baseline', 'Research branch after a classical baseline'), 'PPO/RL and transfer'),
+        extra('RUST', 'Rust и сравнение реализаций', 20, 'Ownership and implementation comparison', 'Один небольшой benchmark', 'growth.html#G-MULTILANGUAGE', ('После G4', 'After G4'), ('Полезно для общего engineering-профиля, не для роботов напрямую', 'Useful for general engineering breadth, not a robot prerequisite'), 'Rust and implementation comparisons'),
+        extra('SPECTRUM', 'Расширенный спектральный анализ', 10, 'Windowing, PSD, Welch, notch', 'Полная частотная лаборатория', 'growth.html#D-H04-SPECTRUM', ('После G4', 'After G4'), ('Детализация уже пройденного M04', 'Detail for the already-covered M04'), 'Extended spectrum analysis'),
+        extra('FEA', 'FEA и сходимость сетки', 15, 'Beam FEA, boundary cases, three meshes', 'Три сетки и границы FDM-модели', 'growth.html#D-H05-FEA', ('После G4', 'After G4'), ('Углубление механической верификации', 'Deeper mechanical verification'), 'FEA and mesh convergence'),
+    ]
+
+    core_rows = []
+    integrated = []
+    core_finish = None
+    project_extra_minutes = 0
+    for item in schedule['items']:
+        if item.get('track') in {'capacity', 'reserve'}:
+            continue
+        start_day, end_day = allocate(round(item['hours'] * 60))
+        first_task = item.get('tasks', [{}])[0]
+        core_row = dict(kind='core', phase=pair('Основной маршрут', 'Core path'), code=item['id'],
+                        title=item['title'], minutes=round(item['hours'] * 60),
+                        study=first_task.get('title', pair('Задания этапа', 'Stage tasks')),
+                        outcome=first_task.get('result', pair('PASS этапа и сохранённые доказательства', 'Stage PASS and retained evidence')),
+                        href=f'curriculum.html#{item["id"]}', start=start_day, end=end_day,
+                        reason=pair('Обязательный этап трёх проектов', 'Required stage for the three projects'))
+        integrated.append(core_row)
+        if item['id'] == 'G4':
+            core_finish = end_day
+        for block in enabling.get(item['id'], []):
+            block['start'], block['end'] = allocate(block['minutes'])
+            block['kind'] = 'enabling'
+            block['phase'] = block['placement']
+            integrated.append(block)
+            project_extra_minutes += block['minutes']
+
+    out = ['<section class="roadmap roadmap-foundation" id="foundation-timeline" aria-labelledby="foundation-timeline-title" hidden>',
+           '<div class="roadmap-heading"><div><h2 id="foundation-timeline-title">'+bi('Основной маршрут + полезное расширение · 40 ч/неделю','Core route + project-enabling extension · 40 h/week')+'</h2></div><a class="roadmap-method" href="growth.html">'+bi('Все направления Further development ↗','All Further development tracks ↗')+'</a></div>',
+           '<p>'+bi('Вторая вкладка — это действительно последовательный план. Встроены только темы, которые усиливают три текущих проекта; SLAM/Nav2, force/QP, advanced vision, contact ML, imitation learning, RL и остальные ветки начинаются после G4.','This tab is a genuinely sequential plan. Only topics that strengthen the three current projects are inserted at their dependency points; SLAM/Nav2, force/QP, advanced vision, contact ML, imitation learning, RL and the remaining branches start after G4.')+'</p>']
+
+    # Add the post-G4 branch and a single explicit contingency reserve.
+    added_nominal = project_extra_minutes + sum(block['minutes'] for block in post)
+    for block in post:
+        block['start'], block['end'] = allocate(block['minutes'])
+        block['kind'] = 'post'
+        block['phase'] = block['placement']
+        integrated.append(block)
+    reserve_minutes = round(added_nominal * 0.15)
+    reserve_start, reserve_end = allocate(reserve_minutes)
+    full_minutes = sum(row['minutes'] for row in integrated) + reserve_minutes
+    integrated.append(dict(kind='reserve', phase=pair('Резерв', 'Contingency'), code='BUF',
+                           title=pair('Резерв на отладку и интеграцию', 'Debug and integration reserve'),
+                           minutes=reserve_minutes, study=pair('Повторные измерения, rework, интеграция и перенос между платами', 'Repeat measurements, rework, integration and cross-board transfer'),
+                           outcome=pair('Фактический журнал отклонений и закрытый release checklist', 'Deviation log and closed release checklist'),
+                           href='method.html', placement=pair('После всех выбранных тем', 'After all selected topics'),
+                           reason=pair('15% только на добавленные темы', '15% on added topics only'), start=reserve_start, end=reserve_end))
+    full_finish = reserve_end
+
+    def row_html(row):
+        period = f'{row["start"]:%d.%m.%Y}–{row["end"]:%d.%m.%Y}'
+        return ('<tr class="foundation-'+row['kind']+'"><td>'+period+'</td><td>'+bi(row['phase'])+'</td><td><strong>'+row['code']+'</strong></td>'
+                '<td>'+bi(row['title'])+'</td><td class="num">'+fmt_hours(row['minutes'])+'</td><td>'+bi(row['study'])+'</td><td>'+bi(row['outcome'])+'</td>'
+                '<td><a href="'+row['href']+'">'+bi('Открыть','Open')+'</a></td></tr>')
+
+    out += ['<div class="roadmap-stats"><div><span class="roadmap-stat-label">'+bi('Старт','Start')+'</span> <strong>'+date.fromisoformat(schedule['start']).strftime('%d.%m.%Y')+'</strong></div>',
+            '<div><span class="roadmap-stat-label">'+bi('G4 с полезным расширением','G4 with enabling extension')+'</span> <strong>'+core_finish.strftime('%d.%m.%Y')+'</strong></div>',
+            '<div><span class="roadmap-stat-label">'+bi('Полный выбранный маршрут','Full selected route')+'</span> <strong>'+full_finish.strftime('%d.%m.%Y')+'</strong></div>',
+            '<div><span class="roadmap-stat-label">'+bi('Всего с расширением','Total with extension')+'</span> <strong>'+fmt_hours(full_minutes)+'</strong></div>',
+            '<div><span class="roadmap-stat-label">'+bi('Добавлено + резерв','Added + reserve')+'</span> <strong>'+fmt_hours(added_nominal)+' + '+fmt_hours(reserve_minutes)+'</strong></div></div>',
+            '<div class="table-wrap foundation-schedule"><table><caption>'+bi('Сводная таблица: ядро и Further development в правильном порядке','Summary table: core and Further development in dependency order')+'</caption><thead><tr>'
+            '<th>'+bi('Период','Period')+'</th><th>'+bi('Роль','Role')+'</th><th>'+bi('Код','Code')+'</th><th>'+bi('Блок','Block')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Что изучать','Study')+'</th><th>'+bi('Результат / PASS','Outcome / PASS')+'</th><th>'+bi('Материал','Material')+'</th></tr></thead><tbody>']
+    post_divider_added = False
+    for row in integrated:
+        if row['kind'] == 'post' and not post_divider_added:
+            out.append('<tr class="foundation-divider"><th colspan="8">'+bi('Специализированное развитие после G4','Specialist development after G4')+'</th></tr>')
+            post_divider_added = True
+        out.append(row_html(row))
+    out.append('</tbody></table></div>')
+    out += ['<div class="foundation-details"><details open><summary>'+bi('Как читать перестроенный порядок','How to read the rebuilt order')+'</summary><p>'+bi('Встроенная ветка до G4 — RTOS/два MCU (150 ч), идентификация (20 ч), ROS performance (30 ч), частотная настройка (30 ч), digital-twin validation (25 ч), KF/EKF/LQR и контактное оценивание (80 ч), безопасность/HRI (35 ч) и evidence (20 ч). Это 390 ч проектно-полезного расширения.','The pre-G4 enabling branch is RTOS/two MCUs (150 h), identification (20 h), ROS performance (30 h), frequency tuning (30 h), digital-twin validation (25 h), KF/EKF/LQR and contact-aided estimation (80 h), security/HRI (35 h), and evidence (20 h). That is 390 h of project-enabling extension.')+'</p><p>'+bi('После G4 остаются 625 ч специализированных тем: численные методы, статистика, кинематика, динамика, force/QP/MPC, advanced vision, contact ML, imitation learning, SLAM/Nav2, RL, Rust, spectrum и FEA. На все добавленные темы заложено 15% резерва: '+fmt_hours(reserve_minutes)+'.','After G4, 625 h of specialist topics remain: numerical methods, statistics, kinematics, dynamics, force/QP/MPC, advanced vision, contact ML, imitation learning, SLAM/Nav2, RL, Rust, spectrum and FEA. A 15% reserve is applied to all added topics: '+fmt_hours(reserve_minutes)+'.')+'</p><p>'+bi('Расчёт: 40 ч/неделю = 400 мин в день с понедельника по субботу, воскресенье свободно, отпусков и параллельной работы нет. Первая вкладка остаётся базовым обещанием G4 на 31.03.2028; эта вкладка показывает честный маршрут с выбранным полезным расширением.','Calculation: 40 h/week = 400 minutes per day Monday–Saturday, Sunday off, with no vacation or parallel work. The first tab remains the baseline G4 promise on 31 March 2028; this tab shows the honest route with the selected useful extension.')+'</p></details><details><summary>'+bi('Почему остальные темы после G4','Why the remaining topics stay after G4')+'</summary><p>'+bi('Они полезны для следующей версии роботов и для углублённого Robotics & AI профиля, но не являются зависимостями базовой приёмки: force/QP меняет постановку контакта, SLAM/Nav2 добавляет автономную мобильность, IL/RL добавляют исследовательский риск, а advanced vision/contact ML расширяют один bounded ML-проект.','They are valuable for the next robot versions and a deeper Robotics & AI profile, but are not dependencies of baseline acceptance: force/QP changes the contact formulation, SLAM/Nav2 adds autonomous mobility, IL/RL add research risk, and advanced vision/contact ML expand one bounded ML project.')+'</p></details></div><p class="roadmap-caption">'+bi('Порядок: core → встроенная проектная ветка → G4 → специализированное Further development → 15% резерв.','Order: core → project-enabling insertions → G4 → specialist Further development → 15% reserve.')+'</p></section>']
+    return ''.join(out)
+
+
 def render_foundation_infographic(bi, schedule):
-    """Render the second mode with the same visual timeline grammar as the core chart."""
+    """Backward-compatible alias for the rebuilt second mode.
+
+    Kept temporarily for callers importing the old helper; homepage rendering
+    uses :func:`render_foundation_infographic_v2` directly.
+    """
+    return render_foundation_infographic_v2(bi, schedule)
     start = date(2027, 1, 4)
     finish = date(2028, 11, 30)
     blocks = [

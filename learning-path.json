@@ -1,6 +1,6 @@
 {
   "version": "4.8",
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-11-11",
   "scope": {
     "ru": "Связная прикладная база обязательных проектов с самостоятельными проверками переноса знаний.",
     "en": "Connected applied foundations for the required projects, with independent knowledge-transfer checks."
@@ -76,15 +76,13 @@
     {
       "id": "estimation",
       "stages": [
-        "L1",
         "M03",
         "M11"
       ],
       "sources": [
         "SW13",
         "math-feedback",
-        "math-labbe",
-        "math-nist"
+        "math-labbe"
       ],
       "title": {
         "ru": "Измерение → неопределённость → оценивание",
