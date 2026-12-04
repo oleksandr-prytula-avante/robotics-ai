@@ -134,7 +134,7 @@ if (foundation?.querySelector('[data-foundation-controls]')) {
 
  function filterFoundation(key) {
   filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.foundationFilter === key)));
-  tracks.forEach(row => { row.hidden = key !== 'all' && row.dataset.foundationTrackRow !== key; });
+  tracks.forEach(row => { row.hidden = key !== 'all' && row.dataset.foundationFamily !== key; });
   pickers.forEach(picker => {
    [...picker.options].forEach(option => {
     option.hidden = option.disabled = key !== 'all' && option.dataset.foundationTrack !== key;

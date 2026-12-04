@@ -201,11 +201,17 @@ summary:hover { color: var(--green); }
 #foundation-timeline .roadmap-axis, #foundation-timeline .roadmap-row { grid-template-columns: 174px minmax(0, 1fr); }
 #foundation-timeline .roadmap-row { min-height: 58px; }
 #foundation-timeline .roadmap-core { --track: #c0c0bd; }
+#foundation-timeline .roadmap-hexapod { --track: var(--green); }
+#foundation-timeline .roadmap-arm { --track: #e6bc99; }
+#foundation-timeline .roadmap-tail { --track: var(--blue); }
+#foundation-timeline .roadmap-gate { --track: var(--gold); }
 #foundation-timeline .roadmap-enabling { --track: var(--green); }
-#foundation-timeline .roadmap-post { --track: var(--blue); }
+#foundation-timeline .roadmap-post { --track: #c9a5e6; }
 #foundation-timeline .roadmap-reserve { --track: var(--gold); }
 #foundation-timeline .foundation-bar { top: 15px; border-radius: 6px; }
 #foundation-timeline .foundation-bar[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 2px; z-index: 2; }
+#foundation-timeline .roadmap-row:nth-child(even) .roadmap-lane { background: var(--surface-soft); }
+#foundation-timeline .roadmap-label > span { text-wrap: balance; }
 #foundation-timeline tr.foundation-selected td { background: var(--surface-active); }
 #foundation-timeline .foundation-divider th { background: var(--surface-active); color: var(--ink); }
 #foundation-timeline .roadmap-month { cursor: default; }

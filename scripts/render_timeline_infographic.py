@@ -369,7 +369,8 @@ def render_foundation_infographic_v2(bi, schedule):
             continue
         start_day, end_day = allocate(round(item['hours'] * 60))
         first_task = item.get('tasks', [{}])[0]
-        core_row = dict(kind='core', phase=pair('Основной маршрут', 'Core path'), code=item['id'],
+        visual_track = item.get('track') if item.get('track') in {'core', 'hexapod', 'arm', 'tail', 'gate'} else 'core'
+        core_row = dict(kind='core', visual_track=visual_track, phase=pair('Основной маршрут', 'Core path'), code=item['id'],
                         title=item['title'], minutes=round(item['hours'] * 60),
                         study=first_task.get('title', pair('Задания этапа', 'Stage tasks')),
                         outcome=first_task.get('result', pair('PASS этапа и сохранённые доказательства', 'Stage PASS and retained evidence')),
@@ -381,6 +382,7 @@ def render_foundation_infographic_v2(bi, schedule):
         for block in enabling.get(item['id'], []):
             block['start'], block['end'] = allocate(block['minutes'])
             block['kind'] = 'enabling'
+            block['visual_track'] = 'enabling'
             block['phase'] = block['placement']
             integrated.append(block)
             project_extra_minutes += block['minutes']
@@ -394,12 +396,13 @@ def render_foundation_infographic_v2(bi, schedule):
     for block in post:
         block['start'], block['end'] = allocate(block['minutes'])
         block['kind'] = 'post'
+        block['visual_track'] = 'post'
         block['phase'] = block['placement']
         integrated.append(block)
     reserve_minutes = round(added_nominal * 0.15)
     reserve_start, reserve_end = allocate(reserve_minutes)
     full_minutes = sum(row['minutes'] for row in integrated) + reserve_minutes
-    integrated.append(dict(kind='reserve', phase=pair('Резерв', 'Contingency'), code='BUF',
+    integrated.append(dict(kind='reserve', visual_track='reserve', phase=pair('Резерв', 'Contingency'), code='BUF',
                            title=pair('Резерв на отладку и интеграцию', 'Debug and integration reserve'),
                            minutes=reserve_minutes, study=pair('Повторные измерения, rework, интеграция и перенос между платами', 'Repeat measurements, rework, integration and cross-board transfer'),
                            outcome=pair('Фактический журнал отклонений и закрытый release checklist', 'Deviation log and closed release checklist'),
@@ -443,15 +446,23 @@ def render_foundation_infographic_v2(bi, schedule):
         month_cursor = next_month
 
     track_labels = [
-        ('core', 'Ядро трёх проектов', 'Three-project core'),
-        ('enabling', 'Проектно-полезное расширение', 'Project-enabling extension'),
-        ('post', 'Специализация после G4', 'Specialist work after G4'),
-        ('reserve', 'Резерв', 'Contingency reserve'),
+        ('core', 'Общая инженерная база', 'Core engineering base', 'core'),
+        ('hexapod', 'Гексапод', 'Hexapod', 'core'),
+        ('arm', 'Манипулятор', 'Robotic arm', 'core'),
+        ('tail', 'Хвост', 'Tail', 'core'),
+        ('gate', 'Приёмки и выпуск', 'Acceptance and release', 'core'),
+        ('enabling', 'Проектно-полезное расширение', 'Project-enabling extension', 'enabling'),
+        ('post', 'Специализация после G4', 'Specialist work after G4', 'post'),
+        ('reserve', 'Резерв', 'Contingency reserve', 'reserve'),
     ]
     controls = ['<div class="roadmap-controls foundation-controls" data-foundation-controls hidden>',
                 '<div class="roadmap-filters" role="group" aria-labelledby="foundation-filter-label">',
                 '<span id="foundation-filter-label" class="visually-hidden">' + bi('Фильтр треков', 'Filter tracks') + '</span>']
-    for key, ru, en in [('all', 'Все треки', 'All tracks'), *track_labels]:
+    filter_tracks = [('core', 'Ядро трёх проектов', 'Three-project core'),
+                     ('enabling', 'Проектно-полезное расширение', 'Project-enabling extension'),
+                     ('post', 'Специализация после G4', 'Specialist work after G4'),
+                     ('reserve', 'Резерв', 'Contingency reserve')]
+    for key, ru, en in [('all', 'Все треки', 'All tracks'), *filter_tracks]:
         controls.append(f'<button type="button" class="roadmap-{key}" data-foundation-filter="{key}" '
                         f'aria-pressed="{str(key == "all").lower()}">{bi(ru, en)}</button>')
     controls.append('</div><label class="roadmap-picker" lang="ru">Перейти к этапу'
@@ -471,10 +482,10 @@ def render_foundation_infographic_v2(bi, schedule):
     chart = ['<div class="roadmap-scroll foundation-chart" tabindex="0" role="region" aria-labelledby="foundation-timeline-title">',
              '<div class="roadmap-chart"><div class="roadmap-axis"><div>' + bi('Трек / календарь', 'Track / calendar')
              + '</div><div class="roadmap-months">' + ''.join(month_cells) + '</div></div>']
-    for key, ru, en in track_labels:
-        members = [row for row in integrated if row['kind'] == key]
+    for key, ru, en, family in track_labels:
+        members = [row for row in integrated if row['visual_track'] == key]
         minutes = sum(row['minutes'] for row in members)
-        chart.append(f'<div class="roadmap-row roadmap-{key}" data-foundation-track-row="{key}"><div class="roadmap-label"><span>'
+        chart.append(f'<div class="roadmap-row roadmap-{key}" data-foundation-track-row="{key}" data-foundation-family="{family}"><div class="roadmap-label"><span>'
                      + bi(ru, en) + '</span><small>' + fmt_hours(minutes) + '</small></div><div class="roadmap-lane">'
                      + ''.join(grid))
         for row in members:
