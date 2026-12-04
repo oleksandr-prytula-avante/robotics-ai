@@ -4356,12 +4356,12 @@
           }
         ],
         "scope": {
-        "ru": "Регулируемая лампа, только если подходящей ещё нет; 1499 грн без доставки.",
-        "en": "Adjustable lamp only if a suitable one is not already available; UAH 1,499 excluding shipping."
+          "ru": "Регулируемая лампа, только если подходящей ещё нет; 1499 грн без доставки.",
+          "en": "Adjustable lamp only if a suitable one is not already available; UAH 1,499 excluding shipping."
         },
         "notes": {
-        "ru": "Существующий стол использовать повторно. Покупать нужно только подходящий регулируемый светильник, если его нет.",
-        "en": "Use the existing work surface. Purchase only a suitable adjustable lamp if one is not already available."
+          "ru": "Существующий стол использовать повторно. Покупать нужно только подходящий регулируемый светильник, если его нет.",
+          "en": "Use the existing work surface. Purchase only a suitable adjustable lamp if one is not already available."
         },
         "totals": {
           "UAH": 1499.0
