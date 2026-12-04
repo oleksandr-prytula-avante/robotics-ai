@@ -1,18 +1,18 @@
 {
   "status": "market_research_recorded",
-  "scope": "101 purchase rows: the 100-row supplier-source audit remains dated 2026-09-25; the optional PCB allowance is an unquoted planning estimate. On 2026-10-04, local arithmetic, rendered cards, first-use task links, material reuse and purchasing-calendar consistency were rechecked. No new supplier-price or physical qualification is claimed.",
+  "scope": "101 purchase rows: the 100-row supplier-source audit remains dated 2026-09-25; the optional PCB allowance is an unquoted planning estimate. On 2026-10-04, local arithmetic, rendered cards, first-use task links, material reuse and purchasing-calendar consistency were rechecked. No new supplier-price or physical qualification is claimed. On 2026-12-03, targeted seller checks refreshed eight product rows for M04–M07; the active basket was recalculated. Untouched offers retain their own observation dates. The deeper 2026-12-03 pass adds a priced conditional T12 insert tool, replaces the PETG candidate and refreshes the availability notes for the ST3215 and its adapter.",
   "version": "4.3",
   "observed_on": "2026-09-25",
-  "product_rows": 101,
-  "priced_product_rows": 98,
+  "product_rows": 102,
+  "priced_product_rows": 99,
   "multi_currency_rows": 2,
   "unpriced_requirement_rows": 0,
   "researched_requirement_rows": 38,
   "priced_component_offers": 115,
   "unique_product_urls": 165,
   "first_basket_rows": 22,
-  "first_basket_subtotal_uah": 22319.5,
-  "first_basket_without_workplace_uah": 14370.5,
+  "first_basket_subtotal_uah": 23840.5,
+  "first_basket_without_workplace_uah": 15891.5,
   "first_basket_unpriced_rows": 0,
   "calendar_unchanged": true,
   "printer_excluded": true,
@@ -36,7 +36,26 @@
   ],
   "optional_planning_rows": 1,
   "unpriced_optional_rows": 1,
-  "local_content_updated_on": "2026-10-04",
-  "local_consistency_checked_on": "2026-10-04",
-  "first_use_task_references_checked": 28
+  "local_content_updated_on": "2026-12-03",
+  "local_consistency_checked_on": "2026-12-03",
+  "first_use_task_references_checked": 28,
+  "targeted_market_recheck": {
+    "checked_on": "2026-12-03",
+    "rows": [
+      "wb-meter",
+      "wb-psu",
+      "wb-solder",
+      "wb-imu",
+      "wb-logic",
+      "wb-motor",
+      "wb-driver",
+      "shared_petg",
+      "HEX-ST3215",
+      "HEX-TTL-USB",
+      "mech-t12-insert-tip"
+    ],
+    "backup_offer_rows": [
+      "tail-esp32-s3"
+    ]
+  }
 }

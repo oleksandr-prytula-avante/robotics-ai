@@ -55,7 +55,23 @@ if public_recheck:
         f'All 23 public course pages were rechecked on {public_recheck}. Prices are the 15 October 2026 snapshot.')
         +' <a href="theory-audit.md">'+bi('Темы и самостоятельные проверки', 'Topics and mastery checks')+'</a></p>')
 parts.append('<p><a href="library.html#foundation-path">'+bi('Связная база и часы изучения →', 'Connected foundations and learning hours →')+'</a> · <a href="learning-guides.md">'+bi('Пояснения к лабораторным', 'Lab study notes')+'</a></p>')
-parts.append('<p class="course-jumps">'+ ' · '.join(f'<a href="#{id}">{bi(ru,en)}</a>' for id,ru,en in [('core','Все секции','All sections'),('catalog','23 курса','23 courses'),('legacy','Исходные модули','Original modules'),('growth','Развитие','Development')])+'</p>')
+parts.append('<p class="course-jumps">'+ ' · '.join(f'<a href="#{id}">{bi(ru,en)}</a>' for id,ru,en in [('academic','Подготовка уровня бакалавриата','Undergraduate preparation'),('core','Все секции','All sections'),('catalog','23 курса','23 courses'),('legacy','Исходные модули','Original modules'),('growth','Развитие','Development')])+'</p>')
+parts.append('<section id="academic"><h2>'+bi('Подготовка уровня бакалавриата', 'Undergraduate preparation')+'</h2><p>'+bi(
+    'Порядок ниже ориентирован на содержание инженерных программ по робототехнике. Ссылки на этапы показывают, где применить материал. Полные курсы и дополнительные лабораторные требуют отдельного времени: действующий календарь ядра заполнен. Для зачёта предметов сверяй требования выбранного университета.',
+    'The sequence follows undergraduate robotics engineering curricula. Stage links show where to apply each topic. Complete courses and extra labs require separate time because the current core calendar is full. Check credit requirements with the intended university.')+'</p>')
+for unit in DATA['academic_route']:
+    stage_links = []
+    for stage in unit['stages']:
+        target = 'projects.html#tail-pcb' if stage == 'TAIL_PCB' else f'curriculum.html#{stage}'
+        stage_links.append(f'<a href="{esc(target)}">{esc(stage)}</a>')
+    parts.append('<article class="module"><h3>'+bi(unit['title'])+'</h3><p>'+', '.join(stage_links)+'</p>')
+    for key, label in [('watch', ('Что смотреть', 'What to watch')), ('read', ('Что читать', 'What to read'))]:
+        parts.append('<h4>'+bi(*label)+'</h4><ul>')
+        for resource in unit[key]:
+            parts.append(f'<li><a href="{esc(resource["url"])}">{esc(resource["title"])}</a><p>{bi(resource["selection"])}</p></li>')
+        parts.append('</ul>')
+    parts.append('<p><strong>'+bi('Проверка освоения', 'Mastery check')+'</strong></p><p>'+bi(unit['check'])+'</p></article>')
+parts.append('</section>')
 parts.append('<section id="core"><h2>'+bi('Основная программа: секция → курс', 'Core programme: section → course')+'</h2>'+route_table(DATA['core_routes'],'core','curriculum.html')+'</section>')
 parts.append('<section id="catalog"><h2>'+bi('Карточки курсов и прямые ссылки', 'Course details and direct links')+'</h2>')
 for c in DATA['courses']:
@@ -97,3 +113,10 @@ for filename, key in [('curriculum.html','core_routes'),('growth.html','growth_r
             raise ValueError(f'Missing section {filename}:{rid}')
     path.write_text(text)
 print(f'Rendered {len(COURSES)} courses and all route links')
+
+library = ROOT / 'library.html'
+text = re.sub(r'<!-- academic-route -->.*?<!-- /academic-route -->', '', library.read_text(), flags=re.S)
+link_to_academic = '<!-- academic-route --><p><a href="courses.html#academic">'+bi(
+    'Курсы и книги для подготовки уровня бакалавриата', 'Courses and reading for undergraduate preparation')+'</a></p><!-- /academic-route -->'
+text = text.replace('<section id="foundation-path">', link_to_academic+'<section id="foundation-path">', 1)
+library.write_text(text)

@@ -142,8 +142,8 @@
         "en": "1 sample → +2 = 3 for L1 → +9 = 12 for M22 → +6 = 18 for M23. Separate arm/gripper quantity after sizing."
       },
       "status_label": {
-        "ru": "В наличии на странице",
-        "en": "Page says in stock"
+        "ru": "У EVONET.UA нет в наличии. Цена в карточке служит ориентиром для сравнения.",
+        "en": "Out of stock at EVONET.UA. The listed price is a comparison baseline."
       },
       "classification_label": {
         "ru": "Выбор после испытаний",
@@ -154,24 +154,32 @@
         "en": "Three-wire ST TTL bus, 6–12.6 V; selected rail 12 V. Feedback, 4096 counts. Listing includes cable, horns and screws."
       },
       "notes": {
-        "ru": "30 кг·см ≈ 2,94 Н·м — момент при остановленном валу, а не допустимый длительный момент. 2,7 А при остановленном валу на привод. Проверить шильдик 22414: не HS и не 7,4 В. Плечо ARM этим приводом по умолчанию не оснащать. На странице: Новая почта по Украине; свыше 5000 грн бесплатно, иначе за счёт получателя.",
-        "en": "30 kg·cm ≈ 2.94 N·m is stall torque, not continuous. Stall current 2.7 A per actuator. Verify label 22414: neither HS nor 7.4 V. This is not the default ARM shoulder actuator. Page: Nova Poshta within Ukraine; free above UAH 5,000, otherwise recipient pays."
+        "ru": "30 кг·см ≈ 2,94 Н·м — момент при остановленном валу, а не допустимый длительный момент. 2,7 А при остановленном валу на привод. Проверить шильдик 22414: не HS и не 7,4 В. Плечо ARM этим приводом по умолчанию не оснащать. На странице: Новая почта по Украине; свыше 5000 грн бесплатно, иначе за счёт получателя. В индексе Prom есть предложения 2 595–2 755 грн за SKU 22414; точный остаток, сроки и скидку для партии запросить перед заказом.",
+        "en": "30 kg·cm ≈ 2.94 N·m is stall torque, not continuous. Stall current 2.7 A per actuator. Verify label 22414: neither HS nor 7.4 V. This is not the default ARM shoulder actuator. Page: Nova Poshta within Ukraine; free above UAH 5,000, otherwise recipient pays. Prom indexes listings at UAH 2,595–2,755 for SKU 22414. Confirm stock, lead time and batch pricing before ordering."
       },
       "sources": [
         "https://www.waveshare.com/product/modules/st3215-servo.htm",
-        "https://files.waveshare.com/upload/f/f4/ST3215_Servo_User_Manual.pdf"
+        "https://files.waveshare.com/upload/f/f4/ST3215_Servo_User_Manual.pdf",
+        "https://prom.ua/ua/p3177396547-programmiruemyj-servoprivod-st3215.html"
       ],
       "timing": {
         "ru": "Первое использование: L1. Дата — в календаре закупок выше.",
         "en": "First use: L1. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19",
+      "observed_on": "2026-12-03",
       "required_for": [
         {
           "stage": "L1",
           "task_ref": "L1a"
         }
-      ]
+      ],
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://evo.net.ua/servoprivid-st3215-servo-22414/",
+        "availability": "OutOfStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "HEX-TTL-USB",
@@ -190,8 +198,8 @@
         "en": "1 for the shared HEX bus; no repurchase at 3→12→18. An independent arm may need one more."
       },
       "status_label": {
-        "ru": "В наличии",
-        "en": "In stock"
+        "ru": "У EVONET.UA нет в наличии. Цена в карточке служит ориентиром для сравнения.",
+        "en": "Out of stock at EVONET.UA. The listed price is a comparison baseline."
       },
       "classification_label": {
         "ru": "Выбор после испытаний",
@@ -202,24 +210,33 @@
         "en": "USB-C/MCU UART to half-duplex ST TTL; external servo supply. USB does not power the motor rail."
       },
       "notes": {
-        "ru": "Производитель ограничивает адаптер 5 А, напряжение на выходе равно входному. Даже 3 × 2,7 А = 8,1 А превышают предел: отдельный ввод питания с предохранителями, общей землёй и правильной распиновкой. Не RS485. Украина: местный продавец; наличие и срок подтвердить при заказе.",
-        "en": "Manufacturer limit is 5 A; output voltage equals input. Even 3 × 2.7 A = 8.1 A exceeds it: use separately fused power injection, common ground and correct pinout. Not RS485. Ukraine: local seller; confirm inventory and lead time at order."
+        "ru": "Производитель ограничивает адаптер 5 А, напряжение на выходе равно входному. Даже 3 × 2,7 А = 8,1 А превышают предел: отдельный ввод питания с предохранителями, общей землёй и правильной распиновкой. Не RS485. Украина: местный продавец; наличие и срок подтвердить при заказе. Альтернатива: Prom, 451,05 грн под заказ. Нужен USB-C кабель с данными для платы; взять кабель M06 при последовательных стендах или добавить второй для одновременной работы.",
+        "en": "Manufacturer limit is 5 A; output voltage equals input. Even 3 × 2.7 A = 8.1 A exceeds it: use separately fused power injection, common ground and correct pinout. Not RS485. Ukraine: local seller; confirm inventory and lead time at order. Alternative: Prom, UAH 451.05 on order. Provide a USB-C data cable; reuse the M06 cable for sequential benches or add a second for concurrent use."
       },
       "sources": [
         "https://www.waveshare.com/product/modules/motors-servos/bus-servo-adapter-a.htm",
-        "https://docs.waveshare.com/Bus_Servo_Adapter_A/FAQ"
+        "https://docs.waveshare.com/Bus_Servo_Adapter_A/FAQ",
+        "https://docs.waveshare.com/Bus_Servo_Adapter_A",
+        "https://prom.ua/ua/p3177364937-adapter-servoprivoda-dlya.html"
       ],
       "timing": {
         "ru": "Первое использование: L1. Дата — в календаре закупок выше.",
         "en": "First use: L1. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19",
+      "observed_on": "2026-12-03",
       "required_for": [
         {
           "stage": "L1",
           "task_ref": "L1a"
         }
-      ]
+      ],
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://evo.net.ua/bus-servo-adapter-a/",
+        "availability": "OutOfStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "ARM-XM540",
@@ -1025,22 +1042,22 @@
     {
       "id": "shared_petg",
       "title": {
-        "ru": "PETG 3DUN 1,75 мм, прозрачный, 1 кг",
-        "en": "3DUN PETG 1.75 mm, transparent, 1 kg"
+        "ru": "PETG 3DUN 1,75 мм, чёрный, 1 кг",
+        "en": "3DUN PETG 1.75 mm, black, 1 kg"
       },
       "group": "mechanics",
       "stage": "M05",
-      "price": 493.1,
+      "price": 437.2,
       "currency": "UAH",
-      "url": "https://voron.ua/uk/catalog/050286--plastik-filament-petg-175mm-tsvet-prozrachnyy-1-kg-flament-kolr-prozoriy-3dun",
+      "url": "https://www.voron.ua/uk/catalog/050276--plastik-filament-petg-175mm-tsvet-chernyy-1-kg-flament-kolr-chorniy-3dun",
       "seller": "Ворон / Voron",
       "quantity_text": {
         "ru": "1 катушка 1 кг сначала; остаток по массе из слайсера и фактическому браку, общий для трёх проектов.",
         "en": "One 1 kg spool first; remainder follows slicer mass and measured failed prints, shared by all three projects."
       },
       "status_label": {
-        "ru": "Карточка: в наличии / готов к отправке; количество партии не подтверждено.",
-        "en": "Listing: in stock / ready to ship; batch quantity unconfirmed."
+        "ru": "На карточке чёрного PETG указано наличие.",
+        "en": "The black PETG product page shows stock."
       },
       "classification_label": {
         "ru": "Обязательная позиция · вариант для подбора",
@@ -1059,7 +1076,14 @@
         "ru": "Первое использование: M05. Дата — в календаре закупок выше.",
         "en": "First use: M05. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://www.voron.ua/uk/catalog/050276--plastik-filament-petg-175mm-tsvet-chernyy-1-kg-flament-kolr-chorniy-3dun",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "tail_tpu",
@@ -1711,7 +1735,7 @@
       },
       "group": "bench",
       "stage": "M04",
-      "price": 1394.0,
+      "price": 1481,
       "currency": "UAH",
       "url": "https://masteram.com.ua/uk/digital-multimeter-uni-t-ut136cplus/",
       "seller": "masteram.com.ua",
@@ -1720,8 +1744,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "Склад Львов.",
-        "en": "Lviv warehouse."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -1742,10 +1766,10 @@
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-25",
+      "observed_on": "2026-12-03",
       "price_evidence": {
-        "method": "direct_product_structured_offer",
-        "checked_on": "2026-09-25",
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
         "url": "https://masteram.com.ua/uk/digital-multimeter-uni-t-ut136cplus/",
         "availability": "InStock",
         "quantity_tier": 1
@@ -1759,7 +1783,7 @@
       },
       "group": "bench",
       "stage": "M04",
-      "price": 2300.0,
+      "price": 2350,
       "currency": "UAH",
       "url": "https://masteram.com.ua/uk/mini-switching-dc-power-supply-masteram-hps305d/",
       "seller": "masteram.com.ua",
@@ -1768,8 +1792,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "Львов; прямая страница 2300 по акции, другие снимки 2557–2792.",
-        "en": "Lviv; direct page sale 2300, other snapshots 2557–2792."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -1788,10 +1812,10 @@
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-25",
+      "observed_on": "2026-12-03",
       "price_evidence": {
-        "method": "direct_product_structured_offer",
-        "checked_on": "2026-09-25",
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
         "url": "https://masteram.com.ua/uk/mini-switching-dc-power-supply-masteram-hps305d/",
         "availability": "InStock",
         "quantity_tier": 1
@@ -1800,41 +1824,48 @@
     {
       "id": "wb-solder",
       "title": {
-        "ru": "Handskit T12 MINI",
-        "en": "Handskit T12 MINI"
+        "ru": "Паяльная станция KSGER T12 V2.1S FX9501",
+        "en": "KSGER T12 V2.1S FX9501 soldering station"
       },
       "group": "bench",
       "stage": "M04",
-      "price": 1366,
+      "price": 2750,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod3938-cifrovaya-portativnaya-payalnaya-stanciya-t12-mini",
-      "seller": "arduino.ua",
+      "url": "https://www.radiomir.com.ua/soldering_equipment/soldering_stations/uKSGER-T12-V2%2C1S",
+      "seller": "Radiomir",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
         "en": "Shared tool / component"
       },
       "compatibility": {
-        "ru": "Мощность 72 Вт, жало T12-BK указано в комплекте. Подставка, очиститель, припой, флюс, оплётка, термостойкий коврик и вытяжка добавлены в список ниже. Уточнить комплектацию блока питания перед заказом.",
-        "en": "Rated 72 W; T12-BK tip is listed as included. Stand, cleaner, solder, flux, wick, heat-resistant mat and fume extraction are listed below. Confirm the power-supply bundle before ordering."
+        "ru": "Сетевое питание 220–240 В, встроенный БП. В комплекте станция, ручка, жало T12 и сетевой шнур. Подставка, коврик и вытяжка учтены отдельными строками.",
+        "en": "220–240 V mains supply with built-in power unit. Includes station, handle, T12 tip and power cord. Stand, mat and extraction are separate rows."
       },
       "notes": {
-        "ru": "",
-        "en": ""
+        "ru": "Замена Handskit T12 MINI, который у Arduino.ua отмечен как ожидаемый.",
+        "en": "Replaces the Handskit T12 MINI, listed as pending at Arduino.ua."
       },
       "sources": [],
       "timing": {
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://www.radiomir.com.ua/soldering_equipment/soldering_stations/uKSGER-T12-V2%2C1S",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-cutters",
@@ -2246,7 +2277,7 @@
       },
       "group": "motor",
       "stage": "M06",
-      "price": 149,
+      "price": 159,
       "currency": "UAH",
       "url": "https://arduino.ua/prod512-akselerometr-i-giroskop-mpu-6050-modyl-6dof",
       "seller": "arduino.ua",
@@ -2255,8 +2286,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -2277,35 +2308,42 @@
         "ru": "Первое использование: M06. Дата — в календаре закупок выше.",
         "en": "First use: M06. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://arduino.ua/prod512-akselerometr-i-giroskop-mpu-6050-modyl-6dof",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-motor",
       "title": {
-        "ru": "Учебный мотор-редуктор, 6 В, 50 об/мин",
-        "en": "Learning gearmotor, 6 V, 50 rpm"
+        "ru": "Учебный мотор GA12-N20-50, ном. 5 В, 50 об/мин",
+        "en": "GA12-N20-50 bench gearmotor, nominal 5 V, 50 rpm"
       },
       "group": "motor",
       "stage": "M07",
-      "price": 164,
+      "price": 206,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod3383-mikromotor-s-redyktorom-6v-50-rpm",
-      "seller": "arduino.ua",
+      "url": "https://www.nikom.biz/ua/product_A425003.html",
+      "seller": "NIKOM",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Опция / условный выбор",
         "en": "Optional / conditional choice"
       },
       "compatibility": {
-        "ru": "Энкодера нет. Для M07 нужны AS5600, диаметральный магнит и соосное крепление на D3 мм. Ток при остановленном валу неизвестен: измерить с ограничением тока. Не выбран для суставов; убрать при повторном использовании мотора проекта с энкодером.",
-        "en": "No encoder. M07 needs AS5600, diametric magnet and coaxial D3 mm mount. Stall current unknown: characterize with CC. Not chosen for robot joints; omit if reusing project encoder motor."
+        "ru": "Питание 3–6 В, номинал 5 В. Вал D-образный, 9 мм × 2,9 мм по таблице магазина. Энкодера нет: нужны AS5600, диаметральный магнит и крепление под фактический вал. Измерить ток с ограничением до выбора рабочего режима драйвера.",
+        "en": "Supply 3–6 V, nominal 5 V. Seller table gives a 9 mm by 2.9 mm D shaft. Add the AS5600, diametric magnet and mount to suit the actual shaft. Measure current with limiting before selecting the driver operating point."
       },
       "notes": {
         "ru": "",
@@ -2316,7 +2354,14 @@
         "ru": "Первое использование: M07. Дата — в календаре закупок выше.",
         "en": "First use: M07. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://www.nikom.biz/ua/product_A425003.html",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-driver",
@@ -2326,25 +2371,25 @@
       },
       "group": "motor",
       "stage": "M07",
-      "price": 42,
+      "price": 46,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod3697-draiver-dvigatelei-dvyhkanalnii-drv8833",
-      "seller": "arduino.ua",
+      "url": "https://modules-ua.com/dvigateli-i-drajvera/dvuhkanalnij-drajver-dvigatelej-na-drv8833",
+      "seller": "Modules.ua",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Опция / условный выбор",
         "en": "Optional / conditional choice"
       },
       "compatibility": {
-        "ru": "Диапазон питания микросхемы TI DRV8833: 2,7–10,8 В; управление сигналами 3,3 В, питание учебного двигателя — 6 В. Пиковые 2 А для микросхемы не гарантируют такой длительный ток всей платы. Проверить цепь измерения тока: наличие и настройка ограничения тока на конкретном модуле не подтверждены.",
-        "en": "TI VM 2.7–10.8 V, 3.3 V control; bench at 6 V. 2 A IC peak is not guaranteed carrier continuous current. Check sense routing: configured current limiting is unconfirmed."
+        "ru": "Диапазон питания микросхемы TI DRV8833: 2,7–10,8 В; управление сигналами 3,3 В, питание учебного двигателя — 5 В номинально. Пиковые 2 А для микросхемы не гарантируют такой длительный ток всей платы. Проверить цепь измерения тока: наличие и настройка ограничения тока на конкретном модуле не подтверждены.",
+        "en": "TI VM 2.7–10.8 V, 3.3 V control; bench at nominal 5 V. 2 A IC peak is not guaranteed carrier continuous current. Check sense routing: configured current limiting is unconfirmed."
       },
       "notes": {
         "ru": "",
@@ -2357,7 +2402,14 @@
         "ru": "Первое использование: M07. Дата — в календаре закупок выше.",
         "en": "First use: M07. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://modules-ua.com/dvigateli-i-drajvera/dvuhkanalnij-drajver-dvigatelej-na-drv8833",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-encoder",
@@ -2448,7 +2500,7 @@
       },
       "group": "motor",
       "stage": "M06",
-      "price": 426,
+      "price": 431,
       "currency": "UAH",
       "url": "https://arduino.ua/prod7389-usb-logichnii-analizator-weact-dla-mini-24mhz-8-kanaliv",
       "seller": "arduino.ua",
@@ -2457,8 +2509,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
+        "en": "Seller page shows stock. Recheck before ordering."
       },
       "classification_label": {
         "ru": "Опция / условный выбор",
@@ -2469,15 +2521,22 @@
         "en": "3.3 V digital signals; verify cables/clips and OS. Do not connect to motor outputs. Analog spikes require oscilloscope access; no costly scope purchase initially."
       },
       "notes": {
-        "ru": "",
-        "en": ""
+        "ru": "Подготовить к M06 для обязательных измерений M06.2 и M06.4. Подойдёт уже имеющийся или одолженный анализатор с декодированием выбранной шины, захватом двух GPIO и программой для твоего Mac.",
+        "en": "Have access by M06 for the required M06.2 and M06.4 measurements. An owned or borrowed analyzer is sufficient if it decodes the selected bus, captures two GPIO signals and works with your Mac."
       },
       "sources": [],
       "timing": {
         "ru": "Первое использование: M06. Дата — в календаре закупок выше.",
         "en": "First use: M06. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-03",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-03",
+        "url": "https://arduino.ua/prod7389-usb-logichnii-analizator-weact-dla-mini-24mhz-8-kanaliv",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-uart",
@@ -2628,11 +2687,12 @@
         "en": "Listing explicitly specifies 44 pins, 64×28 mm and N16R8: 16 MB flash / 8 MB PSRAM. 3.3 V GPIO. Supply logic via 5 V USB-C; motor 12 V is separate. Pololu 4755 encoders powered at 5 V need A/B conversion to 3.3 V and common GND. S3 has four PCNT units: two quadrature encoders per node fit; six on one board are not claimed by this architecture."
       },
       "notes": {
-        "ru": "Нужны кабель USB-C с передачей данных, стабильное питание логики и четыре канала согласования уровней A/B на узел. Для первого стенда использовать USB-связь с MacBook Pro; при расширении — три USB-подключения через концентратор. CAN — отдельная опция из списка, только после выбора этой архитектуры. Перед покупкой ещё двух плат проверить маркировку, память, распиновку, счёт двух энкодеров, ШИМ, АЦП, останов, сторожевой таймер и задержку связи. GPIO35–37 заняты Octal PSRAM; исключить также выводы памяти, USB19/20, загрузки и светодиодов. 44 контакта платы не означают 44 свободных GPIO.",
-        "en": "Provide a USB-C data cable, stable logic power and four encoder level-shifting channels per node. Use USB to the MacBook Pro for the first bench; expand to three USB connections through a hub. CAN is a separately listed option only if that architecture is selected. Before buying two more boards, check labels, memory, pinout, two-encoder counting, PWM, ADC, stop, watchdog and communication latency. GPIO35–37 are occupied by Octal PSRAM; also exclude memory, USB19/20, boot and LED pins. 44 board contacts do not mean 44 available GPIOs."
+        "ru": "Нужны кабель USB-C с передачей данных, стабильное питание логики и четыре канала согласования уровней A/B на узел. Для первого стенда использовать USB-связь с MacBook Pro; при расширении — три USB-подключения через концентратор. CAN — отдельная опция из списка, только после выбора этой архитектуры. Перед покупкой ещё двух плат проверить маркировку, память, распиновку, счёт двух энкодеров, ШИМ, АЦП, останов, сторожевой таймер и задержку связи. GPIO35–37 заняты Octal PSRAM; исключить также выводы памяти, USB19/20, загрузки и светодиодов. 44 контакта платы не означают 44 свободных GPIO. Запасной продавец для M06: Printec, 432,18 грн на публичной карточке. У этой ревизии другой размер, неприпаянные гребёнки и разъём U.FL под внешнюю антенну. Оснастку и PCB делать по купленной плате.",
+        "en": "Provide a USB-C data cable, stable logic power and four encoder level-shifting channels per node. Use USB to the MacBook Pro for the first bench; expand to three USB connections through a hub. CAN is a separately listed option only if that architecture is selected. Before buying two more boards, check labels, memory, pinout, two-encoder counting, PWM, ADC, stop, watchdog and communication latency. GPIO35–37 are occupied by Octal PSRAM; also exclude memory, USB19/20, boot and LED pins. 44 board contacts do not mean 44 available GPIOs. M06 backup seller: Printec, UAH 432.18 on the public listing. This revision has different dimensions, unsoldered headers and an external-antenna U.FL connector. Design fixtures and PCB to the board actually bought."
       },
       "sources": [
-        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html"
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+        "https://printec.ua/ua/p3039085903-plata-razrabotki-esp32.html"
       ],
       "timing": {
         "ru": "Первое использование: M06. Дата — в календаре закупок выше.",
@@ -8838,9 +8898,58 @@
           "task_ref": "T04"
         }
       ]
+    },
+    {
+      "id": "mech-t12-insert-tip",
+      "title": {
+        "ru": "Картридж T12 с насадкой M3 для термовставок",
+        "en": "T12 heat-set insert cartridge with M3 tip"
+      },
+      "group": "mechanics",
+      "stage": "M05",
+      "price": 590,
+      "currency": "UAH",
+      "url": "https://3dcomponent.com.ua/instrumenty-aksesuary/komplekt-vpaiuvannia-vtulok-m2-m8-kartrydzh-t12",
+      "seller": "3DComponent",
+      "quantity_text": {
+        "ru": "1 комплект при отсутствии подходящей оправки M3.",
+        "en": "One set if a suitable M3 tool is unavailable."
+      },
+      "status_label": {
+        "ru": "Карточка продавца показывает наличие; проверить перед заказом.",
+        "en": "Seller page shows stock; recheck before ordering."
+      },
+      "classification_label": {
+        "ru": "По оснащённости",
+        "en": "Depending on existing tools"
+      },
+      "compatibility": {
+        "ru": "Комплект T12 для монтажа резьбовых вставок. Сверить посадку с ручкой паяльной станции и подобрать наконечник M3. Сначала проверить глубину и перпендикулярность на пробной детали.",
+        "en": "T12 cartridge for heat-set inserts. Verify handle fit, select the M3 tip, and test depth and alignment on a coupon."
+      },
+      "notes": {
+        "ru": "Термовставки и винты учтены отдельно. Нужна одна оснастка для всех проектов.",
+        "en": "Inserts and screws are already budgeted separately. One tool serves all projects."
+      },
+      "sources": [],
+      "timing": {
+        "ru": "К M05, перед первой серией деталей с термовставками.",
+        "en": "By M05, before the first set of parts with heat-set inserts."
+      },
+      "observed_on": "2026-12-03"
     }
   ],
   "dependency_notes": [
+    {
+      "title": {
+        "ru": "Проверка закупок 03.12.2026",
+        "en": "Procurement review, 3 December 2026"
+      },
+      "detail": {
+        "ru": "Уточнены ключевые позиции M04–M07. Корзина M04 сочетает перепроверенные цены и прежние оценки расходников; доставка отдельно. До M05 снять модель Creality и проверить профиль PETG. До M06 проверить разъёмы Mac, USB-C кабель с данными, подключение анализатора и наличие щупов. До M07 подтвердить ток мотора, совместимость H-моста и геометрию магнитного узла. Крупные партии привода заказывать после проверки первого узла.",
+        "en": "Key M04–M07 items were refreshed. The M04 basket combines rechecked listings with earlier consumable estimates. Shipping is separate. Before M05 confirm the Creality model and PETG profile. Before M06 check Mac ports, a data USB-C cable, analyzer connectivity and probes. Before M07 confirm motor current, H-bridge suitability and the magnetic mount geometry. Order larger actuator batches after validating the first assembly."
+      }
+    },
     {
       "title": {
         "ru": "Что уже есть и как использовать MacBook Pro",
@@ -8985,17 +9094,51 @@
         "en": "Spools, hubs/couplings, tensioners, brackets, spacers, exact shaft/screw lengths and bearing counts require CAD. Prevent multilayer winding; do not apply tendon radial load to the gearbox without verification. Buy after drawing release and one-section testing."
       },
       "sources": []
+    },
+    {
+      "title": {
+        "ru": "Оснастка для вставок, питание и кабели стенда",
+        "en": "Insert tooling, bench power and cables"
+      },
+      "detail": {
+        "ru": "До M05 проверить наличие наконечника T12 для установки M3. До M06 проверить щупы анализатора и общий провод, а перед L1 выделить USB-C кабель с данными для адаптера. Щупы БП перечислены в комплекте продавца; докупать только при несовместимости с выбранным вводом.",
+        "en": "Check for an M3 insert tip by M05. Verify analyzer clips and ground by M06 and assign a USB-C data cable to the adapter before L1. The supply lists leads in the box; buy extras only if the selected input requires them."
+      },
+      "sources": [
+        "https://masteram.com.ua/uk/mini-switching-dc-power-supply-masteram-hps305d/",
+        "https://docs.waveshare.com/Bus_Servo_Adapter_A"
+      ]
+    },
+    {
+      "title": {
+        "ru": "Что заказывать после снятия размеров",
+        "en": "Parts to order after measuring"
+      },
+      "detail": {
+        "ru": "По CAD выпустить ведомость на стойки, винты и проставки каждой ноги; на опоры, валы, осевой крепёж, муфту, тормоз или компенсатор плеча; на барабаны, направляющие, анкеры троса и крепления секций хвоста. Указать материал, размеры, количество и запас. Перед тиражированием напечатать или заказать один образец и проверить посадку.",
+        "en": "Release CAD-based quantities for leg standoffs, fasteners and spacers; arm supports, shafts, axial retention, coupling and shoulder brake or counterbalance; and tail drums, guides, tendon anchors and section mounts. Record material, dimensions, quantities and spares. Fabricate one sample and check fit before replication."
+      }
+    },
+    {
+      "title": {
+        "ru": "Количество по узлам и запас",
+        "en": "Per-assembly quantities and spares"
+      },
+      "detail": {
+        "ru": "Проверять общий запас по одновременно собранным стендам. Один концевик с учебного стенда можно переставить для первой ноги; если стенды работают параллельно, считать его отдельно. После квалификации партии заложить запасные предохранители утверждённых номиналов, один совместимый кабель шины и крепёж критических размеров. Запасной сервопривод оценить по сроку замены и бюджету после G1.",
+        "en": "Check shared stock against benches that stay assembled at the same time. Transfer a bench limit switch to the first leg if it is available; count it separately when rigs operate in parallel. After qualifying the batch, allow spare fuses of approved ratings, one compatible bus cable and critical fasteners. Evaluate a spare servo after G1 against replacement lead time and cost."
+      }
     }
   ],
   "baseline_hours_unchanged": 2591.6666666666665,
-  "first_basket_subtotal_uah": 22319.5,
+  "first_basket_subtotal_uah": 23840.5,
   "updated_on": "2026-10-04",
   "first_basket_unpriced_rows": 0,
   "budget_note": {
-    "ru": "Для всех 38 ранее неоценённых строк подобраны товары с опубликованными ценами либо указан повторный расход уже учтённых материалов. Сумма каждой карточки относится только к её перечисленному составу и этапу; альтернативы не складываются. Валюты сохранены отдельно. Доставка, импортные платежи, работа и дополнительные детали после CAD не включены. Комплект образца не означает готовую спецификацию всего робота. Минимальная сумма заказа отдельных магазинов раскрыта в карточках; недостающая до неё сумма не добавлена как неуказанный товар. Для некоторых комплектов поэтому потребуется объединённый заказ.",
-    "en": "All 38 previously unpriced rows now have products with published prices or explicitly reuse already budgeted materials. Each card totals only its listed components and stage; alternatives are excluded. Currencies remain separate. Shipping, import charges, labour and extra parts defined after CAD are excluded. A prototype kit is not the final bill of materials for a complete robot. Seller order minima are disclosed in the cards; any shortfall is not added as unspecified goods. Some kits therefore require a combined order."
+    "ru": "Для всех 38 ранее неоценённых строк подобраны товары с опубликованными ценами либо указан повторный расход уже учтённых материалов. Сумма каждой карточки относится только к её перечисленному составу и этапу; альтернативы не складываются. Валюты сохранены отдельно. Доставка, импортные платежи, работа и дополнительные детали после CAD не включены. Комплект образца не означает готовую спецификацию всего робота. Минимальная сумма заказа отдельных магазинов раскрыта в карточках; недостающая до неё сумма не добавлена как неуказанный товар. Для некоторых комплектов поэтому потребуется объединённый заказ. Цены ST3215 в таблице относятся к недоступной карточке EVONET. Сценарий при 2 595–2 755 грн за привод: 7 785–8 265 грн за 3, 31 140–33 060 грн за 12 и 46 710–49 590 грн за 18. Альтернативные предложения и сроки требуют подтверждения.",
+    "en": "All 38 previously unpriced rows now have products with published prices or explicitly reuse already budgeted materials. Each card totals only its listed components and stage; alternatives are excluded. Currencies remain separate. Shipping, import charges, labour and extra parts defined after CAD are excluded. A prototype kit is not the final bill of materials for a complete robot. Seller order minima are disclosed in the cards; any shortfall is not added as unspecified goods. Some kits therefore require a combined order. The ST3215 figures in the table use an out-of-stock EVONET listing. At UAH 2,595–2,755 each, budget UAH 7,785–8,265 for 3, 31,140–33,060 for 12 and 46,710–49,590 for 18. Confirm alternative quotes and lead times."
   },
-  "first_basket_without_workplace_uah": 14370.5,
+  "first_basket_without_workplace_uah": 15891.5,
   "market_checked_on": "2026-09-25",
   "market_price_updates": [
     {

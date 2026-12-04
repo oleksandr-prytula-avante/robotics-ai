@@ -2789,8 +2789,8 @@
             "M06.U2"
           ],
           "result": {
-            "ru": "Измеренные GPIO/PWM/ADC/энкодер и реальный IMU; один выбранный интерфейс датчика и основной транспорт с проверенными единицами/таймаутами.",
-            "en": "Measured GPIO/PWM/ADC/encoder and a real IMU; one sensor interface and primary transport with verified units/timeouts."
+            "ru": "Измерь GPIO, PWM, ADC и энкодер на стенде с реальным IMU. По даташиту выбери настройки интерфейса датчика и проверь единицы измерения и таймауты основного транспорта. Сохрани декодированную запись одного чтения регистра с логического анализатора: подпиши линии, частоту и ответ датчика. На стенде с отключённым приводом отключи датчик между запусками, запиши реакцию прошивки на отсутствие ответа или недостоверные данные и проверь восстановление после подключения.",
+            "en": "Measure GPIO, PWM, ADC and encoder signals on the bench with a real IMU. Use the datasheet to configure the sensor interface and verify units and timeouts on the primary transport. Save one decoded logic-analyzer capture of a register read, with the lines, frequency and sensor response annotated. With the actuator disconnected, disconnect the sensor between runs, record the firmware response to a missing reply or invalid data, and verify recovery after reconnecting."
           },
           "required_prerequisites": [
             "M04"
@@ -2837,8 +2837,8 @@
             "M06.U4"
           ],
           "result": {
-            "ru": "Минимальная структура RTOS, измеренные разброс задержек и соблюдение сроков под нагрузкой, обработка переполнения и физическая проверка сторожевого таймера до и после перезагрузки.",
-            "en": "Minimal RTOS structure, measured jitter/deadlines under load, overflow handling and physical watchdog checks before/after reboot."
+            "ru": "Раздели периодическую задачу и телеметрию в FreeRTOS. Объясни выбор приоритетов и зачем очередь передаёт данные, а мьютекс защищает общий ресурс. До прогона задай период и дедлайн. На стенде с отключённым приводом сними логическим анализатором GPIO-метки начала и конца задачи в штатном режиме и при принудительном заполнении очереди. Сравни разброс периода, максимальное время выполнения и число пропусков дедлайна. Зафиксируй политику переполнения и счётчик потерь, проверь отсутствие блокировки защитной задачи и физически проверь watchdog до и после перезагрузки.",
+            "en": "Separate the periodic task and telemetry in FreeRTOS. Explain the priority choices and when a queue transfers data or a mutex protects a shared resource. Set the period and deadline before testing. With the actuator disconnected, capture GPIO markers at the start and end of the task with a logic analyzer under normal conditions and while forcing the queue full. Compare period jitter, maximum execution time and missed deadlines. Record the overflow policy and loss counter, verify that the protective task never blocks on telemetry, and physically check the watchdog before and after reboot."
           },
           "required_prerequisites": [
             "M04"
@@ -11283,8 +11283,8 @@
                 "M06.U2"
               ],
               "result": {
-                "ru": "Измеренные GPIO/PWM/ADC/энкодер и реальный IMU; один выбранный интерфейс датчика и основной транспорт с проверенными единицами/таймаутами.",
-                "en": "Measured GPIO/PWM/ADC/encoder and a real IMU; one sensor interface and primary transport with verified units/timeouts."
+                "ru": "Измерь GPIO, PWM, ADC и энкодер на стенде с реальным IMU. По даташиту выбери настройки интерфейса датчика и проверь единицы измерения и таймауты основного транспорта. Сохрани декодированную запись одного чтения регистра с логического анализатора: подпиши линии, частоту и ответ датчика. На стенде с отключённым приводом отключи датчик между запусками, запиши реакцию прошивки на отсутствие ответа или недостоверные данные и проверь восстановление после подключения.",
+                "en": "Measure GPIO, PWM, ADC and encoder signals on the bench with a real IMU. Use the datasheet to configure the sensor interface and verify units and timeouts on the primary transport. Save one decoded logic-analyzer capture of a register read, with the lines, frequency and sensor response annotated. With the actuator disconnected, disconnect the sensor between runs, record the firmware response to a missing reply or invalid data, and verify recovery after reconnecting."
               },
               "required_prerequisites": [
                 "M04"
@@ -11325,8 +11325,8 @@
                 "M06.U4"
               ],
               "result": {
-                "ru": "Минимальная структура RTOS, измеренные разброс задержек и соблюдение сроков под нагрузкой, обработка переполнения и физическая проверка сторожевого таймера до и после перезагрузки.",
-                "en": "Minimal RTOS structure, measured jitter/deadlines under load, overflow handling and physical watchdog checks before/after reboot."
+                "ru": "Раздели периодическую задачу и телеметрию в FreeRTOS. Объясни выбор приоритетов и зачем очередь передаёт данные, а мьютекс защищает общий ресурс. До прогона задай период и дедлайн. На стенде с отключённым приводом сними логическим анализатором GPIO-метки начала и конца задачи в штатном режиме и при принудительном заполнении очереди. Сравни разброс периода, максимальное время выполнения и число пропусков дедлайна. Зафиксируй политику переполнения и счётчик потерь, проверь отсутствие блокировки защитной задачи и физически проверь watchdog до и после перезагрузки.",
+                "en": "Separate the periodic task and telemetry in FreeRTOS. Explain the priority choices and when a queue transfers data or a mutex protects a shared resource. Set the period and deadline before testing. With the actuator disconnected, capture GPIO markers at the start and end of the task with a logic analyzer under normal conditions and while forcing the queue full. Compare period jitter, maximum execution time and missed deadlines. Record the overflow policy and loss counter, verify that the protective task never blocks on telemetry, and physically check the watchdog before and after reboot."
               },
               "required_prerequisites": [
                 "M04"

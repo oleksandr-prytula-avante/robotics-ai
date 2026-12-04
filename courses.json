@@ -97,7 +97,7 @@
       "title": "Crash Course Electronics and PCB Design",
       "instructor": "Andre LaMothe",
       "duration": "112h",
-      "updated": "2026-07",
+      "updated": "2026-11",
       "language": "English",
       "rating": 4.7,
       "ratings": 19631,
@@ -235,10 +235,10 @@
       "ratings": 1419,
       "price_usd_snapshot": 11.99,
       "purchase_verified": true,
-      "tier": "selected",
+      "tier": "optional",
       "watch": {
-        "ru": "Механическая модель, DC-мотор, передаточные функции и PID.",
-        "en": "Mechanical modelling, DC motor, transfer functions and PID."
+        "ru": "При необходимости посмотреть моделирование, переходный отклик и вводный PID. Основной источник — Feedback Systems и задачи на своём стенде.",
+        "en": "Use for a refresher on modeling, transient response and introductory PID. Use Feedback Systems and your own bench exercises as the primary route."
       },
       "limitations": {
         "ru": "Старый курс с MATLAB/Simulink. Формулы переносить в Python; дискретизацию, насыщение, watchdog и задержки отработать отдельно.",
@@ -259,8 +259,8 @@
       "purchase_verified": true,
       "tier": "selected",
       "watch": {
-        "ru": "Сначала линейный KF, ковариации и настройка; EKF/UKF — для углубления. Есть реализация C++.",
-        "en": "Start with linear KF, covariance and tuning; reserve EKF/UKF for deeper study. Includes C++ implementation."
+        "ru": "После условной вероятности, ковариации и дискретного линейного KF выбрать прогноз, коррекцию и EKF для нужной модели.",
+        "en": "After conditional probability, covariance and the discrete linear KF, study prediction, correction and the EKF for the model you need."
       },
       "limitations": {
         "ru": "Нужны линейная алгебра и вероятность. Пример автомобиля не заменяет калибровку IMU и проверку наблюдаемости наклона ноги.",
@@ -281,8 +281,8 @@
       "purchase_verified": true,
       "tier": "selected",
       "watch": {
-        "ru": "TF, URDF/xacro, RViz, новая ветка Gazebo, bridge и датчики.",
-        "en": "TF, URDF/xacro, RViz, the new Gazebo branch, bridge and sensors."
+        "ru": "TF, URDF, RViz и современный Gazebo для Jazzy/Harmonic. Архивный раздел Gazebo Classic пропустить.",
+        "en": "Study TF, URDF, RViz and modern Gazebo for Jazzy/Harmonic. Skip the archived Gazebo Classic section."
       },
       "limitations": {
         "ru": "В общей длительности есть 4 ч 19 мин старого Gazebo Classic. Этот блок пропустить; работать по ветке нового Gazebo.",
@@ -361,7 +361,7 @@
       "title": "Robotics and ROS 2 - Learn by Doing! Manipulators",
       "instructor": "Antonio Brandi",
       "duration": "21h 41m",
-      "updated": "2026-01",
+      "updated": "2026-11",
       "language": "English",
       "rating": 4.3,
       "ratings": 902,
@@ -373,8 +373,8 @@
         "en": "Kinematics, digital twin, assembly, serial interface, ros2_control and MoveIt."
       },
       "limitations": {
-        "ru": "Выбирать Jazzy/24.04; есть также Humble. Alexa/cloud пропустить. Учебная рука не доказывает грузоподъёмность своей конструкции.",
-        "en": "Choose Jazzy/24.04; a Humble path also exists. Skip Alexa/cloud. The teaching arm does not validate your own payload design."
+        "ru": "Часть установки показана на Humble/Ubuntu 22.04. Практику выполнять на Jazzy/Ubuntu 24.04 с собственной моделью.",
+        "en": "Some setup uses Humble/Ubuntu 22.04. Do the exercises on Jazzy/Ubuntu 24.04 with your own model."
       }
     },
     {
@@ -391,8 +391,8 @@
       "purchase_verified": true,
       "tier": "selected",
       "watch": {
-        "ru": "OpenCV: изображения, пороги, морфология, контуры, признаки и трекинг.",
-        "en": "OpenCV images, thresholds, morphology, contours, features and tracking."
+        "ru": "Классический OpenCV: кадры, фильтры, морфология, контуры. Калибровку и оценку позы отработать на своих кадрах по документации OpenCV. Keras/TensorFlow пропустить: модель в плане на PyTorch.",
+        "en": "Watch classical OpenCV: frames, filters, morphology and contours. Use the OpenCV docs to practise calibration and pose estimation on your own images. Skip Keras/TensorFlow because the plan uses PyTorch."
       },
       "limitations": {
         "ru": "Классическая часть полезна, зависимости старые. TensorFlow-блок пропустить; полную метрическую и hand–eye калибровку дополнить отдельно.",
@@ -493,7 +493,7 @@
       "title": "Mastering Microcontroller and Embedded Driver Development",
       "instructor": "FastBit Embedded Brain Academy / Kiran Nayak",
       "duration": "28h 34m",
-      "updated": "2026-10",
+      "updated": "2026-11",
       "language": "English",
       "rating": 4.6,
       "ratings": 13562,
@@ -605,8 +605,8 @@
       ],
       "status": "partial",
       "note": {
-        "ru": "Связать момент/передачу с моделью и PID. Идентификация, насыщение и нагрев должны быть измерены на одном приводе.",
-        "en": "Connect torque/gearing to the model and PID. Measure identification, saturation and heating on one actuator."
+        "ru": "Связать момент и передачу с моделью привода. Теория — по Feedback Systems, видео Control Systems Made Simple — для повторения PID. Проверить идентификацию, насыщение и нагрев на одном приводе.",
+        "en": "Connect torque and gearing to the actuator model. Use Feedback Systems for theory and Control Systems Made Simple for PID review. Verify identification, saturation and heating on one actuator."
       },
       "title": {
         "ru": "Один привод: стенд, управление и идентификация",
@@ -1447,5 +1447,300 @@
   ],
   "learning_path": "learning-path.json",
   "materials_updated_on": "2026-11-11",
-  "public_pages_rechecked_on": "2026-11-18"
+  "public_pages_rechecked_on": "2026-12-03",
+  "academic_route": [
+    {
+      "title": {
+        "ru": "Матанализ и дифференциальные уравнения",
+        "en": "Calculus and differential equations"
+      },
+      "stages": [
+        "M02",
+        "M10"
+      ],
+      "watch": [
+        {
+          "title": "Become a Calculus 1 Master",
+          "url": "https://www.udemy.com/course/calculus1/",
+          "selection": {
+            "ru": "По диагностике: производная, определённый интеграл и основная теорема анализа.",
+            "en": "If needed after a diagnostic: derivatives, definite integrals and the fundamental theorem of calculus."
+          }
+        },
+        {
+          "title": "Become a Calculus 2 Master",
+          "url": "https://www.udemy.com/course/calculus-2/",
+          "selection": {
+            "ru": "Техники интегрирования, несобственные интегралы, последовательности, ряды и формула Тейлора.",
+            "en": "Integration techniques, improper integrals, sequences, series and Taylor series."
+          }
+        },
+        {
+          "title": "Become a Calculus 3 Master",
+          "url": "https://www.udemy.com/course/calculus-3/",
+          "selection": {
+            "ru": "Частные производные, градиент, правило цепочки, кратные интегралы.",
+            "en": "Partial derivatives, gradients, the chain rule and multiple integrals."
+          }
+        },
+        {
+          "title": "Become a Differential Equations Master",
+          "url": "https://www.udemy.com/course/differential-equations-master/",
+          "selection": {
+            "ru": "Уравнения первого и второго порядка, системы ОДУ и преобразование Лапласа.",
+            "en": "First- and second-order equations, systems of ODEs and the Laplace transform."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "OpenStax Calculus, Vol. 2",
+          "url": "https://openstax.org/details/books/calculus-volume-2",
+          "selection": {
+            "ru": "Техники интегрирования, последовательности, степенные ряды и введение в ОДУ. Решать задачи после разделов.",
+            "en": "Read integration techniques, sequences, power series and introductory ODEs. Solve the section exercises."
+          }
+        },
+        {
+          "title": "OpenStax Calculus, Vol. 3",
+          "url": "https://openstax.org/details/books/calculus-volume-3",
+          "selection": {
+            "ru": "Многомерные производные, градиент, кратные интегралы и векторный анализ.",
+            "en": "Read derivatives of several variables, gradients, multiple integrals and vector calculus."
+          }
+        },
+        {
+          "title": "MIT 18.03SC",
+          "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+          "selection": {
+            "ru": "Конспекты и задачи по линейным системам, фазовой плоскости и Лапласу.",
+            "en": "Use the notes and problems on linear systems, phase portraits and Laplace transforms."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Решить модель массы, пружины и демпфера аналитически и численно, сравнить переходные процессы.",
+        "en": "Solve a mass–spring–damper model analytically and numerically and compare the transients."
+      }
+    },
+    {
+      "title": {
+        "ru": "Физика и лабораторные",
+        "en": "Physics and laboratory work"
+      },
+      "stages": [
+        "M04",
+        "M07"
+      ],
+      "watch": [
+        {
+          "title": "MIT 8.01SC Classical Mechanics",
+          "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+          "selection": {
+            "ru": "Законы Ньютона, энергия, импульс, вращение и колебания.",
+            "en": "Newton’s laws, energy, momentum, rotation and oscillations."
+          }
+        },
+        {
+          "title": "MIT 8.02 Electricity and Magnetism",
+          "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/",
+          "selection": {
+            "ru": "Поле, потенциал, ёмкость, магнитное поле и индукция.",
+            "en": "Fields, potential, capacitance, magnetic fields and induction."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "OpenStax University Physics, Vol. 1",
+          "url": "https://openstax.org/details/books/university-physics-volume-1",
+          "selection": {
+            "ru": "Механика, вращение, колебания. Решить расчётные задачи перед опытами.",
+            "en": "Mechanics, rotation and oscillations. Solve problems before lab work."
+          }
+        },
+        {
+          "title": "OpenStax University Physics, Vol. 2",
+          "url": "https://openstax.org/details/books/university-physics-volume-2",
+          "selection": {
+            "ru": "Электростатика, цепи постоянного тока, магнитные поля и индукция.",
+            "en": "Electrostatics, DC circuits, magnetic fields and induction."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Сдать два отчёта по механическому и электрическому переходным процессам с повторными измерениями и оценкой неопределённости.",
+        "en": "Write two lab reports on mechanical and electrical transients with repeated measurements and uncertainty estimates."
+      }
+    },
+    {
+      "title": {
+        "ru": "Инженерная механика и прочность",
+        "en": "Engineering mechanics and strength of materials"
+      },
+      "stages": [
+        "M05",
+        "M07"
+      ],
+      "watch": [
+        {
+          "title": "Engineering Mechanics: Statics Complete",
+          "url": "https://www.udemy.com/course/engineering-mechanics-statics-complete-course-examples/",
+          "selection": {
+            "ru": "Диаграммы свободного тела, равновесие, моменты и реакции опор.",
+            "en": "Free-body diagrams, equilibrium, moments and support reactions."
+          }
+        },
+        {
+          "title": "MIT 2.003SC Engineering Dynamics",
+          "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/",
+          "selection": {
+            "ru": "Кинематика и динамика твёрдого тела, инерция и колебания.",
+            "en": "Rigid-body kinematics and dynamics, inertia and vibration."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "MIT 2.001 Mechanics & Materials I",
+          "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/",
+          "selection": {
+            "ru": "Конспекты и задачи по напряжению, деформации, изгибу и кручению.",
+            "en": "Notes and problems on stress, strain, bending and torsion."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Предсказать прогиб и нагрузку на привод одного узла и сравнить со стендом.",
+        "en": "Predict deflection and actuator load for one joint and compare with bench measurements."
+      }
+    },
+    {
+      "title": {
+        "ru": "Структуры данных и алгоритмы",
+        "en": "Data structures and algorithms"
+      },
+      "stages": [
+        "M01",
+        "M15"
+      ],
+      "watch": [
+        {
+          "title": "Mastering Data Structures & Algorithms using C and C++",
+          "url": "https://www.udemy.com/course/datastructurescncpp/",
+          "selection": {
+            "ru": "Сложность, хеширование, очереди, деревья, кучи и сортировки.",
+            "en": "Complexity, hashing, queues, trees, heaps and sorting."
+          }
+        },
+        {
+          "title": "MIT 6.006 Introduction to Algorithms",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+          "selection": {
+            "ru": "Графы, BFS, DFS, кратчайшие пути и динамическое программирование.",
+            "en": "Graphs, BFS, DFS, shortest paths and dynamic programming."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "MIT 6.006: конспекты / lecture notes",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+          "selection": {
+            "ru": "Читать главы по графам и решать задачи до реализации поиска.",
+            "en": "Read the graph notes and solve the problems before writing search code."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Реализовать Dijkstra и A* для одной карты, проверить стоимость пути и сравнить время, память и число посещений.",
+        "en": "Implement Dijkstra and A* on one map, check path cost and compare time, memory and visited nodes."
+      }
+    },
+    {
+      "title": {
+        "ru": "Схемотехника, управление и оценка состояния",
+        "en": "Circuits, feedback and state estimation"
+      },
+      "stages": [
+        "M04",
+        "M06",
+        "M07",
+        "M10"
+      ],
+      "watch": [
+        {
+          "title": "MIT 6.002 Circuits and Electronics",
+          "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+          "selection": {
+            "ru": "Узловой анализ, RC/RL, частотный отклик и фильтры.",
+            "en": "Nodal analysis, RC/RL circuits, frequency response and filters."
+          }
+        },
+        {
+          "title": "Advanced Kalman Filtering and Sensor Fusion",
+          "url": "https://www.udemy.com/course/advanced-kalman-filtering-and-sensor-fusion/",
+          "selection": {
+            "ru": "Выборочно после условной вероятности, ковариации и линейного дискретного фильтра.",
+            "en": "Use selected sections after conditional probability, covariance and the discrete linear filter."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "Åström & Murray — Feedback Systems",
+          "url": "https://fbswiki.org/wiki/index.php/Main_Page",
+          "selection": {
+            "ru": "Моделирование, устойчивость, дискретизация, PID, частотный отклик и состояние. Решить задачи по каждой изученной теме.",
+            "en": "Modeling, stability, discretization, PID, frequency response and state space. Solve problems for each selected topic."
+          }
+        },
+        {
+          "title": "Lynch & Park — Modern Robotics",
+          "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/",
+          "selection": {
+            "ru": "Главы 3–6 к кинематике, 8 к динамике, 10 к планированию и 11 к управлению.",
+            "en": "Chapters 3–6 for kinematics, 8 for dynamics, 10 for planning and 11 for control."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Сравнить расчёт, симуляцию и замер фильтра. Идентифицировать модель привода и проверить расчётный отклик регулятора под нагрузкой.",
+        "en": "Compare analysis, simulation and measurements for a filter. Identify an actuator model and test the predicted controller response under load."
+      }
+    },
+    {
+      "title": {
+        "ru": "Проектирование PCB при запуске TAIL_PCB",
+        "en": "PCB design if TAIL_PCB is scheduled"
+      },
+      "stages": [
+        "TAIL_PCB"
+      ],
+      "watch": [
+        {
+          "title": "PCB design with KiCad — updated for KiCad 9",
+          "url": "https://www.udemy.com/course/kicad-like-a-pro-3e/",
+          "selection": {
+            "ru": "Схема, посадочные места, разводка, ERC/DRC и производственные файлы. Интерфейс сверить со своей версией KiCad.",
+            "en": "Schematic, footprints, layout, ERC/DRC and fabrication files. Check the interface against your KiCad version."
+          }
+        }
+      ],
+      "read": [
+        {
+          "title": "KiCad — Getting Started",
+          "url": "https://docs.kicad.org/10.0/en/getting_started_in_kicad/getting_started_in_kicad.html",
+          "selection": {
+            "ru": "Схема, разводка, проверки и выпуск файлов. Сверить версию документации с установленной.",
+            "en": "Schematic, layout, checks and fabrication output. Match the documentation version to your installation."
+          }
+        }
+      ],
+      "check": {
+        "ru": "Подготовить схему, проверенную разводку, BOM и Gerber, затем сопоставить результаты платы и исходного стенда.",
+        "en": "Produce the schematic, checked layout, BOM and Gerbers, then compare the board with the original bench prototype."
+      }
+    }
+  ]
 }
