@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-09-25",
+  "checked_on": "2026-12-04",
   "method": "Public product-page GET plus seller/manufacturer search-index review; no login, checkout or order.",
   "scope": "Product URLs used in procurement.json, including alternatives. Technical documentation is outside this HTTP audit.",
   "counts": {

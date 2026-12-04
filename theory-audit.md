@@ -25,3 +25,22 @@
 Первичные источники. [Modern Robotics](https://modernrobotics.northwestern.edu/nu-gm-book-resource/) · [Feedback Systems](https://fbswiki.org/wiki/index.php/FBS) · [Underactuated Robotics](https://underactuated.mit.edu/) · [Неопределённость NIST](https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc5.htm) · [Групповая валидация](https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-iterators-for-grouped-data) · [ESP-IDF для ESP32-S3](https://docs.espressif.com/projects/esp-idf/en/v5.3.2/esp32s3/index.html)
 
 [Terrain Traversability Analysis и Footstep Planning — учебный маршрут гексапода](terrain-footstep-planning.md).
+
+## Что добавить для закрытия карьерных и академических пробелов
+
+Эти блоки не добавляются автоматически в календарь 2027 года. Их следует включать в ветку развития после измерения фактического темпа или использовать вместо части проекта, если приоритетом становится трудоустройство.
+
+| Пробел | Минимальный добавляемый блок | Доказательство результата |
+|---|---|---|
+| Embedded C++ и RTOS | C++17 на целевом MCU, CMake, unit-тесты, санитайзеры на host, FreeRTOS tasks/queues, ISR, watchdog, stack/heap watermark и fault injection | Воспроизводимый драйвер с измеренным worst-case execution time, переполнением очереди, восстановлением после сбоя и журналом таймингов |
+| Отладка нескольких MCU | Один host-инструментальный протокол, два MCU, логический анализатор, JTAG/SWD, трассировка времени и версия прошивки | Отчёт с синхронизацией часов, потерей пакетов, watchdog reset и диагностикой межконтроллерного отказа |
+| Управление | Модель состояния → дискретизация → наблюдаемость → PID/state feedback → насыщение и anti-windup → устойчивость и задержка | Расчёт, симуляция и независимый физический эксперимент на изменённой нагрузке |
+| Безопасность и EMC | Анализ опасностей, safe state, STO/аппаратная остановка, предохранители, токовые ограничения, E-stop, базовые требования ISO 12100/ISO 13849 и EMC-предположения | Матрица опасность → мера → тест, проверка отказов и осциллограммы шумов/переходных процессов |
+| Промышленное производство | DFM/DFA, допуски, крепёж, кабельная разводка, BOM с заменами, контроль версий CAD, повторяемая сборка и входной контроль | Одна ревизия изделия, инструкция сборки, контрольный лист и повторная сборка с теми же результатами |
+| SLAM и навигация | Вероятностная локализация, TF-временная согласованность, одометрия, loop closure, Nav2 costmap и recovery behavior | Набор записей rosbag с независимым маршрутом, метрики дрейфа, failure cases и воспроизводимый запуск |
+| Динамическая локомоция | Импульс и контакт, centroidal dynamics, force limits, переходы походки и проверка устойчивости при возмущении | Эксперимент с заранее заданным возмущением, измеренными контактами и границами применимости |
+| State estimation | Базовый KF/EKF, covariance/innovation, delayed data, outlier rejection, IMU bias и contact gating | Отдельный набор данных, NIS/ошибки, сравнение с baseline и явно сохранённые отказы |
+| Robotics AI | Другая задача или другой робот, групповой split, baseline, calibration, latency, reject/unknown, physical sim-to-real check | Публичный датасет/лог, конфигурация обучения, held-out test, confusion matrix, задержка и физический эксперимент |
+| Материалы и производство | Полимеры и металлы, creep, fatigue, anisotropy FDM, inserts, bearing fits, surface finish и базовые методы измерения | Купонные испытания, карта материала, протокол печати/обработки и связь свойства → расчёт → приёмка |
+
+Для трудоустройства достаточно выбрать два углубления: embedded/RTOS и production/safety либо perception/AI и SLAM. Для академической траектории следует пройти все строки в сокращённом теоретическом объёме и выполнить минимум один экспериментальный результат на направление.

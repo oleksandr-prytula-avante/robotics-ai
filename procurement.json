@@ -1095,8 +1095,8 @@
       "stage": "L1",
       "price": 1340,
       "currency": "UAH",
-      "url": "https://rozetka.com.ua/ua/620656577/p620656577/",
-      "seller": "UART / Rozetka",
+      "url": "https://connexa.com.ua/",
+      "seller": "Connexa manufacturer; price snapshot UART / Rozetka",
       "quantity_text": {
         "ru": "0 или 1 катушка 1 кг после образца; нужная функция — мягкие вставки и ограждения.",
         "en": "0 or one 1 kg spool after a coupon; required function is flexible inserts and guards."
@@ -1374,8 +1374,8 @@
       "stage": "M05",
       "price": 980,
       "currency": "UAH",
-      "url": "https://build.rozetka.com.ua/ua/535435364/p535435364/",
-      "seller": "SPEC-TOOL / Rozetka",
+      "url": "https://www.mcmaster.com/products/heat-set-inserts/",
+      "seller": "McMaster-Carr reference catalog; price snapshot SPEC-TOOL / Rozetka",
       "quantity_text": {
         "ru": "1 набор для образцов всех проектов; точные длины/диаметры и количество добрать по ведомости CAD.",
         "en": "1 sample kit shared across projects; buy final lengths/diameters/quantities from the CAD bill of materials."
@@ -1549,8 +1549,8 @@
       "stage": "T3",
       "price": 1940,
       "currency": "UAH",
-      "url": "https://rozetka.com.ua/ua/423367287/p423367287/",
-      "seller": "rozetka.com.ua",
+      "url": "https://support.logi.com/hc/articles/360023467133-Logitech-Gamepad-F310-Technical-Specifications",
+      "seller": "Logitech support; price snapshot SEMPIE / Rozetka",
       "quantity_text": {
         "ru": "1 на все проекты; сначала проверить имеющийся геймпад",
         "en": "1 shared across projects; test an existing controller first"
@@ -2861,8 +2861,8 @@
       "stage": "M04",
       "price": 332,
       "currency": "UAH",
-      "url": "https://electronoff.ua/ua/good/podstavka-dlya-payalnika-sh-1025.php",
-      "seller": "Electronoff",
+      "url": "https://www.proskit.com/Product/SH-1025",
+      "seller": "Pro’sKit official; price snapshot Electronoff",
       "quantity_text": {
         "ru": "1 шт.",
         "en": "1 unit."
@@ -6667,8 +6667,8 @@
               "ru": "Waveshare 5264-3PIN, 900 мм, 6 кабелей",
               "en": "Waveshare 5264-3PIN, 900 mm, 6 cables"
             },
-            "url": "https://www.waveshare.com/sr-cable-5264-3pin.htm?sku=34172",
-            "seller": "Waveshare",
+            "url": "https://docs.waveshare.com/Bus_Servo_Adapter_A",
+            "seller": "Waveshare documentation; price snapshot regional listing",
             "unit_price": 5.69,
             "currency": "AUD",
             "quantity": 1,
@@ -6687,7 +6687,7 @@
               "en": "Exact option: six 900 mm cables, AU$5.69 in the regional listing; direct URL responds. Three local offers were rejected after HTTP 404."
             },
             "sources": [
-              "https://www.waveshare.com/sr-cable-5264-3pin.htm?sku=34172",
+              "https://docs.waveshare.com/Bus_Servo_Adapter_A",
               "https://www.waveshare.com/help/shipping-terms.htm"
             ]
           },
@@ -7325,8 +7325,8 @@
               "ru": "Pololu 1999: две алюминиевые ступицы на вал 6 мм, резьба M3",
               "en": "Pololu 1999: two aluminium hubs for 6 mm shafts, M3 mounting"
             },
-            "url": "https://www.tme.eu/pl/details/pololu-1999/akcesoria-do-robotyki-i-rc/pololu/aluminum-mounting-hub-for-6mm-shaft-m3-h/",
-            "seller": "TME",
+            "url": "https://www.pololu.com/product/1999",
+            "seller": "Pololu official; price snapshot TME",
             "unit_price": 62.61,
             "currency": "PLN",
             "quantity": 1,
@@ -7345,7 +7345,7 @@
               "en": "TME page: PLN 50.90 net / PLN 62.61 including Polish VAT per pair. Tax treatment is recalculated for Ukraine at checkout. Setscrews and hex key supplied; M3 mounting screws excluded."
             },
             "sources": [
-              "https://www.tme.eu/pl/details/pololu-1999/akcesoria-do-robotyki-i-rc/pololu/aluminum-mounting-hub-for-6mm-shaft-m3-h/",
+              "https://www.pololu.com/product/1999",
               "https://www.pololu.com/product/1999/1461",
               "https://www.tme.eu/ua/information-bar/45331/vazhliva-informatsiia-dlia-kliientiv-z-ukrayini"
             ]
