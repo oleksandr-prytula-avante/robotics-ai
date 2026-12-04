@@ -182,6 +182,34 @@ summary:hover { color: var(--green); }
   z-index: 2;
 }
 #timeline .roadmap-capacity .roadmap-bar { color: var(--ink); }
+#foundation-timeline {
+  --track: var(--blue);
+  background: linear-gradient(160deg, var(--surface-soft), var(--panel) 34%);
+  padding: clamp(16px, 3vw, 29px);
+}
+#foundation-timeline .roadmap-heading h2 { margin: 0; text-wrap: balance; }
+#foundation-timeline .roadmap-stats {
+  background: var(--surface-inset);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 15px;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#foundation-timeline .roadmap-scroll { padding: 5px 10px 9px 5px; border: 1px solid var(--line); border-radius: 12px; }
+#foundation-timeline .roadmap-chart { min-width: 1100px; }
+#foundation-timeline .roadmap-axis, #foundation-timeline .roadmap-row { grid-template-columns: 174px minmax(0, 1fr); }
+#foundation-timeline .roadmap-row { min-height: 58px; }
+#foundation-timeline .roadmap-core { --track: #c0c0bd; }
+#foundation-timeline .roadmap-enabling { --track: var(--green); }
+#foundation-timeline .roadmap-post { --track: var(--blue); }
+#foundation-timeline .roadmap-reserve { --track: var(--gold); }
+#foundation-timeline .foundation-bar { top: 15px; border-radius: 6px; }
+#foundation-timeline .foundation-bar[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 2px; z-index: 2; }
+#foundation-timeline tr.foundation-selected td { background: var(--surface-active); }
+#foundation-timeline .foundation-divider th { background: var(--surface-active); color: var(--ink); }
+#foundation-timeline .roadmap-month { cursor: default; }
+#foundation-timeline .roadmap-month:not(a) { color: var(--muted); }
 .roadmap-controls { display: grid; gap: 11px; margin: 16px 0 14px; }
 .roadmap-filters { display: flex; flex-wrap: wrap; gap: 7px; }
 .roadmap-filters button, .roadmap-scenarios label {
@@ -204,6 +232,17 @@ summary:hover { color: var(--green); }
   border-radius: 50%;
   background: var(--track);
 }
+#foundation-timeline .roadmap-filters button:not([data-foundation-filter="all"])::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--track);
+}
+#foundation-timeline .roadmap-filters button[data-foundation-filter="core"] { --track: #c0c0bd; }
+#foundation-timeline .roadmap-filters button[data-foundation-filter="enabling"] { --track: var(--green); }
+#foundation-timeline .roadmap-filters button[data-foundation-filter="post"] { --track: var(--blue); }
+#foundation-timeline .roadmap-filters button[data-foundation-filter="reserve"] { --track: var(--gold); }
 .roadmap-filters button:hover, .roadmap-scenarios label:hover { background: var(--surface-hover); }
 .roadmap-filters button[aria-pressed="true"], .roadmap-scenarios input:checked + label {
   border-color: var(--orange);
@@ -275,6 +314,9 @@ summary:hover { color: var(--green); }
     box-shadow: 1px 0 var(--line);
   }
   #timeline .roadmap-checkpoint { padding: 8px 6px; }
+  #foundation-timeline .roadmap-stats { grid-template-columns: 1fr 1fr; }
+  #foundation-timeline .roadmap-stats > div:last-child { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 10px; }
+  #foundation-timeline .roadmap-axis, #foundation-timeline .roadmap-row { grid-template-columns: 125px minmax(0, 1fr); }
 }
 @media(max-width:370px) {
   .roadmap-scenarios .roadmap-milestones { grid-template-columns: minmax(0, 1fr); }
@@ -286,6 +328,10 @@ summary:hover { color: var(--green); }
   #timeline .roadmap-row[hidden] { display: grid !important; }
   #timeline .roadmap-scenarios .roadmap-milestones { display: none; }
   #timeline .roadmap-scenarios [data-roadmap-scenario="0"] { display: grid; }
+  #foundation-timeline .roadmap-chart { min-width: 0; }
+  #foundation-timeline .roadmap-scroll { overflow: visible; }
+  #foundation-timeline .roadmap-axis, #foundation-timeline .roadmap-row { grid-template-columns: 115px minmax(0, 1fr); }
+  #foundation-timeline .roadmap-row[hidden] { display: grid !important; }
 }
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior: auto; }

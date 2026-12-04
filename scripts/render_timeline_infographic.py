@@ -407,9 +407,96 @@ def render_foundation_infographic_v2(bi, schedule):
                            reason=pair('15% только на добавленные темы', '15% on added topics only'), start=reserve_start, end=reserve_end))
     full_finish = reserve_end
 
+    # The second tab uses the same calendar-scaled visual language as the
+    # homepage timeline.  Unlike the first tab, its bars are grouped by role
+    # so the dependency order remains visible in the table below.
+    chart_start = date.fromisoformat(schedule['start'])
+    chart_days = (full_finish - chart_start).days + 1
+    available_months = {(month['year'], month['month']): month for month in schedule['months']}
+
+    def chart_position(day):
+        return (day - chart_start).days / chart_days * 100
+
+    def foundation_stage_id(code):
+        return 'foundation-stage-' + re.sub(r'[^a-zA-Z0-9_-]+', '-', code).strip('-').lower()
+
+    def foundation_title(row, lang):
+        return f'{row["code"]} · {row["title"][lang]} · {row["start"]:%d.%m.%Y} — {row["end"]:%d.%m.%Y}'
+
+    month_labels = 'Янв Фев Мар Апр Май Июн Июл Авг Сен Окт Ноя Дек'.split()
+    month_labels_en = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+    month_cells, grid = [], []
+    month_cursor = chart_start.replace(day=1)
+    while month_cursor <= full_finish:
+        next_month = (month_cursor.replace(day=28) + timedelta(days=4)).replace(day=1)
+        left = chart_position(max(month_cursor, chart_start))
+        width = (min(next_month, full_finish + timedelta(days=1)) - max(month_cursor, chart_start)).days / chart_days * 100
+        styles = f'left:{left:.5f}%;width:{width:.5f}%'
+        year = f'<small>{month_cursor.year}</small>' if month_cursor == chart_start or month_cursor.month == 1 else ''
+        month = available_months.get((month_cursor.year, month_cursor.month))
+        label = bi(month_labels[month_cursor.month - 1], month_labels_en[month_cursor.month - 1])
+        if month:
+            month_cells.append(f'<a class="roadmap-month" href="{month["page"]}" style="{styles}">{year}{label}</a>')
+        else:
+            month_cells.append(f'<span class="roadmap-month" style="{styles}">{year}{label}</span>')
+        grid.append(f'<i class="roadmap-gridline" style="left:{left:.5f}%" aria-hidden="true"></i>')
+        month_cursor = next_month
+
+    track_labels = [
+        ('core', 'Ядро трёх проектов', 'Three-project core'),
+        ('enabling', 'Проектно-полезное расширение', 'Project-enabling extension'),
+        ('post', 'Специализация после G4', 'Specialist work after G4'),
+        ('reserve', 'Резерв', 'Contingency reserve'),
+    ]
+    controls = ['<div class="roadmap-controls foundation-controls" data-foundation-controls hidden>',
+                '<div class="roadmap-filters" role="group" aria-labelledby="foundation-filter-label">',
+                '<span id="foundation-filter-label" class="visually-hidden">' + bi('Фильтр треков', 'Filter tracks') + '</span>']
+    for key, ru, en in [('all', 'Все треки', 'All tracks'), *track_labels]:
+        controls.append(f'<button type="button" class="roadmap-{key}" data-foundation-filter="{key}" '
+                        f'aria-pressed="{str(key == "all").lower()}">{bi(ru, en)}</button>')
+    controls.append('</div><label class="roadmap-picker" lang="ru">Перейти к этапу'
+                    '<select data-foundation-picker aria-controls="foundation-schedule-table">')
+    controls.append('<option value="">Выберите этап</option>')
+    for row in integrated:
+        controls.append(f'<option value="{foundation_stage_id(row["code"])}" data-foundation-track="{row["kind"]}">'
+                        f'{html.escape(row["code"])} · {html.escape(row["title"]["ru"])}</option>')
+    controls.append('</select></label><label class="roadmap-picker" lang="en">Jump to a stage'
+                    '<select data-foundation-picker aria-controls="foundation-schedule-table">')
+    controls.append('<option value="">Choose a stage</option>')
+    for row in integrated:
+        controls.append(f'<option value="{foundation_stage_id(row["code"])}" data-foundation-track="{row["kind"]}">'
+                        f'{html.escape(row["code"])} · {html.escape(row["title"]["en"])}</option>')
+    controls.append('</select></label></div>')
+
+    chart = ['<div class="roadmap-scroll foundation-chart" tabindex="0" role="region" aria-labelledby="foundation-timeline-title">',
+             '<div class="roadmap-chart"><div class="roadmap-axis"><div>' + bi('Трек / календарь', 'Track / calendar')
+             + '</div><div class="roadmap-months">' + ''.join(month_cells) + '</div></div>']
+    for key, ru, en in track_labels:
+        members = [row for row in integrated if row['kind'] == key]
+        minutes = sum(row['minutes'] for row in members)
+        chart.append(f'<div class="roadmap-row roadmap-{key}" data-foundation-track-row="{key}"><div class="roadmap-label"><span>'
+                     + bi(ru, en) + '</span><small>' + fmt_hours(minutes) + '</small></div><div class="roadmap-lane">'
+                     + ''.join(grid))
+        for row in members:
+            left = chart_position(row['start'])
+            right = chart_position(row['end'] + timedelta(days=1))
+            width = max(right - left, 0.35)
+            title_ru = html.escape(foundation_title(row, 'ru'))
+            title_en = html.escape(foundation_title(row, 'en'))
+            stage_key = foundation_stage_id(row['code'])
+            visible = row['code'] if width >= 4 else ''
+            for lang, title in [('ru', title_ru), ('en', title_en)]:
+                chart.append(f'<a lang="{lang}" class="roadmap-bar foundation-bar" href="#{stage_key}" '
+                             f'style="left:{left:.5f}%;width:{width:.5f}%" data-foundation-stage="{stage_key}" '
+                             f'title="{title}" aria-label="{title}">{visible}</a>')
+        chart.append('</div></div>')
+    chart += ['</div></div>', '<p class="roadmap-caption">' + bi(
+        'Календарный масштаб: серые полосы — ядро, зелёные — вставки, синие — специализация после G4, золотая — резерв. Нажмите полосу или выберите этап.',
+        'Calendar scale: grey is the core, green is project-enabling work, blue is specialist work after G4, and gold is reserve. Click a bar or choose a stage.') + '</p>']
+
     def row_html(row):
         period = f'{row["start"]:%d.%m.%Y}–{row["end"]:%d.%m.%Y}'
-        return ('<tr class="foundation-'+row['kind']+'"><td>'+period+'</td><td>'+bi(row['phase'])+'</td><td><strong>'+row['code']+'</strong></td>'
+        return ('<tr id="'+foundation_stage_id(row['code'])+'" data-foundation-stage-row="'+foundation_stage_id(row['code'])+'" class="foundation-'+row['kind']+'"><td>'+period+'</td><td>'+bi(row['phase'])+'</td><td><strong>'+row['code']+'</strong></td>'
                 '<td>'+bi(row['title'])+'</td><td class="num">'+fmt_hours(row['minutes'])+'</td><td>'+bi(row['study'])+'</td><td>'+bi(row['outcome'])+'</td>'
                 '<td><a href="'+row['href']+'">'+bi('Открыть','Open')+'</a></td></tr>')
 
@@ -418,7 +505,8 @@ def render_foundation_infographic_v2(bi, schedule):
             '<div><span class="roadmap-stat-label">'+bi('Полный выбранный маршрут','Full selected route')+'</span> <strong>'+full_finish.strftime('%d.%m.%Y')+'</strong></div>',
             '<div><span class="roadmap-stat-label">'+bi('Всего с расширением','Total with extension')+'</span> <strong>'+fmt_hours(full_minutes)+'</strong></div>',
             '<div><span class="roadmap-stat-label">'+bi('Добавлено + резерв','Added + reserve')+'</span> <strong>'+fmt_hours(added_nominal)+' + '+fmt_hours(reserve_minutes)+'</strong></div></div>',
-            '<div class="table-wrap foundation-schedule"><table><caption>'+bi('Сводная таблица: ядро и Further development в правильном порядке','Summary table: core and Further development in dependency order')+'</caption><thead><tr>'
+            ''.join(controls), ''.join(chart),
+            '<div class="table-wrap foundation-schedule"><table id="foundation-schedule-table"><caption>'+bi('Сводная таблица: ядро и Further development в правильном порядке','Summary table: core and Further development in dependency order')+'</caption><thead><tr>'
             '<th>'+bi('Период','Period')+'</th><th>'+bi('Роль','Role')+'</th><th>'+bi('Код','Code')+'</th><th>'+bi('Блок','Block')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Что изучать','Study')+'</th><th>'+bi('Результат / PASS','Outcome / PASS')+'</th><th>'+bi('Материал','Material')+'</th></tr></thead><tbody>']
     post_divider_added = False
     for row in integrated:

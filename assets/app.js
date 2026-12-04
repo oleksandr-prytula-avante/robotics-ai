@@ -103,12 +103,69 @@ if (roadmap?.querySelector('[data-roadmap-controls]')) {
  showStage(selected);
 }
 
+const foundation = document.getElementById('foundation-timeline');
+if (foundation?.querySelector('[data-foundation-controls]')) {
+ const controls = foundation.querySelector('[data-foundation-controls]');
+ const filters = [...controls.querySelectorAll('[data-foundation-filter]')];
+ const pickers = [...controls.querySelectorAll('[data-foundation-picker]')];
+ const bars = [...foundation.querySelectorAll('[data-foundation-stage]')];
+ const tracks = [...foundation.querySelectorAll('[data-foundation-track-row]')];
+ const rows = [...foundation.querySelectorAll('[data-foundation-stage-row]')];
+ let selected = pickers[0]?.value;
+
+ function showFoundationStage(key, reveal = false) {
+  if (!key) return;
+  selected = key;
+  let active;
+  rows.forEach(row => {
+   const isActive = row.dataset.foundationStageRow === key;
+   row.classList.toggle('foundation-selected', isActive);
+   if (isActive) active = row;
+  });
+  pickers.forEach(picker => { picker.value = key; });
+  bars.forEach(bar => {
+   if (bar.dataset.foundationStage === key) bar.setAttribute('aria-current', 'true');
+   else bar.removeAttribute('aria-current');
+  });
+  if (reveal && active) {
+   active.scrollIntoView({ block: 'nearest' });
+  }
+ }
+
+ function filterFoundation(key) {
+  filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.foundationFilter === key)));
+  tracks.forEach(row => { row.hidden = key !== 'all' && row.dataset.foundationTrackRow !== key; });
+  pickers.forEach(picker => {
+   [...picker.options].forEach(option => {
+    option.hidden = option.disabled = key !== 'all' && option.dataset.foundationTrack !== key;
+   });
+   const options = [...picker.options];
+   const viable = options.find(option => !option.disabled && option.value);
+   const current = options.find(option => option.value === selected && !option.disabled);
+   if (viable) showFoundationStage(current?.value || viable.value);
+  });
+ }
+
+ filters.forEach(button => button.addEventListener('click', () => filterFoundation(button.dataset.foundationFilter)));
+ pickers.forEach(picker => picker.addEventListener('change', () => showFoundationStage(picker.value, true)));
+ bars.forEach(bar => {
+  bar.setAttribute('aria-controls', 'foundation-schedule-table');
+  bar.addEventListener('click', event => {
+   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+   event.preventDefault();
+   showFoundationStage(bar.dataset.foundationStage, true);
+  });
+ });
+ controls.hidden = false;
+ if (selected) showFoundationStage(selected);
+}
+
 // Search headings while keeping the full content and its links in place.
 const main = document.querySelector?.('main');
 const pageTitle = main?.querySelector('h1');
 let revealStudyTarget;
 const entries = main ? [...main.querySelectorAll('section[id], article[id], details[id], h2[id], h3[id]')]
- .filter(section => !section.closest('#timeline, #growth-timeline, #timeline-summary'))
+ .filter(section => !section.closest('#timeline, #foundation-timeline, #growth-timeline, #timeline-summary'))
  .map(section => ({
   id: section.id,
   heading: section.matches('h2, h3') ? section : section.querySelector('h2, h3, summary'),
