@@ -207,7 +207,7 @@ def update_homepage(source, schedule, bi, duration, policy):
     source = source.replace('<div class="note">' + policy + '</div>', '')
     source = source.replace('<p>' + policy + '</p>', '')
     chart = render_infographic(schedule, bi, duration)
-    foundation = render_foundation_infographic(bi)
+    foundation = render_foundation_infographic(bi, schedule)
     chart = '<div class="timeline-tabs" role="tablist"><button type="button" class="button" id="timeline-tab-projects" role="tab" aria-selected="true" aria-controls="timeline">'+bi('Три проекта · 03/2028','Three projects · Mar 2028')+'</button><button type="button" class="button secondary" id="timeline-tab-foundation" role="tab" aria-selected="false" aria-controls="foundation-timeline">'+bi('Полная последовательность · 11/2028','Full sequence · Nov 2028')+'</button></div>'+chart+foundation
     source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi('Два режима: три проекта — 31.03.2028; последовательный фундаментальный слой со всеми добавленными темами и резервом 15% — до 30.11.2028. Более глубокие системные темы остаются дальнейшим развитием.', 'Two modes: three projects — 31 March 2028; the sequential foundation layer with all added topics and 15% contingency — through 30 November 2028. Deeper systems topics remain further development.')+'</p></div>', source, count=1, flags=re.S)
     assumptions = ('<!-- timeline-summary --><details class="roadmap-assumptions" id="timeline-summary"><summary>'
@@ -217,7 +217,7 @@ def update_homepage(source, schedule, bi, duration, policy):
                   lambda match: match[0] + chart + assumptions, source, count=1, flags=re.S)
 
 
-def render_foundation_infographic(bi):
+def render_foundation_infographic(bi, schedule):
     """Render the second mode with the same visual timeline grammar as the core chart."""
     start = date(2027, 1, 4)
     finish = date(2028, 11, 30)
@@ -288,7 +288,16 @@ def render_foundation_infographic(bi):
         ('21–30.11/2028', 'RL', 'PPO и перенос', '60', 'MDP, reward, seeds, OOD, safety shield, sim-to-real', 'Learning curves и OOD PASS', 'https://spinningup.openai.com/en/latest/'),
         ('весь период', 'BUF', 'Резерв на отладку', '156', '15% от 1 040 ч новых тем; повторные измерения и интеграция', 'Фактический журнал отклонений', 'growth.html'),
     ]
-    out.append('<div class="table-wrap foundation-schedule"><table><caption>'+bi('Подробное расписание второго маршрута','Detailed schedule for the second path')+'</caption><thead><tr><th>'+bi('Период','Period')+'</th><th>'+bi('Код','Code')+'</th><th>'+bi('Блок','Block')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Что изучать','Study')+'</th><th>'+bi('Результат / PASS','Outcome / PASS')+'</th><th>'+bi('Материал','Material')+'</th></tr></thead><tbody>')
+    out.append('<div class="table-wrap foundation-schedule"><table><caption>'+bi('Единое расписание: основное ядро + расширение','Unified schedule: core path + extension')+'</caption><thead><tr><th>'+bi('Период','Period')+'</th><th>'+bi('Код','Code')+'</th><th>'+bi('Блок','Block')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Что изучать','Study')+'</th><th>'+bi('Результат / PASS','Outcome / PASS')+'</th><th>'+bi('Материал','Material')+'</th></tr></thead><tbody>')
+    for item in schedule['items']:
+        if item.get('track') in {'capacity', 'reserve'}:
+            continue
+        period = f'{date.fromisoformat(item["start"]):%d.%m.%Y}–{date.fromisoformat(item["end"]):%d.%m.%Y}'
+        first_task = item.get('tasks', [{}])[0]
+        study = first_task.get('title', {'ru': 'Задания этапа', 'en': 'Stage tasks'})
+        outcome = first_task.get('result', {'ru': 'Закрыть критерии этапа и сохранить доказательства', 'en': 'Close stage criteria and retain evidence'})
+        out.append('<tr><td>'+period+'</td><td><strong>'+item['id']+'</strong></td><td>'+bi(item['title'])+'</td><td class="num">'+str(item['hours'])+'</td><td>'+bi(study)+'</td><td>'+bi(outcome)+'</td><td><a href="curriculum.html#'+item['id']+'">'+bi('Открыть','Open')+'</a></td></tr>')
+    out.append('<tr class="foundation-divider"><th colspan="7">'+bi('Расширение после G4','Extension after G4')+'</th></tr>')
     for period,code,title,hours,study,outcome,href in rows:
         out.append('<tr><td>'+period+'</td><td><strong>'+code+'</strong></td><td>'+bi(title,title)+'</td><td class="num">'+hours+'</td><td>'+bi(study,study)+'</td><td>'+bi(outcome,outcome)+'</td><td><a href="'+href+'">'+bi('Открыть','Open')+'</a></td></tr>')
     out.append('</tbody></table></div>')
