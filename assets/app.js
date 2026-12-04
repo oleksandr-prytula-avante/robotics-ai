@@ -535,6 +535,9 @@ if (main) {
   (finder || pageTitle)?.after(controls);
  }
  main.querySelectorAll('.table-wrap > table').forEach(table => {
+  // The integrated foundation timeline already exposes the richer
+  // track filter and bilingual "Jump to a stage" selectors above its table.
+  if (table.id === 'foundation-schedule-table') return;
   if (table.querySelector('.study-task-check')) return;
   const rows = [...table.tBodies].flatMap(body => [...body.rows]).filter(row => row.querySelector('td'));
   if (rows.length < 12 || rows.some(row => row.querySelector('[colspan], [rowspan]'))) return;
