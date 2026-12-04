@@ -10,7 +10,7 @@
     "en": "Autonomous hexapod for indoor inspection"
   },
   "start": "2028-01-03",
-  "daily_minutes": 500,
+  "daily_minutes": 400,
   "workdays": [
     0,
     1,

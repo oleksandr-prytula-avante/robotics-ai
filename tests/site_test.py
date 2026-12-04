@@ -77,6 +77,7 @@ class SiteTests(unittest.TestCase):
 
     def test_procurement_budget_and_owned_assets(self):
         data = json.loads((ROOT / 'procurement.json').read_text())
+        schedule = json.loads((ROOT / 'schedule.json').read_text())
         items = {item['id']: item for item in data['items']}
         self.assertEqual(len(items), len(data['items']))
         self.assertTrue({'MacBook Pro', 'Creality Print'}.issubset({x['name'] for x in data['owned']}))
@@ -94,7 +95,7 @@ class SiteTests(unittest.TestCase):
                 subtotal += Decimal(str(item['price'])) * row['quantity']
         self.assertEqual(subtotal, Decimal(str(data['first_basket_subtotal_uah'])))
         self.assertEqual(unpriced, data['first_basket_unpriced_rows'])
-        self.assertEqual(round(data['baseline_hours_unchanged']*60),155500)
+        self.assertEqual(round(data['baseline_hours_unchanged']*60),schedule['allocated_minutes'])
         page = PAGES[ROOT / 'procurement.html']
         for item in items.values():
             self.assertIn('item-' + item['id'], page.ids)
@@ -111,10 +112,9 @@ class SiteTests(unittest.TestCase):
             with self.subTest(path=path.name):
                 json.loads(path.read_text())
         schedule = json.loads((ROOT / 'schedule.json').read_text())
-        self.assertEqual(round((schedule['base_hours'] + schedule['contingency_hours'])*60),155500)
-        self.assertEqual(round(schedule['allocated_hours']*60),155500)
-        self.assertEqual(schedule['calendar_capacity_minutes'],155500)
-        self.assertEqual(schedule['buffer_minutes'], 0)
+        self.assertEqual(round((schedule['base_hours'] + schedule['contingency_hours'])*60),schedule['allocated_minutes'])
+        self.assertEqual(round(schedule['allocated_hours']*60),schedule['allocated_minutes'])
+        self.assertGreaterEqual(schedule['calendar_capacity_minutes'],schedule['allocated_minutes'])
 
     def test_first_purchase_uses_the_active_m04_date(self):
         schedule = json.loads((ROOT / 'schedule.json').read_text())

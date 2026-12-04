@@ -1,7 +1,7 @@
 {
   "version": "4.8",
   "start": "2027-01-04",
-  "deadline": "2027-12-31",
+  "deadline": "2028-03-31",
   "items": {
     "M02": {
       "id": "M02",
@@ -3300,8 +3300,8 @@
             "en": "Three drives, harness and stop operate on a protected fixture; energy and commands have separately verified paths."
           },
           "material_ready_condition": {
-            "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
-            "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
+            "ru": "Поставка: образец привода нужен к началу L1 15.05.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 18.05; сборка трёх приводов с 20.05 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
+            "en": "Materials: the actuator sample is needed before L1 on 15 May 2027. Order two more compatible drives after the sample check targeted for 18 May; the three-drive assembly slot from 20 May is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
           }
         },
         {
@@ -3720,8 +3720,8 @@
             "en": "Most loaded joint passes holding/motion/thermal tests under equivalent load before the full order."
           },
           "material_ready_condition": {
-            "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-            "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+            "ru": "Поставка: выбор плечевого привода завершается по плану 13.08.2027; PR5 разрешает заказ только после этого. 13.08 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+            "en": "Materials: shoulder-actuator selection is targeted for 13 August 2027; PR5 permits ordering only afterward. 13 August is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
           }
         },
         {
@@ -3992,8 +3992,8 @@
             "en": "Three sections/six drives assembled; distal tendon routing and inter-section coupling verified."
           },
           "material_ready_condition": {
-            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 29.11.2027. Слот T05 с 29.11 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 29 November 2027. The T05 slot from 29 November does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
           }
         },
         {
@@ -4272,8 +4272,8 @@
             "en": "The loaded joint passes hold, motion and heating checks under equivalent load. Measure output deflection under load, check the other axes’ requirements and record the replication and lead-time decision before the full order."
           },
           "material_ready_condition": {
-            "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-            "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+            "ru": "Поставка: выбор плечевого привода завершается по плану 13.08.2027; PR5 разрешает заказ только после этого. 13.08 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+            "en": "Materials: shoulder-actuator selection is targeted for 13 August 2027; PR5 permits ordering only afterward. 13 August is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
           }
         },
         {
@@ -4613,8 +4613,8 @@
             "en": "After one-section PASS, assemble three sections and six drives and check distal tendons and section coupling. On HOLD, estimate one rework iteration and reforecast material and assembly dates."
           },
           "material_ready_condition": {
-            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 29.11.2027. Слот T05 с 29.11 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 29 November 2027. The T05 slot from 29 November does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
           }
         },
         {
@@ -5317,8 +5317,8 @@
     "CAP": {
       "id": "CAP",
       "title": {
-        "ru": "Запас на задержки и переделки до конца 2027",
-        "en": "Buffer for delays and rework through 2027"
+        "ru": "Запас на задержки и переделки до конца 2028",
+        "en": "Buffer for delays and rework through 2028"
       },
       "base": 0,
       "track": "capacity",
@@ -5360,16 +5360,17 @@
     "G3",
     "T3",
     "M24",
-    "G4"
+    "G4",
+    "CAP"
   ],
   "base_hours": 2591.6666666666665,
   "reserve_hours": 0,
   "allocated_hours": 2591.6666666666665,
-  "hours": 2591.6666666666665,
-  "padding_hours": 0,
-  "weeks": 52,
-  "full_weeks": 51,
-  "final_partial_week_hours": 41.666666666666664,
+  "hours": 2593.3333333333335,
+  "padding_hours": 1.6666666666666667,
+  "weeks": 65,
+  "full_weeks": 64,
+  "final_partial_week_hours": 33.333333333333336,
   "source_model": "Individually reviewed nominal task effort for experienced Python/TS developer; new hardware/robotics learning preserved.",
   "reports": {
     "math": {
@@ -11614,8 +11615,8 @@
                 "M06"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
-                "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
+                "ru": "Поставка: образец привода нужен к началу L1 15.05.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 18.05; сборка трёх приводов с 20.05 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
+                "en": "Materials: the actuator sample is needed before L1 on 15 May 2027. Order two more compatible drives after the sample check targeted for 18 May; the three-drive assembly slot from 20 May is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
               }
             },
             {
@@ -12049,8 +12050,8 @@
                 "M07"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-                "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+                "ru": "Поставка: выбор плечевого привода завершается по плану 13.08.2027; PR5 разрешает заказ только после этого. 13.08 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+                "en": "Materials: shoulder-actuator selection is targeted for 13 August 2027; PR5 permits ordering only afterward. 13 August is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
               }
             },
             {
@@ -12500,8 +12501,8 @@
                 "TAIL_T04_PASS"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-                "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+                "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 29.11.2027. Слот T05 с 29.11 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+                "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 29 November 2027. The T05 slot from 29 November does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
               }
             },
             {
@@ -15217,8 +15218,8 @@
     "supplier_lead_times_validated": false,
     "elapsed_waits_reserved": false,
     "explanation": {
-      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 8 ч 20 мин, 50 ч в неделю; воскресенье свободно. 31 декабря 2027 — рабочий день; прочие праздники и отпуск не вычтены. 2 591 ч 40 мин обязательной работы завершаются 31.12.2027. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. Для сохранения 50 ч/неделю сняты 8 ч 20 мин знакомой подготовки среды, Python/записей и оформления выпуска; изучение новых тем и физические испытания сохранены. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
-      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 8 h 20 min, 50 h/week; Sunday off. 31 December 2027 is a workday; other holidays and vacation are not deducted. 2,591 h 40 min of required work finish on 31 December 2027. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. Retain 50 h/week by removing 8 h 20 min of familiar setup, Python/replay and release organization; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
+      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье свободно. Отпусков и параллельной работы нет; календарь рассчитан до 31.03.2028. 2 591 ч 40 мин обязательной работы завершаются 31.03.2028. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
+      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 6 h 40 min, 40 h/week; Sunday off. No vacation or parallel work is assumed; the calendar runs through 31 March 2028. 2,591 h 40 min of required work finish on 31 March 2028. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. All hours are scheduled within the 40-hour week; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
     },
     "material_ready_conditions": [
       {
@@ -15226,12 +15227,12 @@
         "stage": "L1",
         "task_index": 2,
         "source_task": "L1.L1c",
-        "nominal_slot_start": "2027-04-22",
+        "nominal_slot_start": "2027-05-20",
         "order_gate": "L1.L1a",
-        "nominal_gate_finish": "2027-04-21",
+        "nominal_gate_finish": "2027-05-18",
         "condition": {
-          "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
-          "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
+          "ru": "Поставка: образец привода нужен к началу L1 15.05.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 18.05; сборка трёх приводов с 20.05 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
+          "en": "Materials: the actuator sample is needed before L1 on 15 May 2027. Order two more compatible drives after the sample check targeted for 18 May; the three-drive assembly slot from 20 May is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
         }
       },
       {
@@ -15239,12 +15240,12 @@
         "stage": "A1",
         "task_index": 1,
         "source_task": "ARM.A02",
-        "nominal_slot_start": "2027-06-30",
+        "nominal_slot_start": "2027-08-13",
         "order_gate": "ARM.A01",
-        "nominal_gate_finish": "2027-06-30",
+        "nominal_gate_finish": "2027-08-13",
         "condition": {
-          "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-          "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+          "ru": "Поставка: выбор плечевого привода завершается по плану 13.08.2027; PR5 разрешает заказ только после этого. 13.08 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+          "en": "Materials: shoulder-actuator selection is targeted for 13 August 2027; PR5 permits ordering only afterward. 13 August is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
         }
       },
       {
@@ -15252,26 +15253,26 @@
         "stage": "T2",
         "task_index": 1,
         "source_task": "TAIL.T05",
-        "nominal_slot_start": "2027-09-23",
+        "nominal_slot_start": "2027-11-29",
         "order_gate": "TAIL_T04_PASS",
-        "nominal_gate_finish": "2027-09-23",
+        "nominal_gate_finish": "2027-11-29",
         "condition": {
-          "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-          "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+          "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 29.11.2027. Слот T05 с 29.11 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+          "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 29 November 2027. The T05 slot from 29 November does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
         }
       }
     ]
   },
-  "work_finish": "2027-12-31",
-  "calendar_finish": "2027-12-31",
-  "calendar_capacity_minutes": 155500,
+  "work_finish": "2028-03-31",
+  "calendar_finish": "2028-03-31",
+  "calendar_capacity_minutes": 155600,
   "allocated_minutes": 155500,
-  "buffer_minutes": 0,
-  "daily_minutes": 500,
-  "weekly_hours": 50.0,
+  "buffer_minutes": 100,
+  "daily_minutes": 400,
+  "weekly_hours": 40.0,
   "week_start": "2027-01-04",
   "first_partial_week_minutes": 0,
-  "final_partial_week_minutes": 2500,
+  "final_partial_week_minutes": 2000,
   "excluded_dates": [],
   "interior_excluded_minutes": 0,
   "practica_2027": {

@@ -134,16 +134,16 @@ def calendar_messages(estimate, finish, buffer_minutes):
               'en':f'Through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}: {duration_text(buffer_minutes,"en")} unallocated.'}
     policy = {
         'ru': f'2 января {START.year} — ознакомление с планом; учебные задания с понедельника, {START:%d.%m.%Y}. '
-              f'Пн–Сб по 8 ч 20 мин, 50 ч в неделю; воскресенье свободно. 31 декабря {DEADLINE.year} — рабочий день; прочие праздники и отпуск не вычтены. '
+              f'Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье свободно. Отпусков и параллельной работы нет; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
               f'{duration_text(minutes)} обязательной работы завершаются {end:%d.%m.%Y}. '
               f'Изучение — {duration_text(categories["learn"])}, реализация — {duration_text(categories["build"])}, проверка — {duration_text(categories["verify"])}. '
-              'Для сохранения 50 ч/неделю сняты 8 ч 20 мин знакомой подготовки среды, Python/записей и оформления выпуска; изучение новых тем и физические испытания сохранены. '
+              'Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. '
               'Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.',
         'en': f'2 January {START.year}: programme orientation; study tasks start Monday {START.day} {EN_MONTHS[START.month-1]} {START.year}. '
-              f'Mon–Sat at 8 h 20 min, 50 h/week; Sunday off. 31 December {DEADLINE.year} is a workday; other holidays and vacation are not deducted. '
+              f'Mon–Sat at 6 h 40 min, 40 h/week; Sunday off. No vacation or parallel work is assumed; the calendar runs through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. '
               f'{duration_text(minutes,"en")} of required work finish on {end.day} {EN_MONTHS[end.month-1]} {end.year}. '
               f'Learning: {duration_text(categories["learn"],"en")}; implementation: {duration_text(categories["build"],"en")}; verification: {duration_text(categories["verify"],"en")}. '
-              'Retain 50 h/week by removing 8 h 20 min of familiar setup, Python/replay and release organization; new learning and physical trials are retained. '
+              'All hours are scheduled within the 40-hour week; new learning and physical trials are retained. '
               'Dates depend on acceptance and materials; no blanket rework percentage is added.'}
     return summary,buffer,policy
 
@@ -508,7 +508,7 @@ def main():
             text=text.replace('SLAM/навигация, распределение сил через QP','SLAM/навигация, трёхмерное распределение сил через QP').replace('SLAM/navigation, force-QP/MPC/WBC','SLAM/navigation, 3D force-QP/MPC/WBC')
             def revision_note(block,attrs):
                 if '701 ч изучения вместо 525' in block:
-                    return '<p>'+bi('Редакция 4.8: ознакомление 2 января, учёба с понедельника 4 января, завершение 31 декабря 2027. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. Для сохранения 50 ч/неделю сняты 8 ч 20 мин знакомой программной и организационной работы; физические испытания сохранены.', 'Revision 4.8: orientation on 2 January, study from Monday 4 January, finish 31 December 2027. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. Retain 50 h/week by removing 8 h 20 min of familiar coding/organization; physical trials remain.')+'</p>'
+                    return '<p>'+bi(f'Редакция 4.8: ознакомление 2 января, учёба с понедельника 4 января, завершение {DEADLINE:%d.%m.%Y}. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. План рассчитан на 40 ч в неделю без отпусков и параллельной работы; физические испытания сохранены.', f'Revision 4.8: orientation on 2 January, study from Monday 4 January, finish {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. The plan uses 40 h/week with no vacation or parallel work; physical trials remain.')+'</p>'
                 return block
             text=replace_elements(text,lambda t,a:t=='p',revision_note)
         if path.name == 'method.html':
@@ -618,7 +618,7 @@ def main():
             if 0 <= neighbor < len(months):
                 target = months[neighbor]['page'][7:]
                 parts.append(f'<a href="{target}">{label(target[:7])}</a>')
-        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 11.11.2026 · 50 ч/неделю.',f'Calendar {VERSION} · 11 November 2026 · 50 h/week.')+'</footer></main></div></body></html>')
+        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 04.12.2026 · 40 ч/неделю, без отпусков.',f'Calendar {VERSION} · 4 December 2026 · 40 h/week, no vacation.')+'</footer></main></div></body></html>')
         pages[ROOT/month['page']] = '\n'.join(parts)
     # Remove obsolete months before the active programme; keep later URLs usable.
     active_month_paths = {ROOT / month['page'] for month in months}

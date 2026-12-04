@@ -1,7 +1,7 @@
 {
-  "start": "2028-01-03",
-  "core_finish": "2027-12-31",
-  "daily_minutes": 500,
+  "start": "2028-04-03",
+  "core_finish": "2028-03-31",
+  "daily_minutes": 400,
   "workdays": [
     0,
     1,
@@ -104,8 +104,8 @@
           ],
           "dependencies": [],
           "minutes": 1800,
-          "start": "2028-01-03",
-          "end": "2028-01-06"
+          "start": "2028-04-03",
+          "end": "2028-04-07"
         },
         {
           "id": "G-SIM-FIDELITY",
@@ -119,8 +119,8 @@
           ],
           "dependencies": [],
           "minutes": 1500,
-          "start": "2028-01-06",
-          "end": "2028-01-10"
+          "start": "2028-04-07",
+          "end": "2028-04-12"
         },
         {
           "id": "D_IL",
@@ -134,8 +134,8 @@
           ],
           "dependencies": [],
           "minutes": 3900,
-          "start": "2028-01-10",
-          "end": "2028-01-19"
+          "start": "2028-04-12",
+          "end": "2028-04-22"
         },
         {
           "id": "G-ADV-VISION",
@@ -149,8 +149,8 @@
           ],
           "dependencies": [],
           "minutes": 3000,
-          "start": "2028-01-19",
-          "end": "2028-01-26"
+          "start": "2028-04-24",
+          "end": "2028-05-02"
         },
         {
           "id": "G-CONTACT-ML",
@@ -164,8 +164,8 @@
           ],
           "dependencies": [],
           "minutes": 2100,
-          "start": "2028-01-26",
-          "end": "2028-01-31"
+          "start": "2028-05-02",
+          "end": "2028-05-08"
         },
         {
           "id": "D_RL",
@@ -179,8 +179,8 @@
           ],
           "dependencies": [],
           "minutes": 3600,
-          "start": "2028-01-31",
-          "end": "2028-02-08"
+          "start": "2028-05-08",
+          "end": "2028-05-18"
         },
         {
           "id": "D_NUM",
@@ -194,8 +194,8 @@
           ],
           "dependencies": [],
           "minutes": 1800,
-          "start": "2028-02-08",
-          "end": "2028-02-12"
+          "start": "2028-05-18",
+          "end": "2028-05-24"
         },
         {
           "id": "D_STATS",
@@ -209,8 +209,8 @@
           ],
           "dependencies": [],
           "minutes": 2400,
-          "start": "2028-02-12",
-          "end": "2028-02-18"
+          "start": "2028-05-24",
+          "end": "2028-05-31"
         },
         {
           "id": "D_KIN",
@@ -224,8 +224,8 @@
           ],
           "dependencies": [],
           "minutes": 1500,
-          "start": "2028-02-18",
-          "end": "2028-02-22"
+          "start": "2028-05-31",
+          "end": "2028-06-03"
         },
         {
           "id": "D_DYN",
@@ -239,8 +239,8 @@
           ],
           "dependencies": [],
           "minutes": 2400,
-          "start": "2028-02-22",
-          "end": "2028-02-26"
+          "start": "2028-06-05",
+          "end": "2028-06-10"
         },
         {
           "id": "D-H04-SPECTRUM",
@@ -254,8 +254,8 @@
           ],
           "dependencies": [],
           "minutes": 600,
-          "start": "2028-02-28",
-          "end": "2028-02-29"
+          "start": "2028-06-12",
+          "end": "2028-06-13"
         },
         {
           "id": "D-H07-IDENTIFICATION",
@@ -269,8 +269,8 @@
           ],
           "dependencies": [],
           "minutes": 1200,
-          "start": "2028-02-29",
-          "end": "2028-03-02"
+          "start": "2028-06-13",
+          "end": "2028-06-16"
         },
         {
           "id": "D_FREQ",
@@ -284,8 +284,8 @@
           ],
           "dependencies": [],
           "minutes": 1800,
-          "start": "2028-03-02",
-          "end": "2028-03-07"
+          "start": "2028-06-16",
+          "end": "2028-06-21"
         },
         {
           "id": "D_STATE",
@@ -299,8 +299,8 @@
           ],
           "dependencies": [],
           "minutes": 4800,
-          "start": "2028-03-07",
-          "end": "2028-03-17"
+          "start": "2028-06-22",
+          "end": "2028-07-05"
         },
         {
           "id": "D_FORCE",
@@ -314,8 +314,8 @@
           ],
           "dependencies": [],
           "minutes": 4800,
-          "start": "2028-03-17",
-          "end": "2028-03-29"
+          "start": "2028-07-06",
+          "end": "2028-07-19"
         },
         {
           "id": "D_MPC",
@@ -331,8 +331,8 @@
             "D_FORCE"
           ],
           "minutes": 1500,
-          "start": "2028-03-29",
-          "end": "2028-04-01"
+          "start": "2028-07-20",
+          "end": "2028-07-24"
         },
         {
           "id": "G-SLAM",
@@ -346,8 +346,8 @@
           ],
           "dependencies": [],
           "minutes": 4800,
-          "start": "2028-04-01",
-          "end": "2028-04-12"
+          "start": "2028-07-24",
+          "end": "2028-08-07"
         },
         {
           "id": "G-NAVIGATION",
@@ -363,8 +363,8 @@
             "G-SLAM"
           ],
           "minutes": 3000,
-          "start": "2028-04-13",
-          "end": "2028-04-19"
+          "start": "2028-08-07",
+          "end": "2028-08-16"
         },
         {
           "id": "G-MULTILANGUAGE",
@@ -378,8 +378,8 @@
           ],
           "dependencies": [],
           "minutes": 1200,
-          "start": "2028-04-20",
-          "end": "2028-04-22"
+          "start": "2028-08-16",
+          "end": "2028-08-19"
         },
         {
           "id": "D-H05-FEA",
@@ -393,8 +393,8 @@
           ],
           "dependencies": [],
           "minutes": 900,
-          "start": "2028-04-22",
-          "end": "2028-04-25"
+          "start": "2028-08-19",
+          "end": "2028-08-22"
         },
         {
           "id": "G-SECURITY-HRI",
@@ -408,8 +408,8 @@
           ],
           "dependencies": [],
           "minutes": 2100,
-          "start": "2028-04-25",
-          "end": "2028-04-29"
+          "start": "2028-08-22",
+          "end": "2028-08-28"
         },
         {
           "id": "G-ENGINEERING-EVIDENCE",
@@ -423,747 +423,885 @@
           ],
           "dependencies": [],
           "minutes": 1200,
-          "start": "2028-04-29",
-          "end": "2028-05-02"
+          "start": "2028-08-28",
+          "end": "2028-08-31"
         }
       ],
       "segments": [
         {
           "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-06",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-06",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-10",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-10",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-19",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-19",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-01-26",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-01-26",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-01-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-01-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-01-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-01-31",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-01-31",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-02",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-08",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-02-08",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-02-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-02-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-02-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-02-12",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-12",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-02-18",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-02-18",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-02-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-02-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-02-22",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-02-22",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-02-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-02-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-02-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-02-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H04-SPECTRUM",
-          "date": "2028-02-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H04-SPECTRUM",
-          "date": "2028-02-29",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-02-29",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-03-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-03-02",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-03-02",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-03-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-03-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-03-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-03-07",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-07",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-03-17",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-17",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-03-29",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-03-29",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-03-30",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-03-31",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-04-01",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-04-01",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "G-SLAM",
           "date": "2028-04-03",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SLAM",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-04",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SLAM",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-05",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SLAM",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-06",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SLAM",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-04-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-04-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-04-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-04-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-04-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-04-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-04-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-04-22",
           "day_offset_minutes": 0,
           "minutes": 200
         },
         {
-          "track": "D-H05-FEA",
-          "date": "2028-04-22",
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-07",
           "day_offset_minutes": 200,
-          "minutes": 300
+          "minutes": 200
         },
         {
-          "track": "D-H05-FEA",
-          "date": "2028-04-24",
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-08",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D-H05-FEA",
-          "date": "2028-04-25",
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-12",
           "day_offset_minutes": 0,
           "minutes": 100
         },
         {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-04-25",
+          "track": "D_IL",
+          "date": "2028-04-12",
           "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-13",
+          "day_offset_minutes": 0,
           "minutes": 400
         },
         {
-          "track": "G-SECURITY-HRI",
+          "track": "D_IL",
+          "date": "2028-04-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-04-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-04-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
           "date": "2028-04-26",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SECURITY-HRI",
+          "track": "G-ADV-VISION",
           "date": "2028-04-27",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SECURITY-HRI",
+          "track": "G-ADV-VISION",
           "date": "2028-04-28",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "G-SECURITY-HRI",
+          "track": "G-ADV-VISION",
           "date": "2028-04-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-02",
           "day_offset_minutes": 0,
           "minutes": 200
         },
         {
-          "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-04-29",
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-02",
           "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-08",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-08",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-05-18",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-18",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-05-24",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-24",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-05-31",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-05-31",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-06-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-06-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-06-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-06-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H04-SPECTRUM",
+          "date": "2028-06-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H04-SPECTRUM",
+          "date": "2028-06-13",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-06-13",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-06-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-06-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-06-16",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-06-16",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-06-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-06-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-06-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-06-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-06-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-07-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-07-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-07-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-07-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-07-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-07-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-07-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-07-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-07-24",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-24",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-07-31",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-08-07",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-07",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-08-16",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-08-16",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-08-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-08-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-08-19",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-08-19",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-08-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-08-22",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-22",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-08-28",
+          "day_offset_minutes": 0,
           "minutes": 300
         },
         {
           "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-05-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
+          "date": "2028-08-28",
+          "day_offset_minutes": 300,
+          "minutes": 100
         },
         {
           "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-05-02",
+          "date": "2028-08-29",
           "day_offset_minutes": 0,
           "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-08-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-08-31",
+          "day_offset_minutes": 0,
+          "minutes": 300
         }
       ],
       "total_minutes": 51900,
-      "start": "2028-01-03",
-      "end": "2028-05-02"
+      "start": "2028-04-03",
+      "end": "2028-08-31"
     },
     "high": {
       "tracks": [
@@ -1179,8 +1317,8 @@
           ],
           "dependencies": [],
           "minutes": 3300,
-          "start": "2028-01-03",
-          "end": "2028-01-10"
+          "start": "2028-04-03",
+          "end": "2028-04-12"
         },
         {
           "id": "G-SIM-FIDELITY",
@@ -1194,8 +1332,8 @@
           ],
           "dependencies": [],
           "minutes": 3000,
-          "start": "2028-01-10",
-          "end": "2028-01-17"
+          "start": "2028-04-12",
+          "end": "2028-04-20"
         },
         {
           "id": "D_IL",
@@ -1209,8 +1347,8 @@
           ],
           "dependencies": [],
           "minutes": 6300,
-          "start": "2028-01-17",
-          "end": "2028-02-01"
+          "start": "2028-04-20",
+          "end": "2028-05-09"
         },
         {
           "id": "G-ADV-VISION",
@@ -1224,8 +1362,8 @@
           ],
           "dependencies": [],
           "minutes": 5100,
-          "start": "2028-02-01",
-          "end": "2028-02-12"
+          "start": "2028-05-09",
+          "end": "2028-05-24"
         },
         {
           "id": "G-CONTACT-ML",
@@ -1239,8 +1377,8 @@
           ],
           "dependencies": [],
           "minutes": 3900,
-          "start": "2028-02-12",
-          "end": "2028-02-22"
+          "start": "2028-05-24",
+          "end": "2028-06-03"
         },
         {
           "id": "D_RL",
@@ -1254,8 +1392,8 @@
           ],
           "dependencies": [],
           "minutes": 6300,
-          "start": "2028-02-22",
-          "end": "2028-03-07"
+          "start": "2028-06-05",
+          "end": "2028-06-22"
         },
         {
           "id": "D_NUM",
@@ -1269,8 +1407,8 @@
           ],
           "dependencies": [],
           "minutes": 3300,
-          "start": "2028-03-07",
-          "end": "2028-03-15"
+          "start": "2028-06-22",
+          "end": "2028-07-01"
         },
         {
           "id": "D_STATS",
@@ -1284,8 +1422,8 @@
           ],
           "dependencies": [],
           "minutes": 4200,
-          "start": "2028-03-15",
-          "end": "2028-03-24"
+          "start": "2028-07-03",
+          "end": "2028-07-14"
         },
         {
           "id": "D_KIN",
@@ -1299,8 +1437,8 @@
           ],
           "dependencies": [],
           "minutes": 2700,
-          "start": "2028-03-24",
-          "end": "2028-03-31"
+          "start": "2028-07-14",
+          "end": "2028-07-22"
         },
         {
           "id": "D_DYN",
@@ -1314,8 +1452,8 @@
           ],
           "dependencies": [],
           "minutes": 4200,
-          "start": "2028-03-31",
-          "end": "2028-04-10"
+          "start": "2028-07-22",
+          "end": "2028-08-03"
         },
         {
           "id": "D-H04-SPECTRUM",
@@ -1329,8 +1467,8 @@
           ],
           "dependencies": [],
           "minutes": 600,
-          "start": "2028-04-10",
-          "end": "2028-04-11"
+          "start": "2028-08-03",
+          "end": "2028-08-05"
         },
         {
           "id": "D-H07-IDENTIFICATION",
@@ -1344,8 +1482,8 @@
           ],
           "dependencies": [],
           "minutes": 1200,
-          "start": "2028-04-11",
-          "end": "2028-04-14"
+          "start": "2028-08-05",
+          "end": "2028-08-09"
         },
         {
           "id": "D_FREQ",
@@ -1359,8 +1497,8 @@
           ],
           "dependencies": [],
           "minutes": 3300,
-          "start": "2028-04-14",
-          "end": "2028-04-21"
+          "start": "2028-08-09",
+          "end": "2028-08-18"
         },
         {
           "id": "D_STATE",
@@ -1374,8 +1512,8 @@
           ],
           "dependencies": [],
           "minutes": 8100,
-          "start": "2028-04-21",
-          "end": "2028-05-10"
+          "start": "2028-08-18",
+          "end": "2028-09-11"
         },
         {
           "id": "D_FORCE",
@@ -1389,8 +1527,8 @@
           ],
           "dependencies": [],
           "minutes": 7500,
-          "start": "2028-05-11",
-          "end": "2028-05-27"
+          "start": "2028-09-11",
+          "end": "2028-10-03"
         },
         {
           "id": "D_MPC",
@@ -1406,8 +1544,8 @@
             "D_FORCE"
           ],
           "minutes": 2700,
-          "start": "2028-05-29",
-          "end": "2028-06-03"
+          "start": "2028-10-03",
+          "end": "2028-10-11"
         },
         {
           "id": "G-SLAM",
@@ -1421,8 +1559,8 @@
           ],
           "dependencies": [],
           "minutes": 7200,
-          "start": "2028-06-03",
-          "end": "2028-06-20"
+          "start": "2028-10-11",
+          "end": "2028-11-01"
         },
         {
           "id": "G-NAVIGATION",
@@ -1438,8 +1576,8 @@
             "G-SLAM"
           ],
           "minutes": 5100,
-          "start": "2028-06-20",
-          "end": "2028-07-01"
+          "start": "2028-11-01",
+          "end": "2028-11-15"
         },
         {
           "id": "G-MULTILANGUAGE",
@@ -1453,8 +1591,8 @@
           ],
           "dependencies": [],
           "minutes": 2400,
-          "start": "2028-07-03",
-          "end": "2028-07-07"
+          "start": "2028-11-16",
+          "end": "2028-11-22"
         },
         {
           "id": "D-H05-FEA",
@@ -1468,8 +1606,8 @@
           ],
           "dependencies": [],
           "minutes": 900,
-          "start": "2028-07-07",
-          "end": "2028-07-10"
+          "start": "2028-11-23",
+          "end": "2028-11-25"
         },
         {
           "id": "G-SECURITY-HRI",
@@ -1483,8 +1621,8 @@
           ],
           "dependencies": [],
           "minutes": 3600,
-          "start": "2028-07-10",
-          "end": "2028-07-18"
+          "start": "2028-11-25",
+          "end": "2028-12-06"
         },
         {
           "id": "G-ENGINEERING-EVIDENCE",
@@ -1498,1173 +1636,1431 @@
           ],
           "dependencies": [],
           "minutes": 2400,
-          "start": "2028-07-18",
-          "end": "2028-07-24"
+          "start": "2028-12-06",
+          "end": "2028-12-13"
         }
       ],
       "segments": [
         {
           "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ROS-PERFORMANCE",
-          "date": "2028-01-10",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-10",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SIM-FIDELITY",
-          "date": "2028-01-17",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-17",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-01-31",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_IL",
-          "date": "2028-02-01",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-01",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-02",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ADV-VISION",
-          "date": "2028-02-12",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-12",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-CONTACT-ML",
-          "date": "2028-02-22",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-22",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-02-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-02",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_RL",
-          "date": "2028-03-07",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-07",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_NUM",
-          "date": "2028-03-15",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-15",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATS",
-          "date": "2028-03-24",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-24",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-30",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_KIN",
-          "date": "2028-03-31",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-03-31",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_DYN",
-          "date": "2028-04-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_DYN",
           "date": "2028-04-03",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D_DYN",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-04",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D_DYN",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-05",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D_DYN",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-06",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D_DYN",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-07",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
         },
         {
-          "track": "D_DYN",
+          "track": "G-ROS-PERFORMANCE",
           "date": "2028-04-08",
           "day_offset_minutes": 0,
-          "minutes": 500
+          "minutes": 400
+        },
+        {
+          "track": "G-ROS-PERFORMANCE",
+          "date": "2028-04-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ROS-PERFORMANCE",
+          "date": "2028-04-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ROS-PERFORMANCE",
+          "date": "2028-04-12",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-12",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SIM-FIDELITY",
+          "date": "2028-04-20",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-20",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-04-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_IL",
+          "date": "2028-05-09",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-09",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ADV-VISION",
+          "date": "2028-05-24",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-24",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-05-31",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-06-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-06-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-CONTACT-ML",
+          "date": "2028-06-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_RL",
+          "date": "2028-06-22",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-22",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-06-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_NUM",
+          "date": "2028-07-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATS",
+          "date": "2028-07-14",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-14",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_KIN",
+          "date": "2028-07-22",
+          "day_offset_minutes": 0,
+          "minutes": 100
         },
         {
           "track": "D_DYN",
-          "date": "2028-04-10",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "D-H04-SPECTRUM",
-          "date": "2028-04-10",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "D-H04-SPECTRUM",
-          "date": "2028-04-11",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-04-11",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-04-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-04-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H07-IDENTIFICATION",
-          "date": "2028-04-14",
-          "day_offset_minutes": 0,
-          "minutes": 100
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-14",
-          "day_offset_minutes": 100,
-          "minutes": 400
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FREQ",
-          "date": "2028-04-21",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-21",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-04-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-02",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_STATE",
-          "date": "2028-05-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-18",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-25",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_FORCE",
-          "date": "2028-05-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-05-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-05-30",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-05-31",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-06-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-06-02",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D_MPC",
-          "date": "2028-06-03",
-          "day_offset_minutes": 0,
-          "minutes": 200
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-03",
-          "day_offset_minutes": 200,
-          "minutes": 300
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-07",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-09",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-10",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-16",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SLAM",
-          "date": "2028-06-20",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-20",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-23",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-24",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-26",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-27",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-28",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-29",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-06-30",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-NAVIGATION",
-          "date": "2028-07-01",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-07-03",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-07-04",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-07-05",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-07-06",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-MULTILANGUAGE",
-          "date": "2028-07-07",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "D-H05-FEA",
-          "date": "2028-07-07",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "D-H05-FEA",
-          "date": "2028-07-08",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "D-H05-FEA",
-          "date": "2028-07-10",
-          "day_offset_minutes": 0,
-          "minutes": 300
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-10",
-          "day_offset_minutes": 300,
-          "minutes": 200
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-11",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-12",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-13",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-14",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-15",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-17",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-SECURITY-HRI",
-          "date": "2028-07-18",
-          "day_offset_minutes": 0,
-          "minutes": 400
-        },
-        {
-          "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-07-18",
-          "day_offset_minutes": 400,
-          "minutes": 100
-        },
-        {
-          "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-07-19",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-07-20",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ENGINEERING-EVIDENCE",
-          "date": "2028-07-21",
-          "day_offset_minutes": 0,
-          "minutes": 500
-        },
-        {
-          "track": "G-ENGINEERING-EVIDENCE",
           "date": "2028-07-22",
-          "day_offset_minutes": 0,
-          "minutes": 500
+          "day_offset_minutes": 100,
+          "minutes": 300
         },
         {
-          "track": "G-ENGINEERING-EVIDENCE",
+          "track": "D_DYN",
           "date": "2028-07-24",
           "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-07-31",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-08-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-08-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_DYN",
+          "date": "2028-08-03",
+          "day_offset_minutes": 0,
           "minutes": 300
+        },
+        {
+          "track": "D-H04-SPECTRUM",
+          "date": "2028-08-03",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D-H04-SPECTRUM",
+          "date": "2028-08-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H04-SPECTRUM",
+          "date": "2028-08-05",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-08-05",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-08-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-08-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H07-IDENTIFICATION",
+          "date": "2028-08-09",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-09",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FREQ",
+          "date": "2028-08-18",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-18",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-08-31",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_STATE",
+          "date": "2028-09-11",
+          "day_offset_minutes": 0,
+          "minutes": 300
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-11",
+          "day_offset_minutes": 300,
+          "minutes": 100
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-09-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-10-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_FORCE",
+          "date": "2028-10-03",
+          "day_offset_minutes": 0,
+          "minutes": 200
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-03",
+          "day_offset_minutes": 200,
+          "minutes": 200
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D_MPC",
+          "date": "2028-10-11",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-11",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-19",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-25",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-26",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-10-31",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SLAM",
+          "date": "2028-11-01",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-01",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-03",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-06",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-10",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-13",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-14",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-NAVIGATION",
+          "date": "2028-11-15",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-16",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-17",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-18",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-20",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-21",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-MULTILANGUAGE",
+          "date": "2028-11-22",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-11-23",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-11-24",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "D-H05-FEA",
+          "date": "2028-11-25",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-11-25",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-11-27",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-11-28",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-11-29",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-11-30",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-12-01",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-12-02",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-12-04",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-12-05",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-SECURITY-HRI",
+          "date": "2028-12-06",
+          "day_offset_minutes": 0,
+          "minutes": 100
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-06",
+          "day_offset_minutes": 100,
+          "minutes": 300
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-07",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-08",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-09",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-11",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-12",
+          "day_offset_minutes": 0,
+          "minutes": 400
+        },
+        {
+          "track": "G-ENGINEERING-EVIDENCE",
+          "date": "2028-12-13",
+          "day_offset_minutes": 0,
+          "minutes": 100
         }
       ],
       "total_minutes": 87300,
-      "start": "2028-01-03",
-      "end": "2028-07-24"
+      "start": "2028-04-03",
+      "end": "2028-12-13"
     }
   }
 }

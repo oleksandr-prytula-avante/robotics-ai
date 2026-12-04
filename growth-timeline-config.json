@@ -1,6 +1,6 @@
 {
   "start_policy": "next_monday_after_core",
-  "daily_minutes": 500,
+  "daily_minutes": 400,
   "workdays": [0, 1, 2, 3, 4, 5],
   "excluded_dates": [],
   "groups": [

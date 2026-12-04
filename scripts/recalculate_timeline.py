@@ -73,7 +73,7 @@ def main():
               for p in schedule['segments'] if p['item'] != 'CAP']
     assert actual == core['segments'], 'Active calendar differs from recalculation'
     assert schedule['start'] == str(START) and schedule['deadline'] == str(DEADLINE)
-    assert schedule['daily_minutes'] == DAILY_MINUTES and schedule['weekly_hours'] == 50
+    assert schedule['daily_minutes'] == DAILY_MINUTES and schedule['weekly_hours'] == DAILY_MINUTES * 6 / 60
     assert schedule['work_finish'] == core['finish'] <= str(DEADLINE)
     assert schedule['calendar_capacity_minutes'] == sum(capacity.values())
     assert schedule['allocated_minutes'] == core['total_minutes']
@@ -94,7 +94,7 @@ def main():
         'status': 'verified_active_calendar', 'reviewed_on': '2026-11-18',
         'source': 'estimate.json', 'verified_calendar': 'schedule.json',
         'source_version': source['version'],
-        'start': str(START), 'deadline': str(DEADLINE), 'weekly_hours': 50,
+        'start': str(START), 'deadline': str(DEADLINE), 'weekly_hours': DAILY_MINUTES * 6 / 60,
         'workdays': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         'excluded_dates': sorted(map(str, DAYS_OFF)),
         'daily_minutes': DAILY_MINUTES, 'workday_count': sum(capacity.values()) // DAILY_MINUTES,
@@ -108,7 +108,7 @@ def main():
             'Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.',
             'Selected reading and course study are already included in learning hours.',
             'Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.',
-            'Retain all 701 learning hours and physical trials; 8 h 20 min removed from familiar setup, Python/replay and release organization for the 2027 calendar. No deadline buffer remains.',
+            'Retain all 701 learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed.',
         ],
         'months': [{'month': month, 'capacity_minutes': minutes,
                     'allocated_minutes': allocated[month],
@@ -121,8 +121,8 @@ def main():
         f'# Пересчёт программы: учёба с {START:%d.%m.%Y}', '',
         'Расчёт проверен 18.11.2026. Отчёт соответствует текущему календарю schedule.json и индивидуальной проверке всех 127 заданий.', '',
         '**2 января 2027 — ознакомление с планом, без учебных заданий. Учёба с понедельника, 4 января.**', '',
-        '**50 часов в неделю:** понедельник–суббота по 8 часов 20 минут; воскресенье — выходной. '
-        '31.12.2027 — рабочий день; прочие праздники и отпуск не вычтены. До 31.12.2027 включительно — '
+        '**40 часов в неделю:** понедельник–суббота по 6 часов 40 минут; воскресенье — выходной. '
+        'Отпусков и параллельной работы нет. До дедлайна включительно — '
         f'{report["workday_count"]} рабочих дней, {duration(report["capacity_minutes"])} доступного времени.', '',
         f'Обязательная программа: **{duration(core["total_minutes"])}** — изучение '
         f'{duration(categories["learn"])}, практика {duration(categories["build"])}, '
@@ -130,7 +130,7 @@ def main():
         'в эти часы. Новые темы не сокращаются пропорционально дедлайну. Оценка учитывает повторное использование знакомой программной работы, инструментов и готовых доказательств. '
         'Обычная отладка включена в реализацию; отдельный процент на непредсказуемые переделки не добавлен. Порядок заданий сохранён. '
         'Обоснование каждого задания: [task-hour-review.md](task-hour-review.md).', '',
-        'Для сохранения 50 ч/неделю сняты **8 ч 20 мин** со знакомой подготовки среды, Python/воспроизведения записей и оформления общего выпуска. Все 701 ч изучения и физические испытания сохранены.', '',
+        'Все 701 ч изучения и физические испытания сохранены; часы не ужаты за счёт сокращения содержания.', '',
         f'**Плановое завершение — {date.fromisoformat(core["finish"]):%d.%m.%Y}.** '
         f'До {DEADLINE:%d.%m.%Y} остаётся **{duration(buffer_minutes)}** общего запаса на задержки и переделки '
         f'({buffer_minutes / core["total_minutes"]:.1%} обязательной работы). '

@@ -130,7 +130,7 @@ def render(model):
         month = following
     out = ['<!-- growth-timeline --><section class="roadmap growth-timeline" id="growth-timeline">',
            '<div class="roadmap-heading"><div><span class="eyebrow">'+bi('Дополнительные направления · 2028', 'Optional tracks · 2028')+'</span><h2>'+bi('Таймлайн после основной программы', 'Timeline after the core programme')+'</h2></div></div>',
-           '<p class="small">'+bi('Сценарий прохождения всех 22 направлений по очереди. ACT — после инфраструктуры и симуляции. Можно выбрать отдельные ветки; этот сценарий не делает их обязательными.', 'A scenario covering all 22 tracks sequentially. ACT follows infrastructure and simulation. Individual branches remain optional; this scenario does not make them required.')+'</p>',
+           '<p class="small">'+bi('Сценарий прохождения всех 22 направлений по очереди при 40 ч/неделю без отпусков. ACT — после инфраструктуры и симуляции. Можно выбрать отдельные ветки; этот сценарий не делает их обязательными.', 'A scenario covering all 22 tracks sequentially at 40 h/week with no vacation. ACT follows infrastructure and simulation. Individual branches remain optional; this scenario does not make them required.')+'</p>',
            '<div class="roadmap-stats"><div><span class="roadmap-stat-label">'+bi('Всего дополнительно', 'Total additional work')+'</span><strong>'+number(low['total_minutes']//60)+'–'+number(high['total_minutes']//60)+' '+bi('ч','h')+'</strong></div>',
            '<div><span class="roadmap-stat-label">'+bi('Старт по номинальному календарю', 'Start under the nominal calendar')+'</span><strong>'+fmt(model['start'])+'</strong></div>',
            '<div><span class="roadmap-stat-label">'+bi('Окончание по двум оценкам', 'Finish under the two estimates')+'</span><strong>'+fmt(low['end'])+' — '+fmt(high['end'])+'</strong></div></div>',
@@ -142,7 +142,7 @@ def render(model):
         tracks = {t['id']: t for t in plan['tracks']}
         label = bi('Нижняя оценка', 'Lower estimate') if scenario == 'low' else bi('Верхняя оценка', 'Upper estimate')
         out += [f'<div class="growth-scenario growth-scenario-{scenario}" data-growth-scenario="{scenario}">',
-                '<p class="growth-forecast"><strong>'+label+'</strong> · '+fmt(plan['start'])+' — '+fmt(plan['end'])+' · '+bi('50 ч/неделю', '50 h/week')+'</p>',
+                '<p class="growth-forecast"><strong>'+label+'</strong> · '+fmt(plan['start'])+' — '+fmt(plan['end'])+' · '+bi('40 ч/неделю · без отпусков', '40 h/week · no vacation')+'</p>',
                 f'<p class="visually-hidden" id="growth-chart-label-{scenario}">'+bi('Таймлайн дополнительных направлений', 'Optional tracks timeline')+'</p>',
                 f'<div class="roadmap-scroll" tabindex="0" role="region" aria-labelledby="growth-chart-label-{scenario}"><div class="roadmap-chart">',
                 '<div class="roadmap-axis"><div>'+bi('Направление', 'Track')+'</div><div class="roadmap-months">']

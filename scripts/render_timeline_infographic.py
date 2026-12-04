@@ -165,12 +165,10 @@ def render_infographic(schedule, bi, duration):
         ('G4', 'gate', 'Общая приёмка', 'Final acceptance'),
     ]
     scenarios = [
-        ('Номинал · 50 ч/нед.', 'Nominal · 50 h/week', None),
-        ('50 ч · +15%', '50 h · +15%', (50, 15, False)),
-        ('50 ч · +20%', '50 h · +20%', (50, 20, False)),
-        ('50 ч · +15% · отдых', '50 h · +15% · time off', (50, 15, True)),
-        ('45 ч · +15% · отдых', '45 h · +15% · time off', (45, 15, True)),
-        ('40 ч · +15% · отдых', '40 h · +15% · time off', (40, 15, True)),
+        ('Номинал · 40 ч/нед.', 'Nominal · 40 h/week', None),
+        ('40 ч · +10%', '40 h · +10%', (40, 10, False)),
+        ('40 ч · +15%', '40 h · +15%', (40, 15, False)),
+        ('40 ч · +15% · без отпусков', '40 h · +15% · no vacation', (40, 15, False)),
     ]
     out.append('<div class="roadmap-forecast"><div class="roadmap-forecast-heading"><h3>'
                + bi('Когда будут готовы проекты', 'When the projects are ready')
@@ -192,34 +190,60 @@ def render_infographic(schedule, bi, duration):
                        + short_date(finish) + '</time><strong>' + bi(ru, en) + '</strong></span></a>')
         out.append('</div>')
     out += ['</fieldset></div><div class="roadmap-footer"><span>'
-            + bi('50 ч/нед · Пн–Сб · 8 ч 20 мин/день', '50 h/week · Mon–Sat · 8 h 20 min/day')
+            + bi('40 ч/нед · Пн–Сб · 6 ч 40 мин/день · без отпусков', '40 h/week · Mon–Sat · 6 h 40 min/day · no vacation')
             + '</span><span>' + bi(f'Воскресенье — выходной; {deadline:%d.%m.%y} — рабочий день',
                                   f'Sunday off; {deadline:%d.%m.%y} is a workday')
             + '</span></div></section><!-- /timeline-infographic -->']
-    out += ['<section class="roadmap roadmap-foundation" id="foundation-timeline" aria-labelledby="foundation-timeline-title">',
-            '<div class="roadmap-heading"><div><h2 id="foundation-timeline-title">'+bi("От основы к профессиональному фундаменту", "From foundations to a professional robotics foundation")+'</h2></div><a class="roadmap-method" href="growth.html">'+bi("Further development ↗", "Further development ↗")+'</a></div>',
-            '<p>'+bi("Второй режим использует те же первые три проекта, но не считает их завершением обучения. После G4 добавляются системные блоки, которых недостаточно для честного claim «основательный robotics background». Цель — конец 2029 года; 2030 — резерв при совмещении с работой.", "The second mode keeps the same three projects but does not treat them as the end of learning. After G4 it adds the system blocks required for an honest robotics-background claim. Target: end of 2029; 2030 is contingency when studying alongside work.")+'</p>',
-            '<div class="table-wrap"><table><thead><tr><th>'+bi("Период", "Period")+'</th><th>'+bi("Что добавить", "What to add")+'</th><th>'+bi("Проверяемый результат", "Evidence")+'</th></tr></thead><tbody>',
-            '<tr><td>2027</td><td>'+bi("Три проекта, C++/Python, ROS, электроника, CAD, базовое управление", "Three projects, C++/Python, ROS, electronics, CAD and baseline control")+'</td><td>'+bi("G4 и инженерное портфолио", "G4 and engineering portfolio")+'</td></tr>',
-            '<tr><td>1–6/2028</td><td>'+bi("Embedded C++ глубже: RAII, шаблоны, тестирование, RTOS, DMA, interrupts, 2 MCU, JTAG/SWD", "Deeper embedded C++: RAII, templates, testing, RTOS, DMA, interrupts, two MCUs, JTAG/SWD")+'</td><td>'+bi("Два MCU-проекта с профилированием и трассировкой", "Two profiled and traceable MCU projects")+'</td></tr>',
-            '<tr><td>7–12/2028</td><td>'+bi("Теория управления и оценивание: state-space, Lyapunov, дискретизация, LQR, frequency response, identification, Kalman/EKF", "Control and estimation: state-space, Lyapunov, discretisation, LQR, frequency response, identification, Kalman/EKF")+'</td><td>'+bi("Сравнительный отчёт и воспроизводимый closed-loop эксперимент", "Comparative report and reproducible closed-loop experiment")+'</td></tr>',
-            '<tr><td>1–6/2029</td><td>'+bi("Кинематика/динамика, contact dynamics, whole-body control, trajectory optimisation, MPC, SLAM и Nav2", "Kinematics/dynamics, contact dynamics, whole-body control, trajectory optimisation, MPC, SLAM and Nav2")+'</td><td>'+bi("Навигация и управление с измеренными ошибками", "Navigation and control with measured errors")+'</td></tr>',
-            '<tr><td>7–12/2029</td><td>'+bi("Robotics AI, calibration, datasets, imitation/RL, sim-to-real, uncertainty, safety, EMC, DFM/DFA и метрология", "Robotics AI, calibration, datasets, imitation/RL, sim-to-real, uncertainty, safety, EMC, DFM/DFA and metrology")+'</td><td>'+bi("Полный AI-проект, safety case и производственный пакет", "Full AI project, safety case and manufacturing package")+'</td></tr>',
-            '</tbody></table></div><p class="note">'+bi("Не включены в обязательный дедлайн 2027: полноценный RTOS/embedded track, системная безопасность и EMC, сертификация и производство, SLAM/Nav2, whole-body control и полный state estimation. Это и есть граница между «три сильных проекта» и «основательный фундамент». ", "Not required for the 2027 deadline: full RTOS/embedded track, system safety and EMC, certification and manufacturing, SLAM/Nav2, whole-body control and full state estimation. This is the boundary between “three strong projects” and “a solid foundation”.")+'</p></section>']
     return '\n'.join(out)
 
 
 def update_homepage(source, schedule, bi, duration, policy):
     """Refresh the chart after the hero without accumulating generated blocks."""
     source = re.sub(r'<!-- timeline-infographic -->.*?<!-- /timeline-infographic -->', '', source, flags=re.S)
+    source = re.sub(r'<section class="roadmap roadmap-foundation".*?</section>', '', source, flags=re.S)
+    source = re.sub(r'<div class="timeline-tabs".*?</div>', '', source, flags=re.S)
+    source = re.sub(r'<script>\(function\(\)\{var a=document.getElementById\("timeline-tab-projects"\).*?</script>', '', source, flags=re.S)
     source = re.sub(r'<!-- timeline-summary -->.*?<!-- /timeline-summary -->', '', source, flags=re.S)
     # The old homepage repeated the same calendar assumptions in three places.
     source = source.replace('<div class="note">' + policy + '</div>', '')
     source = source.replace('<p>' + policy + '</p>', '')
     chart = render_infographic(schedule, bi, duration)
-    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi('<strong>Два режима:</strong> номинальный выпуск трёх проектов — 31.12.2027; реалистичный прогноз с запасом — 09.03.2028. Полный фундамент продолжается после G4 с целью на конец 2029 года и резервом до 2030.', '<strong>Two modes:</strong> nominal three-project release — 31 December 2027; realistic forecast with contingency — 9 March 2028. The full foundation continues after G4, targeting the end of 2029 with contingency into 2030.')+'</p></div>', source, count=1, flags=re.S)
+    foundation = render_foundation_infographic(bi)
+    chart = '<div class="timeline-tabs" role="tablist"><button type="button" class="button" id="timeline-tab-projects" role="tab" aria-selected="true" aria-controls="timeline">'+bi('Три проекта · 2027','Three projects · 2027')+'</button><button type="button" class="button secondary" id="timeline-tab-foundation" role="tab" aria-selected="false" aria-controls="foundation-timeline">'+bi('Полный фундамент · 2029/30','Full foundation · 2029/30')+'</button></div>'+chart+foundation+'<script>(function(){var a=document.getElementById("timeline-tab-projects"),b=document.getElementById("timeline-tab-foundation"),p=document.getElementById("timeline"),f=document.getElementById("foundation-timeline");function s(x){var q=x==="p";p.hidden=!q;f.hidden=q;a.setAttribute("aria-selected",q);b.setAttribute("aria-selected",!q);a.classList.toggle("secondary",!q);b.classList.toggle("secondary",q)}if(a&&b){a.onclick=function(){s("p")};b.onclick=function(){s("f")}}})();</script>'
+    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi('Два режима: номинальный выпуск трёх проектов — 31.03.2028; прогноз с резервом 15% — 08.06.2028. Полный фундамент продолжается после G4 с целью на конец 2029 года и резервом до 2030.', 'Two modes: nominal three-project release — 31 March 2028; forecast with 15% contingency — 8 June 2028. The full foundation continues after G4, targeting the end of 2029 with contingency into 2030.')+'</p></div>', source, count=1, flags=re.S)
     assumptions = ('<!-- timeline-summary --><details class="roadmap-assumptions" id="timeline-summary"><summary>'
                    + bi('Условия календаря и запас времени', 'Calendar assumptions and buffer')
                    + '</summary><div><p>' + policy + '</p></div></details><!-- /timeline-summary -->')
     return re.sub(r'(<section class="hero">.*?</section>)',
                   lambda match: match[0] + chart + assumptions, source, count=1, flags=re.S)
+
+
+def render_foundation_infographic(bi):
+    """Render the second mode with the same visual timeline grammar as the core chart."""
+    start = date(2027, 1, 4)
+    finish = date(2029, 12, 31)
+    blocks = [
+        ('core', '2027', date(2027,1,4), date(2027,12,31), 'Три проекта и инженерная база', 'Three projects and engineering foundations'),
+        ('embedded', '1–6/2028', date(2028,1,3), date(2028,6,30), 'Embedded C++ · RTOS · несколько MCU', 'Embedded C++ · RTOS · multiple MCUs'),
+        ('control', '7–12/2028', date(2028,7,1), date(2028,12,31), 'Управление · идентификация · state estimation', 'Control · identification · state estimation'),
+        ('autonomy', '1–6/2029', date(2029,1,1), date(2029,6,30), 'Динамика · MPC · SLAM · Nav2', 'Dynamics · MPC · SLAM · Nav2'),
+        ('systems', '7–12/2029', date(2029,7,1), date(2029,12,31), 'AI · safety · EMC · производство', 'AI · safety · EMC · manufacturing'),
+    ]
+    total_days = (finish-start).days+1
+    def pos(day): return (day-start).days/total_days*100
+    months=[]; m=start.replace(day=1)
+    while m<=finish:
+        n=(m.replace(day=28)+__import__('datetime').timedelta(days=4)).replace(day=1)
+        months.append((m,pos(max(m,start)),(min(n,finish+__import__('datetime').timedelta(days=1))-max(m,start)).days/total_days*100)); m=n
+    out=['<section class="roadmap roadmap-foundation" id="foundation-timeline" aria-labelledby="foundation-timeline-title" hidden>',
+         '<div class="roadmap-heading"><div><h2 id="foundation-timeline-title">'+bi('От основы к профессиональному фундаменту','From foundations to a professional robotics foundation')+'</h2></div><a class="roadmap-method" href="growth.html">'+bi('Further development ↗','Further development ↗')+'</a></div>',
+         '<p>'+bi('Тот же формат, что и у основного таймлайна. Цель — конец 2029 года при 40 ч/неделю без отпусков; 2030 — резерв при появлении повторных итераций.','The same format as the core timeline. Target: end of 2029 at 40 h/week with no vacation; 2030 is contingency for repeated iterations.')+'</p>',
+         '<div class="roadmap-stats"><div><span class="roadmap-stat-label">'+bi('Старт','Start')+'</span> <strong>04.01.2027</strong></div><div><span class="roadmap-stat-label">'+bi('Целевой финиш','Target finish')+'</span> <strong>31.12.2029</strong></div></div>',
+         '<div class="roadmap-scroll" tabindex="0" role="region" aria-labelledby="foundation-timeline-title"><div class="roadmap-chart"><div class="roadmap-axis"><div>'+bi('Направление / период','Track / period')+'</div><div class="roadmap-months">']
+    for month,left,width in months: out.append(f'<div class="roadmap-month" style="left:{left:.5f}%;width:{width:.5f}%"><small>{month.year}</small>'+bi('Янв Фев Мар Апр Май Июн Июл Авг Сен Окт Ноя Дек'.split()[month.month-1],'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[month.month-1])+'</div>')
+    out.append('</div></div>')
+    for key,label,start_d,end_d,ru,en in blocks:
+        left=pos(start_d); width=pos(end_d+__import__('datetime').timedelta(days=1))-left
+        out.append(f'<div class="roadmap-row roadmap-{key}"><div class="roadmap-label"><span>{bi(ru,en)}</span><small>{label}</small></div><div class="roadmap-lane">'+''.join(f'<i class="roadmap-gridline" style="left:{x[1]:.5f}%"></i>' for x in months)+f'<a class="roadmap-bar" href="growth.html" style="left:{left:.5f}%;width:{width:.5f}%" aria-label="{ru}">{label}</a></div></div>')
+    out += ['</div></div><p class="roadmap-caption">'+bi('Каждый блок заканчивается проверяемым результатом; новые темы не считаются закрытыми только по факту чтения.','Each block ends with verifiable evidence; reading alone does not count as completion.')+'</p></section>']
+    return ''.join(out)
