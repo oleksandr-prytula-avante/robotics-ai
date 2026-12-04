@@ -331,6 +331,9 @@ def main():
     for path, text in pages.items():
         if path.parent.name == 'months':
             continue
+        if path.name == 'index.html':
+            pages[path] = update_homepage(text, schedule, bi, duration, POLICY)
+            continue
         # Refresh all shared navigation and stage date spans, preserving source archives.
         nav = ''.join(f'<a class="" href="{m["page"]}">{label(m["page"][7:14])}<small>{duration(m["allocated_minutes"])}</small></a>' for m in months)
         text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'month-links', lambda _s, _a: f'<div class="month-links">{nav}</div>')
