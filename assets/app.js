@@ -629,4 +629,21 @@ if (scriptUrl && topActions) {
   }
  });
 }
+
+const projectTimelineTab = document.getElementById('timeline-tab-projects');
+const foundationTimelineTab = document.getElementById('timeline-tab-foundation');
+const projectTimeline = document.getElementById('timeline');
+const foundationTimeline = document.getElementById('foundation-timeline');
+if (projectTimelineTab && foundationTimelineTab && projectTimeline && foundationTimeline) {
+ const selectTimeline = foundation => {
+  projectTimeline.hidden = foundation;
+  foundationTimeline.hidden = !foundation;
+  projectTimelineTab.setAttribute('aria-selected', String(!foundation));
+  foundationTimelineTab.setAttribute('aria-selected', String(foundation));
+  projectTimelineTab.classList.toggle('secondary', foundation);
+  foundationTimelineTab.classList.toggle('secondary', !foundation);
+ };
+ projectTimelineTab.addEventListener('click', () => selectTimeline(false));
+ foundationTimelineTab.addEventListener('click', () => selectTimeline(true));
+}
 })();

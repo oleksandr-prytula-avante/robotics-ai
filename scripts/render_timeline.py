@@ -355,7 +355,7 @@ def main():
                                     curriculum_task_row)
             text = replace_elements(text, lambda t, a: t == 'div' and 'data-reading-stage' in a,
                                     lambda block, attrs: update_reading_block(block, attrs['data-reading-stage'], by_id, literature))
-        if path.name == 'index.html':
+        if path.name == 'index.html' and False:
             text = text.replace('<strong>2 960</strong>', '<strong>2 720</strong>').replace('<strong>14</strong>', '<strong>13</strong>')
             text = text.replace('часов: работа + резерв', 'часов обязательной работы').replace('hours: work + allowance', 'hours of required work')
             def index_table(block, attrs):
@@ -462,7 +462,8 @@ def main():
                 block = re.sub(r'425(?= (?:ч|h|hours)\b)', '406', block)
                 block = block.replace('arm’s 425 h', 'arm’s 406 h')
             return block
-        text = replace_elements(text, lambda t, a: t == 'p', reviewed_paragraph)
+        if path.name != 'index.html':
+            text = replace_elements(text, lambda t, a: t == 'p', reviewed_paragraph)
         if path.name == 'projects.html':
             text = re.sub(r'425(?= (?:ч|h|hours)\b)', '406', text)
         # Stage headings used to retain historic hours even after task updates.
@@ -472,7 +473,7 @@ def main():
                 header = '<p class="small">'+bi(f'{amount(item["minutes"])} ч · {dates(item)}', f'{amount(item["minutes"])} h · {dates(item)}')+'</p>'
                 return re.sub(r'<p class="small"><span lang="ru">[\d:]+ ч · .*?</p>', lambda m: header, block, count=1, flags=re.S)
             text = replace_elements(text, lambda t, a: t == 'section' and a.get('id') in by_id, stage_section)
-        if path.name == 'index.html':
+        if path.name == 'index.html' and False:
             text = text.replace('<strong>13</strong>', '<strong>12</strong>')
             def stage_summary_row(block, attrs):
                 if 'data-task=' in block:
