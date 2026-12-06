@@ -232,14 +232,14 @@ class ContentTests(unittest.TestCase):
     def test_completion_and_buffer_are_separate(self):
         schedule = self.schedule
         self.assertEqual(schedule['start'], '2027-01-04')
-        self.assertEqual(schedule['work_finish'], '2028-03-31')
+        self.assertEqual(schedule['work_finish'], '2027-12-31')
         self.assertEqual(schedule['deadline'], '2028-03-31')
-        self.assertEqual(schedule['buffer_minutes'], 100)
+        self.assertEqual(schedule['buffer_minutes'], 39000)
         self.assertEqual(schedule['allocated_minutes'], 155500)
         self.assertEqual(schedule['orientation']['date'],'2027-01-02')
         self.assertFalse(schedule['orientation']['counts_toward_core_hours'])
         self.assertEqual(date.fromisoformat(schedule['start']).weekday(),0)
-        self.assertEqual(schedule['weekly_hours'],40)
+        self.assertEqual(schedule['weekly_hours'],50)
         self.assertGreaterEqual(schedule['first_partial_week_minutes'],0)
         self.assertGreaterEqual(schedule['final_partial_week_minutes'],0)
         self.assertTrue(all(p['date'] >= '2027-01-04' for p in schedule['segments']))
