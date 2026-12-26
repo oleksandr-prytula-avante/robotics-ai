@@ -79,7 +79,7 @@ def foundation_path(path, literature):
 def reference_additions(literature):
     out = ['<!-- reference-additions --><section id="reference-additions"><h2>'+bi('Дополнения по проверке покрытия','Coverage-review additions')+'</h2>']
     for ref in literature['references']:
-        if ref['id'] not in {'SW13','SW14','math-contact','math-qp','H-GAIT','H-TENDON-FRICTION'}:
+        if ref['id'] not in {'SW13','SW14','math-contact','math-qp','H-GAIT','H-TENDON-FRICTION','d1p-upkie'}:
             continue
         out += [f'<article class="panel anchor" id="ref-{ref["id"]}"><h3>'+bi(ref['title'])+'</h3>',
                 '<p>'+html.escape(ref['authors'])+'</p>',

@@ -9,14 +9,14 @@
   "pre_compression_reference": "156da32:estimate.json",
   "base_hours": 3335.6666666666665,
   "base_minutes": 200140,
-  "capacity_hours": 3406.6666666666665,
+  "capacity_hours": 3626.6666666666665,
   "calendar_adjustment": {
     "removed_minutes": 500,
     "scope": "Historical comparison only: M01 familiar environment/Python/replay and M24 release organization; active calendar is 40 h/week and learning/physical trials are retained"
   },
   "category_hours": {
     "learn": 906,
-    "build": 1616.0,
+    "build": 1616,
     "verify": 813.6666666666666
   },
   "tasks": [
@@ -1066,6 +1066,75 @@
       }
     },
     {
+      "key": "M08.7",
+      "stage": "M08",
+      "title": {
+        "ru": "DH-параметры своей ноги и манипулятора: вторая реализация FK",
+        "en": "DH parameters for your leg and arm: a second FK implementation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9: DH как вторая реализация FK той же цепи (бывший elective D_KIN).",
+      "reason_en": "Revision 4.9: DH as a second FK implementation of the same chain (former elective D_KIN).",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M08.8",
+      "stage": "M08",
+      "title": {
+        "ru": "PoE: винтовые оси и FK через экспоненты",
+        "en": "PoE: screw axes and FK via matrix exponentials"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9: PoE через винтовые оси CAD; совпадение с DH на той же сетке.",
+      "reason_en": "Revision 4.9: PoE via CAD screw axes; agreement with DH on the same grid.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M08.9",
+      "stage": "M08",
+      "title": {
+        "ru": "Сравнение представлений и стресс-тесты IK: сингулярности, недостижимость",
+        "en": "Representation comparison and IK stress tests: singularities, unreachable targets"
+      },
+      "before": {
+        "learn": 3,
+        "build": 3,
+        "verify": 2
+      },
+      "pre_compression_learn": 3,
+      "after": {
+        "learn": 3,
+        "build": 3,
+        "verify": 2
+      },
+      "hours": 8,
+      "reason": "Редакция 4.9: сравнение представлений и стресс-тесты IK (сингулярности, недостижимость).",
+      "reason_en": "Revision 4.9: representation comparison and IK stress tests (singularities, unreachable targets).",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "D1.1",
       "stage": "D1",
       "title": {
@@ -2058,6 +2127,52 @@
       "previous_stage_rationale": null
     },
     {
+      "key": "M15.4",
+      "stage": "M15",
+      "title": {
+        "ru": "Visual SLAM минимум: визуальная одометрия на записанной последовательности против ground truth",
+        "en": "Visual SLAM minimum: visual odometry on a recorded sequence vs ground truth"
+      },
+      "before": {
+        "learn": 7,
+        "build": 12,
+        "verify": 5
+      },
+      "pre_compression_learn": 7,
+      "after": {
+        "learn": 7,
+        "build": 12,
+        "verify": 5
+      },
+      "hours": 24,
+      "reason": "Редакция 4.9: visual odometry минимум против ground truth; полная visual SLAM — elective.",
+      "reason_en": "Revision 4.9: visual-odometry minimum vs ground truth; full visual SLAM elective.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.5",
+      "stage": "M15",
+      "title": {
+        "ru": "Sampling-планировщики своими руками: RRT/RRT* и PRM на occupancy grid",
+        "en": "Sampling planners by hand: RRT/RRT* and PRM on an occupancy grid"
+      },
+      "before": {
+        "learn": 5,
+        "build": 8,
+        "verify": 3
+      },
+      "pre_compression_learn": 5,
+      "after": {
+        "learn": 5,
+        "build": 8,
+        "verify": 3
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9: RRT*/PRM своими руками против A* на той же карте.",
+      "reason_en": "Revision 4.9: hand-written RRT*/PRM against A* on the same map.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "A1.1",
       "stage": "A1",
       "title": {
@@ -2802,8 +2917,8 @@
       "key": "D1P.1",
       "stage": "D1P",
       "title": {
-        "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
-        "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+        "ru": "Компоновка D1P-V0 и FDM-примерка: CAD, одна печатная нога и посадки",
+        "en": "D1P-V0 layout and FDM fit check: CAD, one printed leg and interfaces"
       },
       "before": {
         "learn": 8,
@@ -2813,20 +2928,20 @@
       "pre_compression_learn": 8,
       "after": {
         "learn": 8,
-        "build": 34,
-        "verify": 8
+        "build": 7,
+        "verify": 3
       },
-      "hours": 50,
-      "reason": "Редакция 4.9: один физический бипед-модуль на приводах M07, баланс в страховочной раме.",
-      "reason_en": "Revision 4.9: one physical biped module on M07 actuators, balance in a safety frame.",
+      "hours": 18,
+      "reason": "Сохранить CAD/FDM-изучение; сделать одну параметрическую ногу и проверить реальные посадки до печати пары.",
+      "reason_en": "Retain CAD/FDM learning; build one parametric leg and verify real fits before printing a pair.",
       "previous_stage_rationale": null
     },
     {
       "key": "D1P.2",
       "stage": "D1P",
       "title": {
-        "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
-        "en": "Docking interface and two-module merge on a stand"
+        "ru": "Один приводной узел: стендовая сборка и измеренная квалификация",
+        "en": "One actuator assembly: bench build and measured qualification"
       },
       "before": {
         "learn": 6,
@@ -2836,12 +2951,58 @@
       "pre_compression_learn": 6,
       "after": {
         "learn": 6,
-        "build": 24,
-        "verify": 10
+        "build": 8,
+        "verify": 4
       },
-      "hours": 40,
-      "reason": "Редакция 4.9: стенд стыковки второго модуля/BOX: питание, шина, совместная поза.",
-      "reason_en": "Revision 4.9: docking stand for a second module/BOX: power, bus, joint pose.",
+      "hours": 18,
+      "reason": "Квалифицировать один размеренный привод на M07; остальные заказывать только после PASS.",
+      "reason_en": "Qualify one sized actuator on M07; order the remaining units only after PASS.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "D1P.3",
+      "stage": "D1P",
+      "title": {
+        "ru": "Сборка 6-DOF модуля и проверка баланса в страховочной раме",
+        "en": "Assemble the 6-DOF module and test balance in a safety frame"
+      },
+      "before": {
+        "learn": 0,
+        "build": 27,
+        "verify": 6
+      },
+      "pre_compression_learn": 0,
+      "after": {
+        "learn": 0,
+        "build": 27,
+        "verify": 6
+      },
+      "hours": 33,
+      "reason": "Сборка использует изучение M07/M10 и симуляцию D1S; время оставлено на физические проверки и баланс в раме.",
+      "reason_en": "Assembly reuses M07/M10 learning and D1S simulation; retain physical checks and frame-restrained balance.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "D1P.4",
+      "stage": "D1P",
+      "title": {
+        "ru": "Стыковочный узел и BOX-имитатор: механическая, затем электрическая проверка",
+        "en": "Docking interface and BOX stand-in: mechanical, then electrical checks"
+      },
+      "before": {
+        "learn": 0,
+        "build": 16,
+        "verify": 5
+      },
+      "pre_compression_learn": 0,
+      "after": {
+        "learn": 0,
+        "build": 16,
+        "verify": 5
+      },
+      "hours": 21,
+      "reason": "Концепция стыковки уже изучена в D1S; оставить физическую проверку фиксации, разъединения и интерфейса питания/шины.",
+      "reason_en": "Docking concept is covered in D1S; retain physical checks of latching, release and power/bus interface.",
       "previous_stage_rationale": null
     },
     {
@@ -2947,6 +3108,29 @@
         "ru": "40 ч на интеграцию и понимание одной цепочки планирования движений после изучения кинематики. Повторная реализация IK, URDF и собственного планировщика не требуется.",
         "en": "The 40 h integrate and explain one planning chain after kinematics. Do not rewrite IK, URDF or a motion planner."
       }
+    },
+    {
+      "key": "M16.5",
+      "stage": "M16",
+      "title": {
+        "ru": "Оптимизация траектории: сглаживание jerk и лимиты по времени против кубической",
+        "en": "Trajectory optimisation: jerk smoothing and timing limits vs cubic"
+      },
+      "before": {
+        "learn": 5,
+        "build": 6,
+        "verify": 3
+      },
+      "pre_compression_learn": 5,
+      "after": {
+        "learn": 5,
+        "build": 6,
+        "verify": 3
+      },
+      "hours": 14,
+      "reason": "Редакция 4.9: оптимизация траектории (jerk/тайминг) поверх кубической MoveIt-базы.",
+      "reason_en": "Revision 4.9: trajectory optimisation (jerk/timing) over the cubic MoveIt baseline",
+      "previous_stage_rationale": null
     },
     {
       "key": "A2.1",
@@ -3287,8 +3471,31 @@
         "verify": 1
       },
       "hours": 8,
-      "reason": "Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт (Roadmap 4.8–4.9) поверх классической калибровки.",
-      "reason_en": "Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate (Roadmap 4.8–4.9) over the classic calibration.",
+      "reason": "Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт поверх классической калибровки.",
+      "reason_en": "Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate over the classic calibration.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M14.7",
+      "stage": "M14",
+      "title": {
+        "ru": "Multi-view geometry: эпиполярная геометрия, essential matrix, триангуляция",
+        "en": "Multi-view geometry: epipolar geometry, essential matrix, triangulation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 9,
+        "verify": 3
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 9,
+        "verify": 3
+      },
+      "hours": 18,
+      "reason": "Редакция 4.9: multi-view geometry добавлена в ядро как база visual SLAM.",
+      "reason_en": "Revision 4.9: multi-view geometry promoted into the core as the visual-SLAM foundation.",
       "previous_stage_rationale": null
     },
     {
@@ -3396,6 +3603,52 @@
       }
     },
     {
+      "key": "M18.5",
+      "stage": "M18",
+      "title": {
+        "ru": "ML-фундамент на своём эксперименте: градиенты, регуляризация, диагностика сдвига",
+        "en": "ML fundamentals on your own experiment: gradients, regularisation, shift diagnostics"
+      },
+      "before": {
+        "learn": 8,
+        "build": 6,
+        "verify": 4
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 6,
+        "verify": 4
+      },
+      "hours": 18,
+      "reason": "Редакция 4.9: ML-фундамент на собственном эксперименте (градиенты, регуляризация, сдвиг).",
+      "reason_en": "Revision 4.9: ML fundamentals on the own experiment (gradients, regularisation, shift).",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M18.6",
+      "stage": "M18",
+      "title": {
+        "ru": "Классические ML-baselines против нейросети на тех же сплитах",
+        "en": "Classical ML baselines vs the neural net on the same splits"
+      },
+      "before": {
+        "learn": 4,
+        "build": 10,
+        "verify": 6
+      },
+      "pre_compression_learn": 4,
+      "after": {
+        "learn": 4,
+        "build": 10,
+        "verify": 6
+      },
+      "hours": 20,
+      "reason": "Редакция 4.9: классические ML-baselines против нейросети на тех же сплитах.",
+      "reason_en": "Revision 4.9: classical ML baselines against the neural net on the same splits.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M21.1",
       "stage": "M21",
       "title": {
@@ -3462,6 +3715,121 @@
       "hours": 8,
       "reason": "Редакция 4.9: VLA/VLM только обзор и инференс готовой модели; обучения VLA нет.",
       "reason_en": "Revision 4.9: VLA/VLM overview and ready-model inference only; no VLA training.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.4",
+      "stage": "M21",
+      "title": {
+        "ru": "Сравнение алгоритмов: SAC против PPO (TD3 при бюджете) на Reacher",
+        "en": "Algorithm comparison: SAC vs PPO (TD3 if budget allows) on Reacher"
+      },
+      "before": {
+        "learn": 8,
+        "build": 12,
+        "verify": 6
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 12,
+        "verify": 6
+      },
+      "hours": 26,
+      "reason": "Редакция 4.9: SAC против PPO на тех же Reacher/reward, минимум три seed.",
+      "reason_en": "Revision 4.9: SAC vs PPO on the same Reacher/reward, at least three seeds.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.5",
+      "stage": "M21",
+      "title": {
+        "ru": "Diffusion Policy / ACT в симуляции: action chunking и temporal ensembling",
+        "en": "Diffusion Policy / ACT in simulation: action chunking and temporal ensembling"
+      },
+      "before": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "hours": 36,
+      "reason": "Редакция 4.9: ACT/diffusion в симуляции поверх демонстраций M21.2.",
+      "reason_en": "Revision 4.9: ACT/diffusion in simulation over the M21.2 demonstrations.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.6",
+      "stage": "M21",
+      "title": {
+        "ru": "Reward design и sim-to-real: доменная рандомизация, OOD-оценка, защитный ограничитель",
+        "en": "Reward design and sim-to-real: domain randomisation, OOD evaluation, safety shield"
+      },
+      "before": {
+        "learn": 6,
+        "build": 14,
+        "verify": 8
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 14,
+        "verify": 8
+      },
+      "hours": 28,
+      "reason": "Редакция 4.9: domain randomisation, reward-эксплойты и OOD-оценка с защитным ограничителем.",
+      "reason_en": "Revision 4.9: domain randomisation, reward exploits and OOD evaluation with a safety shield.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.7",
+      "stage": "M21",
+      "title": {
+        "ru": "VLA hands-on: готовая политика по текстовой инструкции в симуляции",
+        "en": "VLA hands-on: a ready policy following a text instruction in simulation"
+      },
+      "before": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "hours": 22,
+      "reason": "Редакция 4.9: hands-on готовой VLA по текстовой инструкции против скриптованного M17.",
+      "reason_en": "Revision 4.9: hands-on ready VLA following a text instruction vs the scripted M17 pipeline.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.8",
+      "stage": "M21",
+      "title": {
+        "ru": "Learning locomotion в симуляции: quadruped trot (MuJoCo) против crawl M19",
+        "en": "Learning locomotion in simulation: MuJoCo quadruped trot vs the M19 crawl"
+      },
+      "before": {
+        "learn": 6,
+        "build": 12,
+        "verify": 6
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 12,
+        "verify": 6
+      },
+      "hours": 24,
+      "reason": "Редакция 4.9: locomotion только в симуляции (MuJoCo trot против M19 crawl); перенос на железо — elective.",
+      "reason_en": "Revision 4.9: locomotion in simulation only (MuJoCo trot vs M19 crawl); hardware transfer elective.",
       "previous_stage_rationale": null
     },
     {
@@ -3774,329 +4142,6 @@
       "reason": "Итоговое решение по собранным доказательствам всех проектов, без второго выпуска.",
       "reason_en": "Make the final decision using the evidence already collected across all projects.",
       "previous_stage_rationale": null
-    },
-    {
-      "key": "M18.5",
-      "stage": "M18",
-      "title": {
-        "ru": "ML-фундамент на своём эксперименте: градиенты, регуляризация, диагностика сдвига",
-        "en": "ML fundamentals on your own experiment: gradients, regularisation, shift diagnostics"
-      },
-      "before": {
-        "learn": 8,
-        "build": 6,
-        "verify": 4
-      },
-      "pre_compression_learn": 8,
-      "after": {
-        "learn": 8,
-        "build": 6,
-        "verify": 4
-      },
-      "hours": 18,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M18.6",
-      "stage": "M18",
-      "title": {
-        "ru": "Классические ML-baselines против нейросети на тех же сплитах",
-        "en": "Classical ML baselines vs the neural net on the same splits"
-      },
-      "before": {
-        "learn": 4,
-        "build": 10,
-        "verify": 6
-      },
-      "pre_compression_learn": 4,
-      "after": {
-        "learn": 4,
-        "build": 10,
-        "verify": 6
-      },
-      "hours": 20,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M21.4",
-      "stage": "M21",
-      "title": {
-        "ru": "Сравнение алгоритмов: SAC против PPO (TD3 при бюджете) на Reacher",
-        "en": "Algorithm comparison: SAC vs PPO (TD3 if budget allows) on Reacher"
-      },
-      "before": {
-        "learn": 8,
-        "build": 12,
-        "verify": 6
-      },
-      "pre_compression_learn": 8,
-      "after": {
-        "learn": 8,
-        "build": 12,
-        "verify": 6
-      },
-      "hours": 26,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M21.5",
-      "stage": "M21",
-      "title": {
-        "ru": "Diffusion Policy / ACT в симуляции: action chunking и temporal ensembling",
-        "en": "Diffusion Policy / ACT in simulation: action chunking and temporal ensembling"
-      },
-      "before": {
-        "learn": 10,
-        "build": 20,
-        "verify": 6
-      },
-      "pre_compression_learn": 10,
-      "after": {
-        "learn": 10,
-        "build": 20,
-        "verify": 6
-      },
-      "hours": 36,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M21.6",
-      "stage": "M21",
-      "title": {
-        "ru": "Reward design и sim-to-real: доменная рандомизация, OOD-оценка, защитный ограничитель",
-        "en": "Reward design and sim-to-real: domain randomisation, OOD evaluation, safety shield"
-      },
-      "before": {
-        "learn": 6,
-        "build": 14,
-        "verify": 8
-      },
-      "pre_compression_learn": 6,
-      "after": {
-        "learn": 6,
-        "build": 14,
-        "verify": 8
-      },
-      "hours": 28,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M21.7",
-      "stage": "M21",
-      "title": {
-        "ru": "VLA hands-on: готовая политика по текстовой инструкции в симуляции",
-        "en": "VLA hands-on: a ready policy following a text instruction in simulation"
-      },
-      "before": {
-        "learn": 8,
-        "build": 10,
-        "verify": 4
-      },
-      "pre_compression_learn": 8,
-      "after": {
-        "learn": 8,
-        "build": 10,
-        "verify": 4
-      },
-      "hours": 22,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M21.8",
-      "stage": "M21",
-      "title": {
-        "ru": "Learning locomotion в симуляции: quadruped trot (MuJoCo) против crawl M19",
-        "en": "Learning locomotion in simulation: MuJoCo quadruped trot vs the M19 crawl"
-      },
-      "before": {
-        "learn": 6,
-        "build": 12,
-        "verify": 6
-      },
-      "pre_compression_learn": 6,
-      "after": {
-        "learn": 6,
-        "build": 12,
-        "verify": 6
-      },
-      "hours": 24,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M08.7",
-      "stage": "M08",
-      "title": {
-        "ru": "DH-параметры своей ноги и манипулятора: вторая реализация FK",
-        "en": "DH parameters for your leg and arm: a second FK implementation"
-      },
-      "before": {
-        "learn": 6,
-        "build": 8,
-        "verify": 2
-      },
-      "pre_compression_learn": 6,
-      "after": {
-        "learn": 6,
-        "build": 8,
-        "verify": 2
-      },
-      "hours": 16,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M08.8",
-      "stage": "M08",
-      "title": {
-        "ru": "PoE: винтовые оси и FK через экспоненты",
-        "en": "PoE: screw axes and FK via matrix exponentials"
-      },
-      "before": {
-        "learn": 6,
-        "build": 8,
-        "verify": 2
-      },
-      "pre_compression_learn": 6,
-      "after": {
-        "learn": 6,
-        "build": 8,
-        "verify": 2
-      },
-      "hours": 16,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M08.9",
-      "stage": "M08",
-      "title": {
-        "ru": "Сравнение представлений и стресс-тесты IK: сингулярности, недостижимость",
-        "en": "Representation comparison and IK stress tests: singularities, unreachable targets"
-      },
-      "before": {
-        "learn": 3,
-        "build": 3,
-        "verify": 2
-      },
-      "pre_compression_learn": 3,
-      "after": {
-        "learn": 3,
-        "build": 3,
-        "verify": 2
-      },
-      "hours": 8,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M14.7",
-      "stage": "M14",
-      "title": {
-        "ru": "Multi-view geometry: эпиполярная геометрия, essential matrix, триангуляция",
-        "en": "Multi-view geometry: epipolar geometry, essential matrix, triangulation"
-      },
-      "before": {
-        "learn": 6,
-        "build": 9,
-        "verify": 3
-      },
-      "pre_compression_learn": 6,
-      "after": {
-        "learn": 6,
-        "build": 9,
-        "verify": 3
-      },
-      "hours": 18,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M15.4",
-      "stage": "M15",
-      "title": {
-        "ru": "Visual SLAM минимум: визуальная одометрия на записанной последовательности против ground truth",
-        "en": "Visual SLAM minimum: visual odometry on a recorded sequence vs ground truth"
-      },
-      "before": {
-        "learn": 7,
-        "build": 12,
-        "verify": 5
-      },
-      "pre_compression_learn": 7,
-      "after": {
-        "learn": 7,
-        "build": 12,
-        "verify": 5
-      },
-      "hours": 24,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M15.5",
-      "stage": "M15",
-      "title": {
-        "ru": "Sampling-планировщики своими руками: RRT/RRT* и PRM на occupancy grid",
-        "en": "Sampling planners by hand: RRT/RRT* and PRM on an occupancy grid"
-      },
-      "before": {
-        "learn": 5,
-        "build": 8,
-        "verify": 3
-      },
-      "pre_compression_learn": 5,
-      "after": {
-        "learn": 5,
-        "build": 8,
-        "verify": 3
-      },
-      "hours": 16,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
-      "previous_stage_rationale": null
-    },
-    {
-      "key": "M16.5",
-      "stage": "M16",
-      "title": {
-        "ru": "Оптимизация траектории: сглаживание jerk и лимиты по времени против кубической",
-        "en": "Trajectory optimisation: jerk smoothing and timing limits vs cubic"
-      },
-      "before": {
-        "learn": 5,
-        "build": 6,
-        "verify": 3
-      },
-      "pre_compression_learn": 5,
-      "after": {
-        "learn": 5,
-        "build": 6,
-        "verify": 3
-      },
-      "hours": 14,
-      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
-      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
-      "previous_stage_rationale": null
     }
-  ],
-  "tasks_reviewed": 165
+  ]
 }

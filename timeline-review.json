@@ -69,7 +69,7 @@
   "buffer_minutes": 17460,
   "assumptions": [
     "2 January is orientation only; study starts Monday 4 January. Mon-Sat at 6 h 40 min = 40 h/week in work weeks; Sundays and vacations (summer 2027, winter 2027/28, including 31 Dec and 1 Jan) are off, other public holidays remain working days in this calendar. Beetroot sessions (Jan-Apr 2027) sit inside these 40 h: their topics are credited in M04/M06/U7, the remainder draws on the CAP buffer. Calendar runs through 31 October 2028 (deadline provides buffer beyond core finish).",
-    "All 165 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.",
+    "All 167 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.",
     "Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.",
     "Selected reading and course study are already included in learning hours.",
     "Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.",
@@ -3966,90 +3966,104 @@
         "date": "2028-04-04",
         "stage": "D1P",
         "task_index": 0,
-        "minutes": 400,
+        "minutes": 360,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-04",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 40,
+        "day_offset_minutes": 360
       },
       {
         "date": "2028-04-05",
         "stage": "D1P",
-        "task_index": 0,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-06",
         "stage": "D1P",
-        "task_index": 0,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-07",
         "stage": "D1P",
-        "task_index": 0,
-        "minutes": 400,
+        "task_index": 1,
+        "minutes": 240,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-07",
+        "stage": "D1P",
+        "task_index": 2,
+        "minutes": 160,
+        "day_offset_minutes": 240
       },
       {
         "date": "2028-04-08",
         "stage": "D1P",
-        "task_index": 0,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-10",
         "stage": "D1P",
-        "task_index": 0,
-        "minutes": 280,
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-04-10",
-        "stage": "D1P",
-        "task_index": 1,
-        "minutes": 120,
-        "day_offset_minutes": 280
       },
       {
         "date": "2028-04-11",
         "stage": "D1P",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-12",
         "stage": "D1P",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-13",
         "stage": "D1P",
-        "task_index": 1,
-        "minutes": 400,
+        "task_index": 2,
+        "minutes": 220,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-13",
+        "stage": "D1P",
+        "task_index": 3,
+        "minutes": 180,
+        "day_offset_minutes": 220
       },
       {
         "date": "2028-04-14",
         "stage": "D1P",
-        "task_index": 1,
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-15",
         "stage": "D1P",
-        "task_index": 1,
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-04-17",
         "stage": "D1P",
-        "task_index": 1,
+        "task_index": 3,
         "minutes": 280,
         "day_offset_minutes": 0
       },

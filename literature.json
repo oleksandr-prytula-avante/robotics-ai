@@ -2769,6 +2769,52 @@
         "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
         "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
       }
+    },
+    {
+      "id": "d1p-upkie",
+      "title": {
+        "ru": "Upkie: открытая конструкция колёсно-шагающего бипеда",
+        "en": "Upkie: open wheeled-biped hardware"
+      },
+      "authors": "Upkie project",
+      "edition": {
+        "ru": "Онлайн-руководство сборки, BOM и PETG-печати",
+        "en": "Online build guide, bill of materials and PETG printing instructions"
+      },
+      "access": {
+        "ru": "Бесплатная открытая документация и CAD/STL.",
+        "en": "Free open documentation and CAD/STL."
+      },
+      "url": "https://upkie.github.io/upkie/",
+      "selection": {
+        "ru": "D1P.1: изучить компоновку 6-DOF, разборные печатные узлы, посадки и последовательность проверки. Переносить принципы, не размеры и не комплект приводов.",
+        "en": "D1P.1: study the 6-DOF layout, serviceable printed assemblies, fits and verification sequence. Reuse principles, not dimensions or the actuator package."
+      },
+      "stages": [
+        "D1P"
+      ],
+      "group": "robotics",
+      "role": "core_selected",
+      "links": [
+        {
+          "url": "https://upkie.github.io/upkie/bill-of-materials.html",
+          "status": "primary_documentation",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "url": "https://upkie.github.io/upkie/printing-3d.html",
+          "status": "primary_documentation",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "limitations": {
+        "ru": "Upkie — 6 DOF и дорогие специализированные приводы; он служит механическим/процессным референсом, не спецификацией масштаба D1P.",
+        "en": "Upkie is a 6-DOF robot using specialised expensive actuators; use it as a mechanical/process reference, not as the D1P scale specification."
+      },
+      "status": {
+        "ru": "Официальная открытая документация проверена 27.12.2026.",
+        "en": "Official open documentation checked on 2026-12-27."
+      }
     }
   ],
   "findings": [
@@ -7294,6 +7340,13 @@
     "D1P": {
       "readings": [
         {
+          "ref": "d1p-upkie",
+          "selection": {
+            "ru": "Компоновка 6-DOF, разборные печатные узлы, посадки и последовательность проверки; переносить принципы, не размеры.",
+            "en": "6-DOF layout, serviceable printed assemblies, fits and verification sequence; reuse principles, not dimensions."
+          }
+        },
+        {
           "ref": "H-DRIVES",
           "selection": {
             "ru": "Драйверы и датчики выбранных приводов: лимиты, энкодер, ток.",
@@ -7321,16 +7374,16 @@
           "task": "D1P.1",
           "hours": 8,
           "sources": [
-            "H-DRIVES",
-            "H-IDF"
+            "d1p-upkie",
+            "H-DRIVES"
           ],
           "focus": {
-            "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
-            "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+            "ru": "Компоновка D1P-V0 и FDM-примерка: CAD, одна печатная нога и посадки",
+            "en": "D1P-V0 layout and FDM fit check: CAD, one printed leg and interfaces"
           },
           "mastery_check": {
-            "ru": "Один модуль по образцу D1S: корпус (FDM-прототип, алюминиевые детали — по расчёту C6), две ноги с колёсными ступнями на приводах M07, IMU+энкодеры, баланс на месте с ограничителями и страховочной рамой.",
-            "en": "One module following D1S: body (FDM prototype, aluminium parts per C6 calculation), two wheel-footed legs on M07 actuators, IMU+encoders, in-place balance with limiters and a safety frame."
+            "ru": "По D1S и открытой компоновке Upkie зафиксировать CAD-оси, нули, пределы, места датчиков и модульное крепление. Напечатать одну пробную ногу/посадки из PETG, проверить сборку, зазоры, доступ к крепежу и кабелям. V0 — упрощённая 6-DOF схема; дополнительные оси не включать без требования CAD и расчёта.",
+            "en": "Following D1S and the open Upkie layout, define CAD axes, zeros, limits, sensor locations and modular mounts. Print one PETG leg/interface sample and verify fit, clearances, fastener and cable access. V0 is a simplified 6-DOF layout; do not add axes without a CAD requirement and load calculation."
           }
         },
         {
@@ -7338,15 +7391,16 @@
           "hours": 6,
           "sources": [
             "math-feedback",
-            "H-DRIVES"
+            "H-DRIVES",
+            "H-IDF"
           ],
           "focus": {
-            "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
-            "en": "Docking interface and two-module merge on a stand"
+            "ru": "Один приводной узел: стендовая сборка и измеренная квалификация",
+            "en": "One actuator assembly: bench build and measured qualification"
           },
           "mastery_check": {
-            "ru": "Механическая/электрическая стыковка второго модуля (или стендового имитатора) с BOX-рамой: выравнивание, фиксация, передача питания/шины, совместное удержание позы; полный промышленный клон D1 не делается.",
-            "en": "Mechanical/electrical docking of a second module (or stand-in rig) with a BOX frame: alignment, latching, power/bus pass-through, joint pose holding; no full industrial D1 clone."
+            "ru": "Выбрать один привод только после нагрузки и геометрии; собрать на стенде одну суставную ось/узел ноги с совместимым драйвером и обратной связью. На ограниченном стенде измерить ноль, направление, ток, нагрев и отклик; оформить PASS/HOLD до заказа остальных приводов. N20/DRV8833 из M07 не считать автоматически приводами D1P.",
+            "en": "Select one actuator only after load and geometry sizing; bench-build one joint/leg axis with a compatible driver and feedback. On a restrained rig measure zero, direction, current, heating and response; record PASS/HOLD before ordering remaining drives. Do not assume the M07 N20/DRV8833 is a D1P actuator."
           }
         }
       ],

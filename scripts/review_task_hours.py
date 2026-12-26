@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REVIEWED_ON = '2026-12-26'
 # Редакция 4.9: изучение по этим задачам зачтено пройденной частью Beetroot (модули 0–2, ноябрь–декабрь 2026), а не сокращено.
 BEETROOT_CREDITED = {'M04.1', 'M04.2', 'M06.1', 'M06.2', 'M06.4', 'M06.7'}
+# New D1P hands-on tasks reuse learning already covered by M07/M10/D1S.
+NEW_TASK_LEARNING_FLOORS = {'D1P.3': 0, 'D1P.4': 0}
 
 # New robotics learning is retained or increased. Savings are in familiar coding,
 # reused infrastructure and reviews of evidence already produced by experiments.
@@ -192,17 +194,17 @@ REVIEW = {
         ('3/5/3', 'Один простой цветовой/геометрический метод в фиксированной рабочей области.', 'Use one simple colour or geometry method in a fixed workspace.'),
         ('3/4/3', 'Новая связь камера–манипулятор; готовые преобразования и границы используются повторно.', 'The camera-to-arm relationship is new. Reuse the existing transforms and limits.'),
         ('2/3/3', 'Один ROS-узел на готовом каркасе S2, со всеми отрицательными сценариями.', 'Build one ROS node on the S2 scaffold and retain all failure cases.'),
-        ('8/6/4', 'Редакция 4.9: ML-фундамент на собственной модели M18 (градиенты, регуляризация, сдвиг).', 'Revision 4.9: ML fundamentals on the own M18 model (gradients, regularisation, shift).'),
-        ('4/10/6', 'Редакция 4.9: классические бейзлайны на тех же сплитах против нейросети.', 'Revision 4.9: classical baselines on the same splits against the neural net.'),
         ('14/18/8', 'Редакция 4.9: DL-восприятие на pretrained моделях против классики M14.2, метрики на CPU и негативные сценарии.', 'Revision 4.9: DL perception with pretrained models against the M14.2 classic baseline, CPU metrics and negative scenes.'),
-        ('3/4/1', 'Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт (Roadmap 4.8–4.9) поверх классической калибровки.', 'Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate (Roadmap 4.8–4.9) over the classic calibration.'),
-        ('6/9/3', 'Редакция 4.9: multi-view geometry (essential matrix, триангуляция) как база visual SLAM.', 'Revision 4.9: multi-view geometry (essential matrix, triangulation) as the visual-SLAM base.'),
+        ('3/4/1', 'Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт поверх классической калибровки.', 'Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate over the classic calibration.'),
+        ('6/9/3', 'Редакция 4.9: multi-view geometry добавлена в ядро как база visual SLAM.', 'Revision 4.9: multi-view geometry promoted into the core as the visual-SLAM foundation.'),
     ],
     'M18': [
         ('6/7/5', 'Новые разбиения по сеансам; сбор и ROI используются из M14.', 'Session-based splits are new. Reuse data collection and ROI from M14.'),
         ('8/7/3', 'Новый цикл PyTorch и одна небольшая модель; Python/DataLoader-код короткий.', 'The PyTorch training loop and one small model are new. Keep Python and DataLoader code short.'),
         ('6/5/7', 'Новые метрики и выбор порога изучаются; анализ автоматизирован без сокращения тестовых случаев.', 'Learn new metrics and threshold selection. Automate analysis and retain the complete test set.'),
         ('2/4/4', 'Одна CPU-модель в готовом ROS-конвейере; физическая проверка включена в A3.', 'Deploy one CPU model to the existing ROS pipeline. A3 includes the physical check.'),
+        ('8/6/4', 'Редакция 4.9: ML-фундамент на собственном эксперименте (градиенты, регуляризация, сдвиг).', 'Revision 4.9: ML fundamentals on the own experiment (gradients, regularisation, shift).'),
+        ('4/10/6', 'Редакция 4.9: классические ML-baselines против нейросети на тех же сплитах.', 'Revision 4.9: classical ML baselines against the neural net on the same splits.'),
     ],
     'A3': [
         ('3/19/8', 'Один реальный исполнитель на готовых S2/MoveIt и измеренной модели A2.', 'Use one real executor with the existing S2 and MoveIt setup and the measured A2 model.'),
@@ -250,8 +252,10 @@ REVIEW = {
         ('6/14/4', 'Редакция 4.9: слияние с BOX-модулем и совместная координация в симуляции.', 'Revision 4.9: merging with a BOX module and joint coordination in simulation.'),
     ],
     'D1P': [
-        ('8/34/8', 'Редакция 4.9: один физический бипед-модуль на приводах M07, баланс в страховочной раме.', 'Revision 4.9: one physical biped module on M07 actuators, balance in a safety frame.'),
-        ('6/24/10', 'Редакция 4.9: стенд стыковки второго модуля/BOX: питание, шина, совместная поза.', 'Revision 4.9: docking stand for a second module/BOX: power, bus, joint pose.'),
+        ('8/7/3', 'Сохранить CAD/FDM-изучение; сделать одну параметрическую ногу и проверить реальные посадки до печати пары.', 'Retain CAD/FDM learning; build one parametric leg and verify real fits before printing a pair.'),
+        ('6/8/4', 'Квалифицировать один размеренный привод на M07; остальные заказывать только после PASS.', 'Qualify one sized actuator on M07; order the remaining units only after PASS.'),
+        ('0/27/6', 'Сборка использует изучение M07/M10 и симуляцию D1S; время оставлено на физические проверки и баланс в раме.', 'Assembly reuses M07/M10 learning and D1S simulation; retain physical checks and frame-restrained balance.'),
+        ('0/16/5', 'Концепция стыковки уже изучена в D1S; оставить физическую проверку фиксации, разъединения и интерфейса питания/шины.', 'Docking concept is covered in D1S; retain physical checks of latching, release and power/bus interface.'),
     ],
 }
 
@@ -291,7 +295,9 @@ def main():
             hours = {key:as_hours(value) for key,value in minutes.items()}
             previous = next((r for r in prior['tasks'] if r['key'] == key), None) if prior else None
             old = previous['before'] if previous else {c: task[c] for c in hours}
-            floor = previous['pre_compression_learn'] if previous else baseline['items'][stage]['tasks'][index]['learn']
+            floor = (previous['pre_compression_learn'] if previous else
+                     NEW_TASK_LEARNING_FLOORS[key] if key in NEW_TASK_LEARNING_FLOORS else
+                     baseline['items'][stage]['tasks'][index]['learn'])
             assert stage == 'M01' or key in BEETROOT_CREDITED or hours['learn'] >= floor, f'New learning cut: {key}'
             task.update(hours, hours=as_hours(sum(minutes.values())))
             reviewed.append({'key': key, 'stage': stage, 'title': task['title'],
@@ -346,8 +352,8 @@ def main():
         'tasks': reviewed}
     if prior:
         for row in reviewed:
-            old_row = next(r for r in prior['tasks'] if r['key'] == row['key'])
-            row['previous_stage_rationale'] = old_row.get('previous_stage_rationale')
+            old_row = next((r for r in prior['tasks'] if r['key'] == row['key']), None)
+            row['previous_stage_rationale'] = old_row.get('previous_stage_rationale') if old_row else None
     (ROOT / 'estimate.json').write_text(json.dumps(estimate, ensure_ascii=False, indent=2) + '\n')
     review_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     lines = ['# Индивидуальная проверка часов программы', '',

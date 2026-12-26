@@ -527,8 +527,8 @@
         }
       ],
       "rationale": {
-        "ru": "139 ч: изучение 48, реализация 66, проверка 25. Редакция 4.9 (2026-12-26): добавлены DH и PoE как вторая реализация той же цепи (бывший elective D_KIN поднят в ядро); M08-E численный IK остаётся единственным численным решателем.",
-        "en": "139 h: learning 48, implementation 66, verification 25. Revision 4.9 (2026-12-26): DH and PoE added as a second implementation of the same chain (former elective D_KIN promoted to core); M08-E numeric IK remains the only numeric solver."
+        "ru": "139 ч: изучение 48, реализация 66, проверка 25. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "139 h: learning 48, implementation 66, verification 25. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "gate": {
         "ru": "Нога достигает допустимых точек и отклоняет невозможные; независимая проверка FK/J и фиксированной точки в мировой системе координат проходит. Это не сертификат точности ещё не собранного манипулятора.",
@@ -2015,8 +2015,8 @@
         }
       ],
       "rationale": {
-        "ru": "116 ч: изучение 39, реализация 51, проверка 26. Редакция 4.9 (2026-12-26): добавлена multi-view geometry как теоретическая база visual SLAM; DL-блок M14.5 остаётся поверх неё.",
-        "en": "116 h: learning 39, implementation 51, verification 26. Revision 4.9 (2026-12-26): multi-view geometry added as the theoretical base for visual SLAM; the M14.5 DL block sits on top of it."
+        "ru": "116 ч: изучение 39, реализация 51, проверка 26. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "116 h: learning 39, implementation 51, verification 26. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2175,8 +2175,8 @@
         }
       ],
       "rationale": {
-        "ru": "54 ч: изучение 17, реализация 22, проверка 15. Редакция 4.9 (2026-12-26): к MoveIt добавлена оптимизация траектории поверх готовой кубической; планировщик со стороны OMPL не переписывается.",
-        "en": "54 h: learning 17, implementation 22, verification 15. Revision 4.9 (2026-12-26): trajectory optimisation added over the ready cubic baseline; the OMPL-side planner is not rewritten."
+        "ru": "54 ч: изучение 17, реализация 22, проверка 15. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "54 h: learning 17, implementation 22, verification 15. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2519,8 +2519,8 @@
         }
       ],
       "rationale": {
-        "ru": "102 ч: изучение 34, реализация 39, проверка 29. Редакция 4.9 (2026-12-26): эксперимент дополнен ML-фундаментом и классическими бейзлайнами на тех же сплитах; готовые код и данные переиспользуются.",
-        "en": "102 h: learning 34, implementation 39, verification 29. Revision 4.9 (2026-12-26): the experiment is extended with ML fundamentals and classical baselines on the same splits; existing code and data are reused."
+        "ru": "102 ч: изучение 34, реализация 39, проверка 29. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "102 h: learning 34, implementation 39, verification 29. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -5991,8 +5991,8 @@
       "hours": 95,
       "base": 95,
       "rationale": {
-        "ru": "95 ч: изучение 31, реализация 45, проверка 19. Редакция 4.9 (2026-12-26): к лидарному минимуму добавлены visual SLAM минимум и sampling-планировщики своими руками; полные G-SLAM/G-NAVIGATION остаются elective.",
-        "en": "95 h: learning 31, implementation 45, verification 19. Revision 4.9 (2026-12-26): visual-SLAM minimum and hand-written sampling planners added to the lidar minimum; full G-SLAM/G-NAVIGATION remain elective."
+        "ru": "95 ч: изучение 31, реализация 45, проверка 19. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "95 h: learning 31, implementation 45, verification 19. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
         "reviewed_on": "2026-12-26",
@@ -6221,8 +6221,8 @@
       "hours": 196,
       "base": 196,
       "rationale": {
-        "ru": "196 ч: изучение 60, реализация 96, проверка 40. Редакция 4.9 (2026-12-26): полноценный трек Robot Learning — алгоритмы, ACT/diffusion, sim-to-real, hands-on VLA и locomotion в симуляции; перенос на железо и обучение VLA с нуля остаются elective.",
-        "en": "196 h: learning 60, implementation 96, verification 40. Revision 4.9 (2026-12-26): full Robot Learning track — algorithms, ACT/diffusion, sim-to-real, hands-on VLA and simulated locomotion; hardware transfer and VLA training from scratch remain elective."
+        "ru": "196 ч: изучение 60, реализация 96, проверка 40. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "196 h: learning 60, implementation 96, verification 40. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
         "reviewed_on": "2026-12-26",
@@ -6327,49 +6327,107 @@
         {
           "id": "D1P.1",
           "title": {
-            "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
-            "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+            "ru": "Компоновка D1P-V0 и FDM-примерка: CAD, одна печатная нога и посадки",
+            "en": "D1P-V0 layout and FDM fit check: CAD, one printed leg and interfaces"
           },
           "learn": 8,
-          "build": 34,
-          "verify": 8,
-          "hours": 50,
+          "build": 7,
+          "verify": 3,
+          "hours": 18,
           "source_refs": [
             "D1S",
-            "M07",
-            "M10"
+            "M05/C6",
+            "M08",
+            "Upkie"
           ],
           "result": {
-            "ru": "Один модуль по образцу D1S: корпус (FDM-прототип, алюминиевые детали — по расчёту C6), две ноги с колёсными ступнями на приводах M07, IMU+энкодеры, баланс на месте с ограничителями и страховочной рамой.",
-            "en": "One module following D1S: body (FDM prototype, aluminium parts per C6 calculation), two wheel-footed legs on M07 actuators, IMU+encoders, in-place balance with limiters and a safety frame."
+            "ru": "По D1S и открытой компоновке Upkie зафиксировать CAD-оси, нули, пределы, места датчиков и модульное крепление. Напечатать одну пробную ногу/посадки из PETG, проверить сборку, зазоры, доступ к крепежу и кабелям. V0 — упрощённая 6-DOF схема; дополнительные оси не включать без требования CAD и расчёта.",
+            "en": "Following D1S and the open Upkie layout, define CAD axes, zeros, limits, sensor locations and modular mounts. Print one PETG leg/interface sample and verify fit, clearances, fastener and cable access. V0 is a simplified 6-DOF layout; do not add axes without a CAD requirement and load calculation."
           },
           "refs": [
             "D1S",
-            "M07",
-            "M10"
+            "M05/C6",
+            "M08",
+            "Upkie"
           ]
         },
         {
           "id": "D1P.2",
           "title": {
-            "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
-            "en": "Docking interface and two-module merge on a stand"
+            "ru": "Один приводной узел: стендовая сборка и измеренная квалификация",
+            "en": "One actuator assembly: bench build and measured qualification"
           },
           "learn": 6,
-          "build": 24,
-          "verify": 10,
-          "hours": 40,
+          "build": 8,
+          "verify": 4,
+          "hours": 18,
           "source_refs": [
-            "D1P.1",
-            "D1S.1"
+            "M07",
+            "M09",
+            "M10"
           ],
           "result": {
-            "ru": "Механическая/электрическая стыковка второго модуля (или стендового имитатора) с BOX-рамой: выравнивание, фиксация, передача питания/шины, совместное удержание позы; полный промышленный клон D1 не делается.",
-            "en": "Mechanical/electrical docking of a second module (or stand-in rig) with a BOX frame: alignment, latching, power/bus pass-through, joint pose holding; no full industrial D1 clone."
+            "ru": "Выбрать один привод только после нагрузки и геометрии; собрать на стенде одну суставную ось/узел ноги с совместимым драйвером и обратной связью. На ограниченном стенде измерить ноль, направление, ток, нагрев и отклик; оформить PASS/HOLD до заказа остальных приводов. N20/DRV8833 из M07 не считать автоматически приводами D1P.",
+            "en": "Select one actuator only after load and geometry sizing; bench-build one joint/leg axis with a compatible driver and feedback. On a restrained rig measure zero, direction, current, heating and response; record PASS/HOLD before ordering remaining drives. Do not assume the M07 N20/DRV8833 is a D1P actuator."
+          },
+          "refs": [
+            "M07",
+            "M09",
+            "M10"
+          ]
+        },
+        {
+          "id": "D1P.3",
+          "title": {
+            "ru": "Сборка 6-DOF модуля и проверка баланса в страховочной раме",
+            "en": "Assemble the 6-DOF module and test balance in a safety frame"
+          },
+          "learn": 0,
+          "build": 27,
+          "verify": 6,
+          "hours": 33,
+          "source_refs": [
+            "D1P.1",
+            "D1P.2",
+            "D1S",
+            "M10",
+            "M11"
+          ],
+          "result": {
+            "ru": "Собрать один модуль: четыре суставных оси (бедро/колено × 2), два мотор-колеса, IMU и обратная связь приводов. Сначала проверить направления и пределы с поднятыми колёсами, затем ограниченный баланс на месте в страховочной раме. Зафиксировать отказы, токи, нагрев и критерии PASS; печатные силовые детали не использовать вместо рассчитанных осей/подшипников.",
+            "en": "Build one module with four leg joints (hip/knee × 2), two wheel drives, an IMU and actuator feedback. Verify directions and limits with wheels raised, then attempt bounded in-place balance in a safety frame. Record failures, current, temperature and PASS criteria; do not substitute printed plastic for sized shafts/bearings."
           },
           "refs": [
             "D1P.1",
-            "D1S.1"
+            "D1P.2",
+            "D1S",
+            "M10",
+            "M11"
+          ]
+        },
+        {
+          "id": "D1P.4",
+          "title": {
+            "ru": "Стыковочный узел и BOX-имитатор: механическая, затем электрическая проверка",
+            "en": "Docking interface and BOX stand-in: mechanical, then electrical checks"
+          },
+          "learn": 0,
+          "build": 16,
+          "verify": 5,
+          "hours": 21,
+          "source_refs": [
+            "D1P.3",
+            "D1S.2",
+            "M15"
+          ],
+          "result": {
+            "ru": "Изготовить имитатор второго модуля/BOX с базирующими поверхностями и ручной фиксацией. Проверить повторяемость совмещения, удержание и безопасное разъединение сначала без силового питания; только после PASS механики проверить разъёмы питания/шины и совместное удержание позы. Второй полноценный модуль не требуется.",
+            "en": "Build a second-module/BOX stand-in with alignment features and a manual latch. Test repeatable alignment, retention and safe release without power first; only after mechanical PASS test power/bus connectors and joint pose holding. A second full robot is not required."
+          },
+          "refs": [
+            "D1P.3",
+            "D1S.2",
+            "M15"
           ]
         }
       ],
@@ -16402,7 +16460,7 @@
   },
   "hour_review": {
     "reviewed_on": "2026-12-26",
-    "tasks_reviewed": 151,
+    "tasks_reviewed": 167,
     "report": "task-hour-review.json",
     "method": "individual nominal effort, no proportional compression",
     "new_learning_floor_source": "156da32:estimate.json",
