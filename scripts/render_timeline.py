@@ -134,13 +134,13 @@ def calendar_messages(estimate, finish, buffer_minutes):
               'en':f'Through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}: {duration_text(buffer_minutes,"en")} unallocated.'}
     policy = {
         'ru': f'2 января {START.year} — ознакомление с планом; учебные задания с понедельника, {START:%d.%m.%Y}. '
-              f'Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье, отпуска и праздники свободны. Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
+              f'Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье и отпуска свободны (включая 31 декабря и 1 января). Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
               f'{duration_text(minutes)} обязательной работы завершаются {end:%d.%m.%Y}. '
               f'Изучение — {duration_text(categories["learn"])}, реализация — {duration_text(categories["build"])}, проверка — {duration_text(categories["verify"])}. '
               'Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. '
               'Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.',
         'en': f'2 January {START.year}: programme orientation; study tasks start Monday {START.day} {EN_MONTHS[START.month-1]} {START.year}. '
-              f'Mon–Sat at 6 h 40 min, 40 h/week; Sundays, vacations and holidays are off. Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. '
+              f'Mon–Sat at 6 h 40 min, 40 h/week; Sundays and vacations are off (including 31 December and 1 January). Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. '
               f'{duration_text(minutes,"en")} of required work finish on {end.day} {EN_MONTHS[end.month-1]} {end.year}. '
               f'Learning: {duration_text(categories["learn"],"en")}; implementation: {duration_text(categories["build"],"en")}; verification: {duration_text(categories["verify"],"en")}. '
               'All hours are scheduled within the 40-hour week; new learning and physical trials are retained. '

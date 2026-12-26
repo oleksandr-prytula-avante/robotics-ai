@@ -39,7 +39,10 @@ def reading_route(stage, item, literature, prefix=''):
     out.append('<ul>')
     for reading in route['readings']:
         ref = refs[reading['ref']]
-        out.append(f'<li data-reading-ref="{ref["id"]}"><a href="{html.escape(reading.get("url",ref["url"]),quote=True)}">'+bi(ref['title'])+'</a><p>'+bi(reading['selection'])+'</p>')
+        _url = reading.get("url", ref["url"])
+        if not _url.startswith(("http://", "https://", "/")):
+            _url = prefix + _url
+        out.append(f'<li data-reading-ref="{ref["id"]}"><a href="{html.escape(_url,quote=True)}">'+bi(ref['title'])+'</a><p>'+bi(reading['selection'])+'</p>')
         links = {link['url']: link.get('title','') for link in ref.get('links',[]) if link.get('title')}
         links.update({link['url']:link.get('title','') for link in reading.get('links',[]) if link.get('title')})
         for url,title in links.items():

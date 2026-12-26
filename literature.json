@@ -171,8 +171,8 @@
       },
       "url": "https://www.nasa.gov/reference/systems-engineering-handbook/",
       "selection": {
-        "ru": "Только §4.2 Technical Requirements Definition и §5.3 Product Verification: сверить матрицу требование → испытание → фактический результат. В M24 всего 2 ч изучения; весь справочник не задан. Использовать уже собранные данные трёх проектов.",
-        "en": "Only §4.2 Technical Requirements Definition and §5.3 Product Verification: check requirement → test → actual-result traceability. M24 has only 2 learning hours; the full handbook is not assigned. Reuse evidence from all three projects."
+        "ru": "Только §4.2 Technical Requirements Definition и §5.3 Product Verification: сверить матрицу требование → испытание → фактический результат. В M24 всего 6 ч изучения; весь справочник не задан. Использовать уже собранные данные четырёх устройств.",
+        "en": "Only §4.2 Technical Requirements Definition and §5.3 Product Verification: check requirement → test → actual-result traceability. M24 has only 6 learning hours; the full handbook is not assigned. Reuse evidence from all four devices."
       },
       "stages": [
         "M24"
@@ -2117,6 +2117,658 @@
         "ru": "Первичный источник проверен 14.11.2026; практическое обучение в этом репозитории не выполнялось.",
         "en": "Primary source checked on 14 November 2026; practical training was not run in this repository."
       }
+    },
+    {
+      "id": "formula-handbook",
+      "title": {
+        "ru": "Robotics Formula Handbook — формулы робототехники",
+        "en": "Robotics Formula Handbook"
+      },
+      "authors": "codingwithmee_18",
+      "edition": {
+        "ru": "112 формул, 13 разделов (2026); локальный файл originals/formula-handbook.pdf",
+        "en": "112 formulas, 13 sections (2026); local file originals/formula-handbook.pdf"
+      },
+      "access": {
+        "ru": "Локальная копия пользователя в репозитории; распространение по условиям правообладателя.",
+        "en": "User-provided local copy in the repository; distribution per rightsholder terms."
+      },
+      "url": "originals/formula-handbook.pdf",
+      "selection": {
+        "ru": "Ревизионный чеклист по разделам: M02 (преобразования, DH), M08 (кинематика, Якобиан, статика), M10 (PID, state-space), M11 (Kalman), M14 (pinhole, stereo depth). Отдельных часов не добавляет: формула считается освоенной, когда применена в задаче этапа.",
+        "en": "Revision checklist by section: M02 (transforms, DH), M08 (kinematics, Jacobian, statics), M10 (PID, state-space), M11 (Kalman), M14 (pinhole, stereo depth). Adds no hours: a formula counts as mastered when applied in the stage task."
+      },
+      "stages": [
+        "M02",
+        "M08",
+        "M10",
+        "M11",
+        "M14"
+      ],
+      "group": "math",
+      "role": "core_selected",
+      "links": [],
+      "limitations": {
+        "ru": "Не учебник, а справочник формул без выводов; выводы — в основных источниках маршрутов.",
+        "en": "A formula reference without derivations; derivations live in the routes' main sources."
+      },
+      "status": {
+        "ru": "Локальная копия добавлена 2026-12-26 (редакция 4.9).",
+        "en": "Local copy added 2026-12-26 (revision 4.9)."
+      }
+    },
+    {
+      "id": "rl-sb3",
+      "title": {
+        "ru": "Gymnasium и Stable-Baselines3: RL с PPO/SAC/TD3",
+        "en": "Gymnasium and Stable-Baselines3: RL with PPO/SAC/TD3"
+      },
+      "authors": "Farama Foundation; Anton Hill и участники Stable-Baselines3",
+      "edition": {
+        "ru": "Актуальная документация (проверять перед M21)",
+        "en": "Current documentation (recheck before M21)"
+      },
+      "access": {
+        "ru": "Бесплатная официальная документация с открытым кодом.",
+        "en": "Free official documentation with open-source code."
+      },
+      "url": "https://stable-baselines3.readthedocs.io/en/master/",
+      "selection": {
+        "ru": "M21.1/M21.4/M21.6/M21.8: PPO/SAC/TD3 API, seeds, VecEnv и оценка; Gymnasium — интерфейсы сред Pendulum/Reacher.",
+        "en": "M21.1/M21.4/M21.6/M21.8: PPO/SAC/TD3 APIs, seeds, VecEnv and evaluation; Gymnasium for Pendulum/Reacher interfaces."
+      },
+      "stages": [
+        "M21"
+      ],
+      "group": "software",
+      "role": "core_selected",
+      "links": [
+        {
+          "url": "https://gymnasium.farama.org/",
+          "title": "Gymnasium documentation"
+        }
+      ],
+      "limitations": {
+        "ru": "Документация API, а не курс RL: постановку reward и оценку по M21-заданиям дополнять Roadmap гл. 8.",
+        "en": "API documentation, not an RL course: reward formulation and evaluation follow the M21 tasks and Roadmap ch. 8."
+      },
+      "status": {
+        "ru": "Ссылки добавлены 2026-12-26 (редакция 4.9); доступность перепроверяется перед M21.",
+        "en": "Links added 2026-12-26 (revision 4.9); recheck availability before M21."
+      }
+    },
+    {
+      "id": "elec-class",
+      "title": {
+        "ru": "Elec Class — задачи и виртуальная лаборатория по электричеству",
+        "en": "Elec Class — electricity exercises and virtual lab"
+      },
+      "authors": "Alcala Web",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно, без регистрации; задачи с пошаговыми ответами и виртуальный стенд в браузере.",
+        "en": "Free, no sign-up; step-by-step problems and a browser virtual lab."
+      },
+      "url": "https://elec-class.com/en/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Школьный уровень DC/базового AC; симулятор идеализирует компоненты.",
+        "en": "School-level DC/basic AC; the simulator idealises components."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "ohmpal",
+      "title": {
+        "ru": "Ohmpal — упражнения по электронике в симуляторе",
+        "en": "Ohmpal — electronics exercises in a simulator"
+      },
+      "authors": "Ohmpal",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно, без регистрации; расчёты проверяются в симуляторе.",
+        "en": "Free, no sign-up; calculations checked in the simulator."
+      },
+      "url": "https://ohmpal.com/en/exercises/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Базовый уровень; точные Analog SPICE-модели не требуются.",
+        "en": "Basic level; precise analogue/SPICE modelling not required."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "sparkchamber",
+      "title": {
+        "ru": "Spark Chamber — обучение электронике через задачи и измерения",
+        "en": "Spark Chamber — learn electronics by solving problems and measuring"
+      },
+      "authors": "Spark Chamber",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно в Early Access; дерево тем, зачёт после серии верных ответов и сборки на стенде.",
+        "en": "Free during Early Access; topic tree unlocked by consecutive correct answers plus bench builds."
+      },
+      "url": "https://sparkchamber.app/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Early Access: покрытие тем ограничено цепями/электроникой.",
+        "en": "Early Access: topic coverage limited to circuits/electronics."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "falstad",
+      "title": {
+        "ru": "Falstad CircuitJS — симулятор схем с анимацией тока",
+        "en": "Falstad CircuitJS — circuit simulator with animated current"
+      },
+      "authors": "Paul Falstad / сообщество CircuitJS",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно, open source, без установки; сотни готовых схем.",
+        "en": "Free, open source, nothing to install; hundreds of example circuits."
+      },
+      "url": "https://www.falstad.com/circuit/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Схемы, а не breadboard и не прошивки МК; идеализированные компоненты.",
+        "en": "Schematics, not breadboard or MCU firmware; idealised components."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "makersdeck",
+      "title": {
+        "ru": "MakersDeck — уроки электроники: теория, пример, симулятор, квиз",
+        "en": "MakersDeck — electronics lessons: theory, example, simulator, quiz"
+      },
+      "authors": "MakersDeck",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно в браузере, без аккаунта; прогресс хранится локально.",
+        "en": "Free in the browser, no account; progress stored locally."
+      },
+      "url": "https://makersdeck.com/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Темы вводного уровня; глубокие SPICE-анализы — в KiCad/LTspice.",
+        "en": "Introductory topics; deep SPICE analysis belongs in KiCad/LTspice."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "circuits101",
+      "title": {
+        "ru": "101 Circuits — пазлы сборки цепей под целевой сигнал",
+        "en": "101 Circuits — circuit puzzles matched to a target waveform"
+      },
+      "authors": "101 Circuits",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Гайд-пазлы с осциллографом в браузере; условия — на сайте.",
+        "en": "Guided puzzles with an oscilloscope in the browser; terms on the site."
+      },
+      "url": "https://101circuits.com/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M04 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M04 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M04"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Пазлы уровня интуиции, не инженерные расчёты с допусками.",
+        "en": "Intuition-level puzzles, not tolerance-grade engineering calculations."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "wokwi",
+      "title": {
+        "ru": "Wokwi — симулятор ESP32/Arduino/STM32 в браузере",
+        "en": "Wokwi — ESP32/Arduino/STM32 simulator in the browser"
+      },
+      "authors": "Wokwi",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно для личных проектов; исполняет скомпилированную прошивку ESP-IDF/MicroPython, виртуальный логический анализатор.",
+        "en": "Free for personal use; runs compiled ESP-IDF/MicroPython firmware, virtual logic analyser."
+      },
+      "url": "https://wokwi.com/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M06 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M06 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M06"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Аналоговые цепи не считает как SPICE: LED без резистора не сгорит с предупреждением.",
+        "en": "Analogue parts are not SPICE-solved: an LED without a resistor will not burn out with a warning."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "tinkercad",
+      "title": {
+        "ru": "Tinkercad Circuits — простые цепи и Arduino в браузере",
+        "en": "Tinkercad Circuits — simple circuits and Arduino in the browser"
+      },
+      "authors": "Autodesk",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно с аккаунтом Autodesk; breadboard-стиль и Arduino-код.",
+        "en": "Free with an Autodesk account; breadboard style and Arduino code."
+      },
+      "url": "https://www.tinkercad.com/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M06 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M06 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M06"
+      ],
+      "group": "hardware",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Нет ESP32-S3/ESP-IDF; уровень ниже задач M06 — только как быстрый черновик схемы.",
+        "en": "No ESP32-S3/ESP-IDF; below M06 level — only as a quick circuit draft."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "crackrobotics",
+      "title": {
+        "ru": "CrackRobotics — робототехника программированием в MuJoCo",
+        "en": "CrackRobotics — learn robotics by programming MuJoCo physics"
+      },
+      "authors": "CrackRobotics",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Первый блок (pick & place) бесплатен целиком; остальные уроки — по условиям сайта.",
+        "en": "The first pick-and-place block is fully free; further lessons per site terms."
+      },
+      "url": "https://www.crackrobotics.com/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M08, M10, M15, M21 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M08, M10, M15, M21 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M08",
+        "M10",
+        "M15",
+        "M21"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "API симулятора не равен реальному ROS 2/MoveIt; переносить алгоритмы, а не вызовы.",
+        "en": "Simulator API is not real ROS 2/MoveIt; transfer algorithms, not calls."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "roboticsbench",
+      "title": {
+        "ru": "roboticsbench — браузерные инструменты робототехники",
+        "en": "roboticsbench — browser robotics tools"
+      },
+      "authors": "roboticsbench",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Браузерные инструменты без установки; условия — на сайте.",
+        "en": "Browser tools with nothing to install; terms on the site."
+      },
+      "url": "https://roboticsbench.gwark.dev/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M11, M15, M20 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M11, M15, M20 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M11",
+        "M15",
+        "M20"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Инструменты-визуализаторы, а не полноценные симуляторы физики.",
+        "en": "Visualisation tools, not full physics simulators."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "webots-academy",
+      "title": {
+        "ru": "Webots Academy — уроки робототехники в браузере",
+        "en": "Webots Academy — robotics lessons in the browser"
+      },
+      "authors": "Cyberbotics / Webots Academy",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Уроки открываются в браузере с готовыми Webots-сценами; часть уроков в превью.",
+        "en": "Lessons open in the browser with ready Webots scenes; some lessons are previews."
+      },
+      "url": "https://webots.academy/lessons",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M10, M16 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M10, M16 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M10",
+        "M16"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Сцены Webots/e-puck упрощены относительно вашего ROS 2-стека.",
+        "en": "Webots/e-puck scenes are simplified versus your ROS 2 stack."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "algoviz",
+      "title": {
+        "ru": "AlgoViz Robot Lab — MuJoCo-песочница с миссиями",
+        "en": "AlgoViz Robot Lab — MuJoCo sandbox with guided missions"
+      },
+      "authors": "AlgoViz",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Браузерная песочница (MuJoCo), эксперименты сохраняются в аккаунт; условия — на сайте.",
+        "en": "Browser sandbox (MuJoCo), experiments saved to an account; terms on the site."
+      },
+      "url": "https://www.algoviz.ai/robot-lab",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M08, M21 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M08, M21 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M08",
+        "M21"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Учебные миссии упрощены; Go2/SO-101 — чужие платформы, не ваши устройства.",
+        "en": "Training missions are simplified; Go2/SO-101 are third-party platforms, not your devices."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "r2bot",
+      "title": {
+        "ru": "R2BOT Lab — интерактивные мини-симуляторы робототехники",
+        "en": "R2BOT Lab — interactive robotics mini-simulators"
+      },
+      "authors": "R2BOT",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно, без установки и регистрации.",
+        "en": "Free, no installation or sign-up."
+      },
+      "url": "https://www.r2bot.in/visualizer",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M10, M15 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M10, M15 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M10",
+        "M15"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Мини-инструменты уровня демонстрации, не инженерная точность.",
+        "en": "Demo-level mini tools, not engineering accuracy."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "robotics-academy",
+      "title": {
+        "ru": "Robotics Academy (JdeRobot/Unibotics) — упражнения ROS в браузере",
+        "en": "Robotics Academy (JdeRobot/Unibotics) — ROS exercises in the browser"
+      },
+      "authors": "JdeRobot / Universidad Rey Juan Carlos",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Упражнения Gazebo+ROS/Python в браузере (онлайн Unibotics или локальный Docker RADI).",
+        "en": "Gazebo+ROS/Python exercises in the browser (online Unibotics or local RADI Docker)."
+      },
+      "url": "https://jderobot.github.io/RoboticsAcademy/",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: S2 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: S2 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "S2"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Стек упражнений — ROS/Gazebo прежних версий; сверять версии с вашим Jazzy.",
+        "en": "Exercise stack uses older ROS/Gazebo versions; reconcile with your Jazzy setup."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "exercism",
+      "title": {
+        "ru": "Exercism — треки C++ и Python с упражнениями и менторством",
+        "en": "Exercism — C++ and Python tracks with exercises and mentoring"
+      },
+      "authors": "Exercism",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатно; упражнения в браузере или через CLI, автоанализ и менторство сообщества.",
+        "en": "Free; exercises in the browser or via CLI, automated analysis and community mentoring."
+      },
+      "url": "https://exercism.org/tracks/cpp",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M01 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M01 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M01"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [
+        {
+          "url": "https://exercism.org/tracks/python",
+          "title": "Exercism Python track"
+        }
+      ],
+      "limitations": {
+        "ru": "Общепрограммистские задачи, не embedded-специфика; вам — только точечно на идиомы C++17.",
+        "en": "General programming exercises, not embedded-specific; for you — targeted C++17 idioms only."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
+    },
+    {
+      "id": "kaggle-learn",
+      "title": {
+        "ru": "Kaggle Learn — мини-курсы ML с упражнениями",
+        "en": "Kaggle Learn — ML mini-courses with exercises"
+      },
+      "authors": "Kaggle",
+      "edition": {
+        "ru": "Веб-платформа (проверено 2026-12-26)",
+        "en": "Web platform (checked 2026-12-26)"
+      },
+      "access": {
+        "ru": "Бесплатные короткие курсы с упражнениями в ноутбуках Kaggle.",
+        "en": "Free short courses with exercises in Kaggle notebooks."
+      },
+      "url": "https://www.kaggle.com/learn",
+      "selection": {
+        "ru": "Практический тренажёр по этапам: M18 — внутри существующих часов изучения/реализации этапов, новых часов не добавляет.",
+        "en": "Hands-on practice for stages: M18 — inside existing stage learning/implementation hours, adds no hours."
+      },
+      "stages": [
+        "M18"
+      ],
+      "group": "software",
+      "role": "optional_reference",
+      "links": [],
+      "limitations": {
+        "ru": "Часть курсов помечена legacy с устаревшими зависимостями — Intro ML и Model Evaluation актуальны.",
+        "en": "Some courses are marked legacy with outdated dependencies — Intro ML and Model Evaluation are current."
+      },
+      "status": {
+        "ru": "Ссылка добавлена 2026-12-26 (редакция 4.9); доступность перепроверяется при использовании.",
+        "en": "Link added 2026-12-26 (revision 4.9); recheck availability when used."
+      }
     }
   ],
   "findings": [
@@ -2878,6 +3530,13 @@
               "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts/Intermediate/About-Quality-of-Service-Settings.rst"
             }
           ]
+        },
+        {
+          "ref": "exercism",
+          "selection": {
+            "ru": "M01: точечно концепции C++ трека (владение, RAII, идиомы) вместо повторного курса.",
+            "en": "M01: targeted C++-track concepts (ownership, RAII, idioms) instead of repeating a course."
+          }
         }
       ],
       "note": {
@@ -3055,6 +3714,13 @@
             "ru": "Глава 2: конфигурация, степени свободы, рабочее и конфигурационное пространство; начало главы 3: точка, направление, вращение и перенос. Связать с ручным 2R-примером, не изучать весь аппарат Lie-групп до первой ноги.",
             "en": "Chapter 2: configuration, DOF, workspace and C-space; beginning of chapter 3: points, directions, rotation and translation. Use a hand-worked 2R example; no full Lie-group treatment before the first leg."
           }
+        },
+        {
+          "ref": "formula-handbook",
+          "selection": {
+            "ru": "Handbook разделы 1–2: mobility/DOF, вращения, кватернионы, однородные преобразования и цепное правило — как чеклист к преобразованиям M02.",
+            "en": "Handbook §§1–2: mobility/DOF, rotations, quaternions, homogeneous transforms and the chain rule as a checklist for M02 transforms."
+          }
         }
       ],
       "note": {
@@ -3160,6 +3826,48 @@
           "selection": {
             "ru": "Перед первым опытом: гл. 1–3 выборочно о токе, напряжении, законе Ома и безопасном измерении; гл. 6 — один делитель; гл. 8 — включение амперметра/вольтметра; гл. 16 — один RC-переход. Сначала 20–30 минут на нужную цепь.",
             "en": "Before first experiment: selections from ch. 1–3 on current, voltage, Ohm’s law and safe measurement; ch. 6 for one divider; ch. 8 for meter connection; ch. 16 for one RC transient. Start with 20–30 minutes for the circuit in hand."
+          }
+        },
+        {
+          "ref": "elec-class",
+          "selection": {
+            "ru": "M04: 350+ задач (Ом, Кирхгоф, сети резисторов, мощность) с виртуальным стендом — практика к M04.1–M04.4.",
+            "en": "M04: 350+ problems (Ohm, Kirchhoff, resistor networks, power) with a virtual bench — practice for M04.1–M04.4."
+          }
+        },
+        {
+          "ref": "ohmpal",
+          "selection": {
+            "ru": "M04: темы базовых цепей по шагам — делители, LED-резисторы, RC-фильтры, 555, потенциометры, op-amp.",
+            "en": "M04: basic-circuit topics step by step — dividers, LED resistors, RC filters, 555, potentiometers, op-amps."
+          }
+        },
+        {
+          "ref": "sparkchamber",
+          "selection": {
+            "ru": "M04: дерево тем от заряда/тока к транзисторам с повторениями по расписанию 1–3–7–14–30 дней.",
+            "en": "M04: topic tree from charge/current to transistors with 1–3–7–14–30 day reviews."
+          }
+        },
+        {
+          "ref": "falstad",
+          "selection": {
+            "ru": "M04: визуальная интуиция RC/фильтров/источников тока — менять значения и смотреть форму волны.",
+            "en": "M04: visual intuition for RC/filters/current sources — change values and watch the waveform."
+          }
+        },
+        {
+          "ref": "makersdeck",
+          "selection": {
+            "ru": "M04: четырёхэтапные темы DC/AC/цифровой логики с калькуляторами (Ом, 555, фильтры).",
+            "en": "M04: four-step topics for DC/AC/digital logic with calculators (Ohm, 555, filters)."
+          }
+        },
+        {
+          "ref": "circuits101",
+          "selection": {
+            "ru": "M04: собрать цепь под целевую форму сигнала (фильтры, логика, осцилляторы) до физического стенда M07.",
+            "en": "M04: build a circuit to a target waveform (filters, logic, oscillators) before the M07 physical rig."
           }
         }
       ],
@@ -3388,6 +4096,20 @@
             "ru": "Get Started до первой прошивки и мониторинга; задачи, очереди и обработчики прерываний FreeRTOS, затем отличия IDF SMP и критические секции. Один работающий узел и сторожевой таймер; изучение всего API не требуется.",
             "en": "Get Started through flash/monitor; FreeRTOS tasks, queues and ISRs, then IDF SMP/critical-section differences. One working node and watchdog; not the entire API reference."
           }
+        },
+        {
+          "ref": "wokwi",
+          "selection": {
+            "ru": "M06: ESP32-S3 и ESP-IDF в браузере — GPIO/PWM/ADC/шины проверять до железа M07.",
+            "en": "M06: ESP32-S3 and ESP-IDF in the browser — check GPIO/PWM/ADC/buses before M07 hardware."
+          }
+        },
+        {
+          "ref": "tinkercad",
+          "selection": {
+            "ru": "M06 (опция): быстрый breadboard-черновик цепи/Arduino-скетча до Wokwi и железа.",
+            "en": "M06 (option): a quick breadboard draft of a circuit/Arduino sketch before Wokwi and hardware."
+          }
         }
       ],
       "learn_hours": 36,
@@ -3600,9 +4322,30 @@
             "ru": "Связная последовательность: выбранные определения главы 3 → FK главы 4 → позиционный якобиан/статика главы 5 → IK главы 6. Для своей ноги вывести FK/IK и J, затем объяснить сингулярность. Сравнение всех DH/PoE-представлений не назначается.",
             "en": "Connected sequence: selected chapter 3 definitions → chapter 4 FK → chapter 5 positional Jacobian/statics → chapter 6 IK. Derive custom leg FK/IK/J and explain singularity; no exhaustive DH/PoE comparison."
           }
+        },
+        {
+          "ref": "formula-handbook",
+          "selection": {
+            "ru": "Handbook разделы 3–4: DH, FK/IK двухзвенника, Якобиан и статика τ=JᵀF — сверка со своей ногой и манипулятором.",
+            "en": "Handbook §§3–4: DH, 2-link FK/IK, Jacobian and statics τ=JᵀF — cross-checked against your leg and arm."
+          }
+        },
+        {
+          "ref": "crackrobotics",
+          "selection": {
+            "ru": "M08: FK/IK/Якобианы и velocity control в MuJoCo — упражнения к кинематическим задачам M08.",
+            "en": "M08: FK/IK/Jacobians and velocity control in MuJoCo — exercises for the M08 kinematics tasks."
+          }
+        },
+        {
+          "ref": "algoviz",
+          "selection": {
+            "ru": "M08: миссии frames/FK/IK/траектории на манипуляторе поверх кинематики M08.",
+            "en": "M08: frames/FK/IK/trajectory missions on an arm over M08 kinematics."
+          }
         }
       ],
-      "learn_hours": 33,
+      "learn_hours": 48,
       "study_units": [
         {
           "task": "M08.1",
@@ -3692,6 +4435,51 @@
           "mastery_check": {
             "ru": "При изменении позы корпуса FK сохраняет неподвижность опорных точек стоп в мировой системе координат; общий интерфейс сообщает единицы, ограничения и признак некорректного результата.",
             "en": "When body pose changes, FK preserves stationary local-world foot anchors; the shared contract exposes units, limits and invalid results."
+          }
+        },
+        {
+          "task": "M08.7",
+          "hours": 6,
+          "sources": [
+            "math-modern-robotics"
+          ],
+          "focus": {
+            "ru": "DH-параметры своей ноги и манипулятора: вторая реализация FK",
+            "en": "DH parameters for your leg and arm: a second FK implementation"
+          },
+          "mastery_check": {
+            "ru": "Таблица DH для трёхосной ноги и простого манипулятора из M08-E; FK цепочкой A_i; числовое совпадение с M08-B на случайных конфигурациях с осями CAD из M08-A, расхождения объяснены (нулевые позы, знаки, порядок осей).",
+            "en": "DH table for the three-axis leg and the simple M08-E arm; FK by chaining A_i matrices; numerical agreement with M08-B on random configurations using M08-A CAD axes, discrepancies explained (zero poses, signs, axis order)."
+          }
+        },
+        {
+          "task": "M08.8",
+          "hours": 6,
+          "sources": [
+            "math-modern-robotics"
+          ],
+          "focus": {
+            "ru": "PoE: винтовые оси и FK через экспоненты",
+            "en": "PoE: screw axes and FK via matrix exponentials"
+          },
+          "mastery_check": {
+            "ru": "Винтовые оси ξ в базовой конфигурации из CAD-осей M08-A; FK произведением экспонент; совпадение с DH (M08-G) и M08-B на той же сетке конфигураций; выбор базовой позы и её пределы объяснены.",
+            "en": "Screw axes ξ in the home configuration from M08-A CAD axes; FK as a product of exponentials; agreement with DH (M08-G) and M08-B on the same configuration grid; home-pose choice and its limits explained."
+          }
+        },
+        {
+          "task": "M08.9",
+          "hours": 3,
+          "sources": [
+            "math-modern-robotics"
+          ],
+          "focus": {
+            "ru": "Сравнение представлений и стресс-тесты IK: сингулярности, недостижимость",
+            "en": "Representation comparison and IK stress tests: singularities, unreachable targets"
+          },
+          "mastery_check": {
+            "ru": "Обе реализации (DH и PoE) прогнаны на сетке конфигураций, включая окрестность сингулярности (detJ≈0) и недостижимые цели; скорость/устойчивость сравнения, пределы IK зафиксированы. Третья реализация (робастный численный IK сверх M08-E) не делается.",
+            "en": "Both implementations (DH and PoE) run over a configuration grid including a singularity neighbourhood (detJ≈0) and unreachable targets; comparison speed/stability recorded, IK limits documented. No third implementation beyond M08-E numeric IK."
           }
         }
       ],
@@ -3987,6 +4775,13 @@
             "ru": "Аппаратные компоненты, интерфейсы состояния и команд, жизненный цикл, операции read/write/update, диспетчер контроллеров; один адаптер существующего приводного узла.",
             "en": "Hardware components; state/command interfaces; lifecycle; read/write/update; controller manager; one adapter for the existing actuator node."
           }
+        },
+        {
+          "ref": "robotics-academy",
+          "selection": {
+            "ru": "S2: готовые упражнения (мобильная робототехника, CV, дроны) на Python поверх ROS-модели S2.",
+            "en": "S2: ready exercises (mobile robotics, CV, drones) in Python over the S2 ROS model."
+          }
         }
       ],
       "learn_hours": 18,
@@ -4163,6 +4958,20 @@
             "ru": "Повторно использовать определения и расчёты предыдущих этапов; конкретный объём указан в заданиях ниже.",
             "en": "Reuse definitions/calculations from earlier stages; the precise scope is in the tasks below."
           }
+        },
+        {
+          "ref": "formula-handbook",
+          "selection": {
+            "ru": "Handbook раздел 11: уравнения Калмана (predict/correct, ковариации) и раздел 8.10 — комплементарный фильтр рядом с M11 fusion.",
+            "en": "Handbook §11: Kalman equations (predict/correct, covariances) and §8.10 complementary filter alongside M11 fusion."
+          }
+        },
+        {
+          "ref": "roboticsbench",
+          "selection": {
+            "ru": "M11: Калман с настройкой Q/R на живой задаче — рядом с M11 fusion.",
+            "en": "M11: Kalman tuning of Q/R on a live task — alongside M11 fusion."
+          }
         }
       ],
       "learn_hours": 21,
@@ -4243,6 +5052,34 @@
           "selection": {
             "ru": "Нужные определения глав 3, 5–8: состояние, равновесие, линеаризация, полюса, устойчивость и наблюдаемость на модели D2. Глава 11 — PID/насыщение/цифровая реализация. Для M10-F — глава 10: запасы и задержка; начало главы 13: неопределённость и условия робастности. Разделы назначены по заданиям ниже, не целыми главами.",
             "en": "Needed definitions from chapters 3 and 5–8: state, equilibrium, linearization, poles, stability and observability on D2. Chapter 11: PID, saturation, digital implementation. M10-F: chapter 10 margins/delay and chapter 13 introduction to uncertainty/robustness. Task-specific selections below, not entire chapters."
+          }
+        },
+        {
+          "ref": "formula-handbook",
+          "selection": {
+            "ru": "Handbook раздел 9: замкнутый контур, передаточная функция PID, система второго порядка, state-space и управляемость.",
+            "en": "Handbook §9: closed loop, PID transfer function, second-order systems, state-space and controllability."
+          }
+        },
+        {
+          "ref": "crackrobotics",
+          "selection": {
+            "ru": "M10: PD/PID и computed torque уроки поверх стендового PID M10.",
+            "en": "M10: PD/PID and computed-torque lessons over the M10 bench PID."
+          }
+        },
+        {
+          "ref": "webots-academy",
+          "selection": {
+            "ru": "M10: PID на перевёрнутом маятнике и odometry+PID навигация — интуиция контуров.",
+            "en": "M10: PID on an inverted pendulum and odometry+PID navigation — loop intuition."
+          }
+        },
+        {
+          "ref": "r2bot",
+          "selection": {
+            "ru": "M10: PID-тюнер слайдерами — быстрый перебор Kp/Ki/Kd до стенда M10.",
+            "en": "M10: slider PID tuner — quick Kp/Ki/Kd exploration before the M10 rig."
           }
         }
       ],
@@ -5198,9 +6035,16 @@
             "ru": "Глава 9: путь и траектория, временное масштабирование и ограничения скорости/ускорения; глава 10: смысл пространства конфигураций, коллизий и одного планировщика. Один ручной профиль, затем готовые инструменты MoveIt.",
             "en": "Chapter 9: path versus trajectory, time scaling and velocity/acceleration limits; chapter 10: C-space, collisions and one planner. One hand-worked profile, then existing MoveIt tools."
           }
+        },
+        {
+          "ref": "webots-academy",
+          "selection": {
+            "ru": "M16: IK и trajectory tracking уроки рядом с MoveIt задачами M16.",
+            "en": "M16: IK and trajectory-tracking lessons alongside the M16 MoveIt tasks."
+          }
         }
       ],
-      "learn_hours": 12,
+      "learn_hours": 17,
       "study_units": [
         {
           "task": "M16.1",
@@ -5267,6 +6111,22 @@
           "mastery_check": {
             "ru": "Один простой автомат состояний связывает запрос, планирование, проверку, выполнение и отмену. Устаревшая модель или сцена, некорректная цель и превышение времени ожидания не обходят проверку.",
             "en": "One simple FSM connects request/plan/validate/execute/cancel; stale model/scene, invalid goal and timeout never bypass validation."
+          }
+        },
+        {
+          "task": "M16.5",
+          "hours": 5,
+          "sources": [
+            "SW07",
+            "math-modern-robotics"
+          ],
+          "focus": {
+            "ru": "Оптимизация траектории: сглаживание jerk и лимиты по времени против кубической",
+            "en": "Trajectory optimisation: jerk smoothing and timing limits vs cubic"
+          },
+          "mastery_check": {
+            "ru": "Путь MoveIt (M16.2) как вход: minimum-snap или scipy-оптимизация тайминга/Jerk с joint limits; сравнение с кубической траекторией по пиковой скорости/ускорению/jerk и времени выполнения на симулированном манипуляторе.",
+            "en": "The MoveIt path (M16.2) as input: minimum-snap or scipy timing/jerk optimisation under joint limits; compared with the cubic trajectory on peak velocity/acceleration/jerk and execution time on the simulated arm."
           }
         }
       ],
@@ -5471,13 +6331,27 @@
             "ru": "Повторно использовать определения и расчёты предыдущих этапов; конкретный объём указан в заданиях ниже.",
             "en": "Reuse definitions/calculations from earlier stages; the precise scope is in the tasks below."
           }
+        },
+        {
+          "ref": "formula-handbook",
+          "selection": {
+            "ru": "Handbook раздел 12: pinhole-проекция, stereo-глубина и её ошибка, grayscale и IoU — к калибровке и метрикам M14.",
+            "en": "Handbook §12: pinhole projection, stereo depth and its error, grayscale and IoU — for M14 calibration and metrics."
+          }
+        },
+        {
+          "ref": "SW06",
+          "selection": {
+            "ru": "M14.7: multi-view geometry, essential matrix и триангуляция по Szeliski.",
+            "en": "M14.7: multi-view geometry, essential matrix and triangulation per Szeliski."
+          }
         }
       ],
       "note": {
         "ru": "Szeliski, 2-е издание, — дополнительное объяснение геометрии камеры в каталоге. Авторский PDF требует формы; покупка или доступ к этой книге не блокируют этап.",
         "en": "Szeliski, second edition, is an optional camera-geometry explanation in the catalog. The author PDF requires a form; purchase or access to that book does not block this stage."
       },
-      "learn_hours": 33,
+      "learn_hours": 39,
       "study_units": [
         {
           "task": "M14.1",
@@ -5576,6 +6450,21 @@
             "ru": "Проекция глубины в 3D, downsample, удаление пола, кластеризация объектов; поверх — цветовой ball-tracking на колёсной платформе симуляции/железа с ошибкой по центру кадра при разном освещении.",
             "en": "Depth-to-3D projection, downsampling, floor removal, object clustering; on top, colour ball-tracking on a simulated/hardware wheeled platform with centre-error logging under varied lighting."
           }
+        },
+        {
+          "task": "M14.7",
+          "hours": 6,
+          "sources": [
+            "SW06"
+          ],
+          "focus": {
+            "ru": "Multi-view geometry: эпиполярная геометрия, essential matrix, триангуляция",
+            "en": "Multi-view geometry: epipolar geometry, essential matrix, triangulation"
+          },
+          "mastery_check": {
+            "ru": "На стереопаре/последовательности с известными интринсиками: детект и матчинг фич, оценка essential matrix через RANSAC, триангуляция точек, проверка эпиполярной ошибки и порога параллакса. Формулы Handbook §12 сверены с реализацией OpenCV/Szeliski.",
+            "en": "On a stereo pair/sequence with known intrinsics: feature detection and matching, essential-matrix estimation via RANSAC, point triangulation, epipolar-error and parallax-threshold checks. Handbook §12 formulas cross-checked against the OpenCV/Szeliski implementation."
+          }
         }
       ],
       "study_policy": {
@@ -5605,9 +6494,16 @@
             "ru": "Выборочно главы 2, 4 и 5: обобщающая способность, логистическая регрессия, обучающая/проверочная/тестовая выборки, смещение и дисперсия. Только объяснения для своей задачи; выполнять все упражнения и проходить дополнительный полный курс не требуется.",
             "en": "Selected chapters 2, 4 and 5: generalization, logistic regression, train/validation/test and bias/variance. Explanations for the actual task only; not all exercises or another full course."
           }
+        },
+        {
+          "ref": "kaggle-learn",
+          "selection": {
+            "ru": "M18: Intro to Machine Learning и Model Evaluation — сплиты, метрики, переобучение к задачам M18.",
+            "en": "M18: Intro to Machine Learning and Model Evaluation — splits, metrics, overfitting for M18 tasks."
+          }
         }
       ],
-      "learn_hours": 22,
+      "learn_hours": 34,
       "study_units": [
         {
           "task": "M18.1",
@@ -5675,6 +6571,36 @@
           "mastery_check": {
             "ru": "Сохранены данные, модель, конфигурация, версии, задержка CPU и возраст данных. В A3 модель включается только при выполнении критериев M18.3. Иначе сохранить отрицательный результат, выполнить сравнение на записанных данных и оставить правило M14 в исполнительном контуре. Геометрические ограничения и остановка действуют в обоих случаях.",
             "en": "Retain data, model, configuration, versions, CPU latency and data age. Enable the model in A3 only if it meets M18.3. Otherwise preserve the negative result, compare on recorded data and retain the M14 rule for execution. Geometry constraints and stop apply in both cases."
+          }
+        },
+        {
+          "task": "M18.5",
+          "hours": 8,
+          "sources": [
+            "SW09"
+          ],
+          "focus": {
+            "ru": "ML-фундамент на своём эксперименте: градиенты, регуляризация, диагностика сдвига",
+            "en": "ML fundamentals on your own experiment: gradients, regularisation, shift diagnostics"
+          },
+          "mastery_check": {
+            "ru": "На модели M18: ручной разбор loss и градиентов на одном батче, подбор learning rate и регуляризации по validation, диагностика train/val gap и сдвига между сессиями; выводы — в отчёте эксперимента.",
+            "en": "On the M18 model: hand-worked loss/gradient analysis on one batch, learning-rate and regularisation selection on validation, train/val-gap and cross-session shift diagnostics; conclusions recorded in the experiment report."
+          }
+        },
+        {
+          "task": "M18.6",
+          "hours": 4,
+          "sources": [
+            "SW10"
+          ],
+          "focus": {
+            "ru": "Классические ML-baselines против нейросети на тех же сплитах",
+            "en": "Classical ML baselines vs the neural net on the same splits"
+          },
+          "mastery_check": {
+            "ru": "Логистическая регрессия и gradient boosting (sklearn) на тех же эпизодных сплитах и признаках: метрики, latency на CPU и сравнение с нейросетью M18 и классическим правилом; выбор рабочего метода обоснован данными.",
+            "en": "Logistic regression and gradient boosting (sklearn) on the same episode splits and features: metrics, CPU latency and comparison with the M18 neural net and the classic rule; the working method is chosen from evidence."
           }
         }
       ],
@@ -5824,8 +6750,8 @@
         {
           "ref": "systems-nasa",
           "selection": {
-            "ru": "Только §4.2 Technical Requirements Definition и §5.3 Product Verification: сверить матрицу требование → испытание → фактический результат. В M24 всего 2 ч изучения; весь справочник не задан. Использовать уже собранные данные трёх проектов.",
-            "en": "Only §4.2 Technical Requirements Definition and §5.3 Product Verification: check requirement → test → actual-result traceability. M24 has only 2 learning hours; the full handbook is not assigned. Reuse evidence from all three projects."
+            "ru": "Только §4.2 Technical Requirements Definition и §5.3 Product Verification: сверить матрицу требование → испытание → фактический результат. В M24 всего 2 ч изучения; весь справочник не задан. Использовать уже собранные данные четырёх устройств.",
+            "en": "Only §4.2 Technical Requirements Definition and §5.3 Product Verification: check requirement → test → actual-result traceability. M24 has only 2 learning hours; the full handbook is not assigned. Reuse evidence from all four devices."
           }
         }
       ],
@@ -5926,9 +6852,37 @@
             "ru": "Gazebo Harmonic: мир, лидар, мост к ROS 2 и телеоперация.",
             "en": "Gazebo Harmonic: world, lidar, ROS 2 bridge and teleoperation."
           }
+        },
+        {
+          "ref": "SW06",
+          "selection": {
+            "ru": "M15.4: визуальная одометрия из feature-трекинга и essential matrix.",
+            "en": "M15.4: visual odometry from feature tracking and the essential matrix."
+          }
+        },
+        {
+          "ref": "crackrobotics",
+          "selection": {
+            "ru": "M15: уроки RRT/roadmaps, SLAM и навигации поверх M15.1/M15.5.",
+            "en": "M15: RRT/roadmap, SLAM and navigation lessons over M15.1/M15.5."
+          }
+        },
+        {
+          "ref": "roboticsbench",
+          "selection": {
+            "ru": "M15: гонка A* vs RRT vs PRM и particle filter/EKF/SLAM на карте — к M15.1/M15.5.",
+            "en": "M15: A* vs RRT vs PRM race and particle-filter/EKF/SLAM on a map — for M15.1/M15.5."
+          }
+        },
+        {
+          "ref": "r2bot",
+          "selection": {
+            "ru": "M15: A*-поиск по гриду и SLAM-симулятор по стенкам — к M15.1/M15.2.",
+            "en": "M15: grid A* search and wall-following SLAM simulator — for M15.1/M15.2."
+          }
         }
       ],
-      "learn_hours": 19,
+      "learn_hours": 31,
       "study_units": [
         {
           "task": "M15.1",
@@ -5976,6 +6930,37 @@
             "ru": "URDF-робот с лидаром в Gazebo: телеоперация, автономный объезд, Nav2 goals в три комнаты, динамическое препятствие и recovery; экранное демо и разбор отказов. Полные G-SLAM/G-NAVIGATION — elective.",
             "en": "URDF robot with lidar in Gazebo: teleoperation, autonomous avoidance, Nav2 goals to three rooms, a dynamic obstacle and recovery; screen demo and failure analysis. Full G-SLAM/G-NAVIGATION remain elective."
           }
+        },
+        {
+          "task": "M15.4",
+          "hours": 7,
+          "sources": [
+            "SW06",
+            "math-probabilistic-robotics"
+          ],
+          "focus": {
+            "ru": "Visual SLAM минимум: визуальная одометрия на записанной последовательности против ground truth",
+            "en": "Visual SLAM minimum: visual odometry on a recorded sequence vs ground truth"
+          },
+          "mastery_check": {
+            "ru": "ORB/feature tracking + essential-matrix поза кадра к кадру (без лидара) на записанной TUM/Gazebo-последовательности: траектория, ATE/RPE против ground truth, условия отказа (нет текстуры, чистое вращение, малый параллакс) зафиксированы. Полная visual-SLAM система с loop closure — elective G-SLAM.",
+            "en": "ORB/feature tracking + essential-matrix frame-to-frame pose (no lidar) on a recorded TUM/Gazebo sequence: trajectory, ATE/RPE vs ground truth, failure conditions (no texture, pure rotation, small parallax) recorded. A full visual-SLAM system with loop closure remains elective G-SLAM."
+          }
+        },
+        {
+          "task": "M15.5",
+          "hours": 5,
+          "sources": [
+            "SW07"
+          ],
+          "focus": {
+            "ru": "Sampling-планировщики своими руками: RRT/RRT* и PRM на occupancy grid",
+            "en": "Sampling planners by hand: RRT/RRT* and PRM on an occupancy grid"
+          },
+          "mastery_check": {
+            "ru": "Собственные RRT* и PRM на карте M15.2: сравнение с A* (M15.1) по длине пути, времени и успешности на узких проходах; shortcutting сглаживания; когда sampling выигрывает у грида — выводом в отчёте.",
+            "en": "Own RRT* and PRM implementations on the M15.2 map: compared with A* (M15.1) on path length, time and success through narrow passages; shortcut smoothing; when sampling beats the grid — concluded in the report."
+          }
         }
       ],
       "study_policy": {
@@ -6004,6 +6989,13 @@
           "selection": {
             "ru": "CVXPY: постановка QP, ограничения и статус решателя для сил опоры.",
             "en": "CVXPY: QP formulation, constraints and solver status for support forces."
+          }
+        },
+        {
+          "ref": "roboticsbench",
+          "selection": {
+            "ru": "M20: PID/LQR/MPC/iLQR на одних моделях с живой математикой — к задачам M20.2/M20.3.",
+            "en": "M20: PID/LQR/MPC/iLQR on the same models with live maths — for M20.2/M20.3."
           }
         }
       ],
@@ -6083,9 +7075,30 @@
             "ru": "LeRobot: формат датасета эпизодов и подключение своего симулятора.",
             "en": "LeRobot: episode dataset format and connecting your own simulator."
           }
+        },
+        {
+          "ref": "rl-sb3",
+          "selection": {
+            "ru": "M21.4/M21.6/M21.8: PPO/SAC/TD3, seeds, domain randomisation обёртками среды.",
+            "en": "M21.4/M21.6/M21.8: PPO/SAC/TD3, seeds, domain randomisation via environment wrappers."
+          }
+        },
+        {
+          "ref": "crackrobotics",
+          "selection": {
+            "ru": "M21: урок Robot Learning (value/Q-learning, imitation, policy gradient) поверх задач M21.1/M21.2.",
+            "en": "M21: Robot Learning lesson (value/Q-learning, imitation, policy gradients) over M21.1/M21.2."
+          }
+        },
+        {
+          "ref": "algoviz",
+          "selection": {
+            "ru": "M21: миссия Teach by showing (демонстрации) и SO-101/LeRobot — к задачам M21.2/M21.5.",
+            "en": "M21: Teach-by-showing mission and SO-101/LeRobot — for M21.2/M21.5."
+          }
         }
       ],
-      "learn_hours": 22,
+      "learn_hours": 60,
       "study_units": [
         {
           "task": "M21.1",
@@ -6131,6 +7144,81 @@
           "mastery_check": {
             "ru": "Готовая VLM находит объект по текстовой инструкции на своих кадрах; LLM декомпозирует pick-and-deliver в шаги для M17. Обучение VLA не выполняется; diffusion/ACT остаются в D_IL elective.",
             "en": "A ready VLM grounds an object from a text instruction on own frames; an LLM decomposes pick-and-deliver into M17 steps. No VLA training; diffusion/ACT stay in elective D_IL."
+          }
+        },
+        {
+          "task": "M21.4",
+          "hours": 8,
+          "sources": [
+            "rl-sb3"
+          ],
+          "focus": {
+            "ru": "Сравнение алгоритмов: SAC против PPO (TD3 при бюджете) на Reacher",
+            "en": "Algorithm comparison: SAC vs PPO (TD3 if budget allows) on Reacher"
+          },
+          "mastery_check": {
+            "ru": "Один и тот же Reacher и reward из M21.1: кривые sample efficiency у PPO и SAC (TD3 — по остатку времени), минимум 3 seed, фиксированный бюджет шагов; вывод о выборе алгоритма по success/шаг и стабильности.",
+            "en": "Same Reacher and reward as M21.1: sample-efficiency curves for PPO and SAC (TD3 if time allows), at least 3 seeds, fixed step budget; algorithm choice justified by success/step and stability."
+          }
+        },
+        {
+          "task": "M21.5",
+          "hours": 10,
+          "sources": [
+            "il-lerobot-act"
+          ],
+          "focus": {
+            "ru": "Diffusion Policy / ACT в симуляции: action chunking и temporal ensembling",
+            "en": "Diffusion Policy / ACT in simulation: action chunking and temporal ensembling"
+          },
+          "mastery_check": {
+            "ru": "ACT (LeRobot) обучается на демонстрациях формата M21.2 в симуляции; сравнение BC (M21.2) и ACT на новых эпизодах: success rate, плавность действий, latency; diffusion policy — разбор архитектуры и один малый прогон при доступном бюджете.",
+            "en": "ACT (LeRobot) is trained on M21.2-format demonstrations in simulation; BC (M21.2) vs ACT compared on new episodes: success rate, action smoothness, latency; diffusion policy studied architecturally with one small run if budget allows."
+          }
+        },
+        {
+          "task": "M21.6",
+          "hours": 6,
+          "sources": [
+            "rl-sb3"
+          ],
+          "focus": {
+            "ru": "Reward design и sim-to-real: доменная рандомизация, OOD-оценка, защитный ограничитель",
+            "en": "Reward design and sim-to-real: domain randomisation, OOD evaluation, safety shield"
+          },
+          "mastery_check": {
+            "ru": "Политики M21.1/M21.4/M21.5 переобучены или оценены с рандомизацией трения, массы, задержки и шума сенсоров; найденные reward-эксплойты записаны; OOD success rate против номинального; защитный ограничитель (лимиты действия/скорости) включён в оценку.",
+            "en": "M21.1/M21.4/M21.5 policies retrained or evaluated with randomised friction, mass, latency and sensor noise; reward exploits found and recorded; OOD vs nominal success rate; a safety shield (action/velocity limits) included in evaluation."
+          }
+        },
+        {
+          "task": "M21.7",
+          "hours": 8,
+          "sources": [
+            "il-lerobot-act"
+          ],
+          "focus": {
+            "ru": "VLA hands-on: готовая политика по текстовой инструкции в симуляции",
+            "en": "VLA hands-on: a ready policy following a text instruction in simulation"
+          },
+          "mastery_check": {
+            "ru": "Открытая VLA-модель класса LeRobot (smolVLA/pi0 при доступном бюджете) или конвейер VLM-grounding + LLM-планировщик из M21.3 выполняет pick по текстовой инструкции на сцене манипулятора; success rate против скриптованного M17, границы и отказы зафиксированы. Обучение VLA с нуля не выполняется.",
+            "en": "An open VLA model of the LeRobot class (smolVLA/pi0 if budget allows) or the M21.3 VLM-grounding + LLM-planner pipeline executes a text-instructed pick on the arm scene; success rate vs the scripted M17 pipeline, limits and failures recorded. No VLA training from scratch."
+          }
+        },
+        {
+          "task": "M21.8",
+          "hours": 6,
+          "sources": [
+            "rl-sb3"
+          ],
+          "focus": {
+            "ru": "Learning locomotion в симуляции: quadruped trot (MuJoCo) против crawl M19",
+            "en": "Learning locomotion in simulation: MuJoCo quadruped trot vs the M19 crawl"
+          },
+          "mastery_check": {
+            "ru": "PPO-политика trot для четвероногого робота в MuJoCo с доменной рандомизацией; сравнение с классическим crawl M19 по скорости, устойчивости, энергии и частоте падений на held-out возмущениях. Перенос на железо не выполняется (elective).",
+            "en": "A PPO trot policy for a quadruped in MuJoCo with domain randomisation; compared with the classic M19 crawl on speed, stability, energy and fall rate under held-out perturbations. No hardware transfer (elective)."
           }
         }
       ],
@@ -6268,7 +7356,7 @@
       }
     }
   },
-  "learning_hours_total": 818,
+  "learning_hours_total": 906,
   "added_hours": 0,
   "original_roadmap_entries": 144,
   "original_roadmap_unique_urls": 133,

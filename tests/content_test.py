@@ -232,10 +232,10 @@ class ContentTests(unittest.TestCase):
     def test_completion_and_buffer_are_separate(self):
         schedule = self.schedule
         self.assertEqual(schedule['start'], '2027-01-04')
-        self.assertEqual(schedule['work_finish'], '2028-07-29')
-        self.assertEqual(schedule['deadline'], '2028-09-30')
-        self.assertEqual(schedule['buffer_minutes'], 21420)
-        self.assertEqual(schedule['allocated_minutes'], 182980)
+        self.assertEqual(schedule['work_finish'], '2028-09-11')
+        self.assertEqual(schedule['deadline'], '2028-10-31')
+        self.assertEqual(schedule['buffer_minutes'], 17460)
+        self.assertEqual(schedule['allocated_minutes'], 200140)
         self.assertEqual(schedule['orientation']['date'],'2027-01-02')
         self.assertFalse(schedule['orientation']['counts_toward_core_hours'])
         self.assertEqual(date.fromisoformat(schedule['start']).weekday(),0)
@@ -262,7 +262,7 @@ class ContentTests(unittest.TestCase):
             task = self.items[stage]['tasks'][int(index)-1]
             self.assertEqual(row['after_minutes'],{c:round(task[c]*60) for c in CATEGORIES})
             self.assertEqual(row['before_minutes']['learn'],row['after_minutes']['learn'])
-        self.assertEqual(sum(round(t['learn']*60) for i in self.items.values() for t in i['tasks']),818*60)
+        self.assertEqual(sum(round(t['learn']*60) for i in self.items.values() for t in i['tasks']),906*60)
         january = (ROOT / 'months/2027-01.html').read_text()
         self.assertIn('id="orientation"',january)
         self.assertIn('2 января — ознакомление с планом',january)
@@ -437,7 +437,7 @@ class ContentTests(unittest.TestCase):
         expected = {f'{stage}.{index}' for stage,item in self.items.items()
                     for index,t in enumerate(item['tasks'],1) if t['learn']}
         self.assertEqual(set(units),expected)
-        self.assertEqual(sum(u['hours'] for u in units.values()),818)
+        self.assertEqual(sum(u['hours'] for u in units.values()),906)
         required = {
             'M11.2': {'SW13'}, 'M14.1': {'SW05','SW14'},
             'M10.6': {'math-feedback'}, 'M13.5': {'math-contact'},

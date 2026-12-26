@@ -74,6 +74,9 @@ REVIEW = {
         ('7/8/4', 'Якобиан и виртуальная работа изучаются полностью; код и тестовые данные переиспользуются.', 'Cover the Jacobian and virtual work in full. Reuse code and test data.'),
         ('5/6/2', 'Один готовый численный метод IK на короткой цепи; собственный оптимизатор не нужен.', 'Use one existing numerical IK method on a short chain.'),
         ('3/5/4', 'Опорная точка и контракт используют уже реализованные преобразования.', 'Use the existing transforms for the support point and interface contract.'),
+        ('6/8/2', 'Редакция 4.9: DH как вторая реализация FK той же цепи (бывший elective D_KIN).', 'Revision 4.9: DH as a second FK implementation of the same chain (former elective D_KIN).'),
+        ('6/8/2', 'Редакция 4.9: PoE через винтовые оси CAD; совпадение с DH на той же сетке.', 'Revision 4.9: PoE via CAD screw axes; agreement with DH on the same grid.'),
+        ('3/3/2', 'Редакция 4.9: сравнение представлений и стресс-тесты IK (сингулярности, недостижимость).', 'Revision 4.9: representation comparison and IK stress tests (singularities, unreachable targets).'),
     ],
     'D1': [
         ('7/10/4', 'Новая оценка реальной массы/инерции и нагрузок до выбора окончательной комплектации.', 'Estimate actual mass, inertia and loads before selecting the final configuration.'),
@@ -170,6 +173,7 @@ REVIEW = {
         ('3/4/3', 'Одна сцена и готовый планировщик, с самостоятельной проверкой отказов.', 'Use one scene and an existing planner with independent failure checks.'),
         ('3/4/3', 'Временная параметризация и проверка реальных пределов всей траектории.', 'Cover time parametrisation and check physical limits along the entire trajectory.'),
         ('3/4/3', 'Готовые ROS-контракты S2 используются для отмены и устаревшей сцены.', 'Reuse S2 ROS contracts for cancellation and stale scene handling.'),
+        ('5/6/3', 'Редакция 4.9: оптимизация траектории (jerk/тайминг) поверх кубической MoveIt-базы.', 'Revision 4.9: trajectory optimisation (jerk/timing) over the cubic MoveIt baseline'),
     ],
     'A2': [
         ('3/37/9', 'Полная собственная физическая сборка; изготовление и контроль диапазонов сохранены.', 'Retain full custom physical assembly, fabrication and range-of-motion checks.'),
@@ -188,8 +192,11 @@ REVIEW = {
         ('3/5/3', 'Один простой цветовой/геометрический метод в фиксированной рабочей области.', 'Use one simple colour or geometry method in a fixed workspace.'),
         ('3/4/3', 'Новая связь камера–манипулятор; готовые преобразования и границы используются повторно.', 'The camera-to-arm relationship is new. Reuse the existing transforms and limits.'),
         ('2/3/3', 'Один ROS-узел на готовом каркасе S2, со всеми отрицательными сценариями.', 'Build one ROS node on the S2 scaffold and retain all failure cases.'),
+        ('8/6/4', 'Редакция 4.9: ML-фундамент на собственной модели M18 (градиенты, регуляризация, сдвиг).', 'Revision 4.9: ML fundamentals on the own M18 model (gradients, regularisation, shift).'),
+        ('4/10/6', 'Редакция 4.9: классические бейзлайны на тех же сплитах против нейросети.', 'Revision 4.9: classical baselines on the same splits against the neural net.'),
         ('14/18/8', 'Редакция 4.9: DL-восприятие на pretrained моделях против классики M14.2, метрики на CPU и негативные сценарии.', 'Revision 4.9: DL perception with pretrained models against the M14.2 classic baseline, CPU metrics and negative scenes.'),
         ('3/4/1', 'Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт (Roadmap 4.8–4.9) поверх классической калибровки.', 'Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate (Roadmap 4.8–4.9) over the classic calibration.'),
+        ('6/9/3', 'Редакция 4.9: multi-view geometry (essential matrix, триангуляция) как база visual SLAM.', 'Revision 4.9: multi-view geometry (essential matrix, triangulation) as the visual-SLAM base.'),
     ],
     'M18': [
         ('6/7/5', 'Новые разбиения по сеансам; сбор и ROI используются из M14.', 'Session-based splits are new. Reuse data collection and ROI from M14.'),
@@ -225,11 +232,18 @@ REVIEW = {
         ('10/7/3', 'Редакция 4.9: свои A* и potential fields на гриде; локальный минимум воспроизведён.', 'Revision 4.9: own A* and potential fields on a grid; local minimum reproduced.'),
         ('8/14/6', 'Редакция 4.9: slam_toolbox + AMCL в симуляции с таблицей ошибок траектории.', 'Revision 4.9: slam_toolbox + AMCL in simulation with a trajectory-error table.'),
         ('1/4/2', 'Редакция 4.9: Nav2 delivery-демо с динамическим препятствием и recovery.', 'Revision 4.9: Nav2 delivery demo with a dynamic obstacle and recovery.'),
+        ('7/12/5', 'Редакция 4.9: visual odometry минимум против ground truth; полная visual SLAM — elective.', 'Revision 4.9: visual-odometry minimum vs ground truth; full visual SLAM elective.'),
+        ('5/8/3', 'Редакция 4.9: RRT*/PRM своими руками против A* на той же карте.', 'Revision 4.9: hand-written RRT*/PRM against A* on the same map.'),
     ],
     'M21': [
         ('10/14/6', 'Редакция 4.9: PPO Pendulum→Reacher, reward и held-out оценка на 20–50 трайалах.', 'Revision 4.9: PPO Pendulum→Reacher, reward design and held-out evaluation over 20–50 trials.'),
         ('6/12/4', 'Редакция 4.9: BC и одна DAgger-итерация в симуляции против классического контроллера.', 'Revision 4.9: BC and one DAgger iteration in simulation against the classic controller.'),
         ('6/2/0', 'Редакция 4.9: VLA/VLM только обзор и инференс готовой модели; обучения VLA нет.', 'Revision 4.9: VLA/VLM overview and ready-model inference only; no VLA training.'),
+        ('8/12/6', 'Редакция 4.9: SAC против PPO на тех же Reacher/reward, минимум три seed.', 'Revision 4.9: SAC vs PPO on the same Reacher/reward, at least three seeds.'),
+        ('10/20/6', 'Редакция 4.9: ACT/diffusion в симуляции поверх демонстраций M21.2.', 'Revision 4.9: ACT/diffusion in simulation over the M21.2 demonstrations.'),
+        ('6/14/8', 'Редакция 4.9: domain randomisation, reward-эксплойты и OOD-оценка с защитным ограничителем.', 'Revision 4.9: domain randomisation, reward exploits and OOD evaluation with a safety shield.'),
+        ('8/10/4', 'Редакция 4.9: hands-on готовой VLA по текстовой инструкции против скриптованного M17.', 'Revision 4.9: hands-on ready VLA following a text instruction vs the scripted M17 pipeline.'),
+        ('6/12/6', 'Редакция 4.9: locomotion только в симуляции (MuJoCo trot против M19 crawl); перенос на железо — elective.', 'Revision 4.9: locomotion in simulation only (MuJoCo trot vs M19 crawl); hardware transfer elective.'),
     ],
     'D1S': [
         ('10/20/6', 'Редакция 4.9: два колёсно-шагающих модуля и стыковка в симуляции по образцу DDT D1.', 'Revision 4.9: two wheel-legged modules and docking in simulation modelled on DDT D1.'),

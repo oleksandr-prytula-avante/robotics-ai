@@ -135,8 +135,8 @@
         "en": "Validate the actual arm using PoE as an independent model of its existing geometry."
       },
       "approximate_extra_hours_range": {
-        "low": 25,
-        "high": 45,
+        "low": 10,
+        "high": 20,
         "unit": "hours",
         "basis": {
           "ru": "8–15 ч представлений, 12–20 альтернативной реализации, 5–10 сравнения; первая FK/IK уже работает.",
@@ -451,8 +451,8 @@
         "en": "Start with the official ACT Transfer Cube simulation and roughly 50 expert episodes as an initial dataset, then test on new initial positions. Transferring a light object with the custom arm after A3 is a separate physical extension requiring new demonstrations."
       },
       "approximate_extra_hours_range": {
-        "low": 65,
-        "high": 105,
+        "low": 30,
+        "high": 60,
         "unit": "hours",
         "basis": {
           "ru": "10–15 ч ALOHA/ACT и основы модели; 15–25 ч данные, BC и одна итерация DAgger; 25–40 ч ACT в симуляции; 15–25 ч независимое сравнение. Грубая оценка активной работы с готовым симулятором; вычисления, устранение несовместимости, физическая интеграция и новое оборудование оцениваются отдельно.",
@@ -527,8 +527,8 @@
         "en": "A teaching roll/pitch policy above a safe classical simulated hexapod controller."
       },
       "approximate_extra_hours_range": {
-        "low": 60,
-        "high": 105,
+        "low": 35,
+        "high": 70,
         "unit": "hours",
         "basis": {
           "ru": "15–25 ч изучения метода и среды, 25–45 ч реализации и коротких экспериментов, 20–35 ч проверки вне обучающего распределения, защитного ограничителя и оценки. Машинное время не суммируется с параллельно выполняемым анализом.",

@@ -38,8 +38,8 @@ class GrowthTimelineTests(unittest.TestCase):
         config=read('growth-timeline-config.json')
         core=read('schedule.json')
         model=build_model(source,config,core)
-        self.assertEqual(model['start'],'2028-10-02')
-        for scenario,total in [('low',865),('high',1455)]:
+        self.assertEqual(model['start'],'2028-11-06')
+        for scenario,total in [('low',790),('high',1350)]:
             plan=model['scenarios'][scenario]
             self.assertEqual(Counter(t['id'] for t in plan['tracks']),Counter(t['id'] for t in source['tracks']))
             self.assertEqual(plan['total_minutes'],total*60)

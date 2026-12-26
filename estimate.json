@@ -1,7 +1,7 @@
 {
   "version": "4.9",
   "start": "2027-01-04",
-  "deadline": "2028-09-30",
+  "deadline": "2028-10-31",
   "items": {
     "M02": {
       "id": "M02",
@@ -440,26 +440,95 @@
           "refs": [
             "M08 pp8,11–14"
           ]
+        },
+        {
+          "id": "M08-G",
+          "title": {
+            "ru": "DH-параметры своей ноги и манипулятора: вторая реализация FK",
+            "en": "DH parameters for your leg and arm: a second FK implementation"
+          },
+          "learn": 6,
+          "build": 8,
+          "verify": 2,
+          "hours": 16,
+          "source_refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ],
+          "result": {
+            "ru": "Таблица DH для трёхосной ноги и простого манипулятора из M08-E; FK цепочкой A_i; числовое совпадение с M08-B на случайных конфигурациях с осями CAD из M08-A, расхождения объяснены (нулевые позы, знаки, порядок осей).",
+            "en": "DH table for the three-axis leg and the simple M08-E arm; FK by chaining A_i matrices; numerical agreement with M08-B on random configurations using M08-A CAD axes, discrepancies explained (zero poses, signs, axis order)."
+          },
+          "refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ]
+        },
+        {
+          "id": "M08-H",
+          "title": {
+            "ru": "PoE: винтовые оси и FK через экспоненты",
+            "en": "PoE: screw axes and FK via matrix exponentials"
+          },
+          "learn": 6,
+          "build": 8,
+          "verify": 2,
+          "hours": 16,
+          "source_refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ],
+          "result": {
+            "ru": "Винтовые оси ξ в базовой конфигурации из CAD-осей M08-A; FK произведением экспонент; совпадение с DH (M08-G) и M08-B на той же сетке конфигураций; выбор базовой позы и её пределы объяснены.",
+            "en": "Screw axes ξ in the home configuration from M08-A CAD axes; FK as a product of exponentials; agreement with DH (M08-G) and M08-B on the same configuration grid; home-pose choice and its limits explained."
+          },
+          "refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ]
+        },
+        {
+          "id": "M08-I",
+          "title": {
+            "ru": "Сравнение представлений и стресс-тесты IK: сингулярности, недостижимость",
+            "en": "Representation comparison and IK stress tests: singularities, unreachable targets"
+          },
+          "learn": 3,
+          "build": 3,
+          "verify": 2,
+          "hours": 8,
+          "source_refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ],
+          "result": {
+            "ru": "Обе реализации (DH и PoE) прогнаны на сетке конфигураций, включая окрестность сингулярности (detJ≈0) и недостижимые цели; скорость/устойчивость сравнения, пределы IK зафиксированы. Третья реализация (робастный численный IK сверх M08-E) не делается.",
+            "en": "Both implementations (DH and PoE) run over a configuration grid including a singularity neighbourhood (detJ≈0) and unreachable targets; comparison speed/stability recorded, IK limits documented. No third implementation beyond M08-E numeric IK."
+          },
+          "refs": [
+            "math-modern-robotics",
+            "formula-handbook"
+          ]
         }
       ],
       "prerequisites": [
         "M02",
         "M05"
       ],
-      "hours": 99,
+      "hours": 139,
       "kept": {
         "ru": "FK/IK/Якобиан, реальные CAD-оси, сингулярности, пределы, зеркальность и перенос из системы корпуса в системы координат ног.",
         "en": "FK/IK/Jacobian, actual CAD axes, singularities, limits, mirroring and body-to-leg transforms."
       },
       "deferred": [
         {
-          "ru": "Вторая полноценная учебная FK-библиотека, подробное сравнение DH/PoE и полный набор отдельной кинематической защиты — D_KIN.",
-          "en": "A second complete teaching FK library, detailed DH/PoE comparison and the full separate kinematics assessment move to D_KIN."
+          "ru": "Третья полная учебная FK-библиотека и отдельный кинематический экзамен — остаток D_KIN (10–20 ч); DH/PoE и сравнение реализаций теперь в M08-G/H/I ядра.",
+          "en": "A third complete teaching FK library and a separate kinematics examination remain — the D_KIN remainder (10–20 h); DH/PoE and the implementation comparison are now in core M08-G/H/I."
         }
       ],
       "rationale": {
-        "ru": "99 ч: изучение 33, реализация 47, проверка 19. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "99 h: learning 33, implementation 47, verification 19. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "139 ч: изучение 48, реализация 66, проверка 25. Редакция 4.9 (2026-12-26): добавлены DH и PoE как вторая реализация той же цепи (бывший elective D_KIN поднят в ядро); M08-E численный IK остаётся единственным численным решателем.",
+        "en": "139 h: learning 48, implementation 66, verification 25. Revision 4.9 (2026-12-26): DH and PoE added as a second implementation of the same chain (former elective D_KIN promoted to core); M08-E numeric IK remains the only numeric solver."
       },
       "gate": {
         "ru": "Нога достигает допустимых точек и отклоняет невозможные; независимая проверка FK/J и фиксированной точки в мировой системе координат проходит. Это не сертификат точности ещё не собранного манипулятора.",
@@ -469,11 +538,11 @@
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
         "en": "Follow the task-linked sources and units in What to read now. All learning hours are allocated there; do not add repeated reading or full books."
       },
-      "base": 99,
+      "base": 139,
       "track": "core",
-      "learn": 33,
-      "build": 47,
-      "verify": 19,
+      "learn": 48,
+      "build": 66,
+      "verify": 25,
       "hour_review": {
         "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
@@ -968,12 +1037,12 @@
       },
       "deferred": [
         {
-          "ru": "Собственные двумерный KF и одноосевой EKF, полное сравнительное исследование пространства состояний, управляемости и LQR/LQG — D_STATE.",
-          "en": "Custom 2D KF and one-axis EKF plus the full state-space/controllability/LQR/LQG benchmark move to D_STATE."
+          "ru": "Собственный двумерный KF и полное сравнительное исследование пространства состояний/управляемости — D_STATE; одноосевой EKF-минимум теперь в M20.1 ядра.",
+          "en": "Custom 2D KF and the full state-space/controllability benchmark remain — D_STATE; the one-axis EKF minimum is now core M20.1."
         },
         {
-          "ru": "Квадратичная задача для двух опор переходит в D_FORCE вместе с M20.",
-          "en": "Two-support QP moves to D_FORCE together with M20."
+          "ru": "Квадратичная задача для двух опор: постановка теперь в M20.3 ядра; полное решающее внедрение с fallback — D_FORCE.",
+          "en": "Two-support QP: formulation now in core M20.3; full solver deployment with fallback remains D_FORCE."
         }
       ],
       "rationale": {
@@ -1178,8 +1247,8 @@
       },
       "deferred": [
         {
-          "ru": "Оценивание — D_STATE; трёхмерное силовое управление QP и MPC — D_FORCE/D_MPC; обученная походка — D_RL. В основной программе есть только отдельный плоский QP-практикум вне контура управления.",
-          "en": "Estimation remains D_STATE; 3D force-QP/MPC remains D_FORCE/D_MPC; learned gait remains D_RL. Core includes only a standalone offline planar QP lab."
+          "ru": "Полные версии: оценивание D_STATE, трёхмерное силовое управление QP/MPC — D_FORCE/D_MPC, обученная походка на железе — D_RL. В ядре: EKF/LQR/MPC-минимум M20, плоский QP-практикум и locomotion только в симуляции (M21.8).",
+          "en": "Full versions remain: estimation D_STATE, 3D force-QP/MPC D_FORCE/D_MPC, hardware learned gait D_RL. Core contains the M20 EKF/LQR/MPC minimum, the planar QP lab and simulation-only locomotion (M21.8)."
         }
       ],
       "rationale": {
@@ -1901,9 +1970,34 @@
           "refs": [
             "Roadmap 4.8-4.9"
           ]
+        },
+        {
+          "id": "M14.7",
+          "title": {
+            "ru": "Multi-view geometry: эпиполярная геометрия, essential matrix, триангуляция",
+            "en": "Multi-view geometry: epipolar geometry, essential matrix, triangulation"
+          },
+          "learn": 6,
+          "build": 9,
+          "verify": 3,
+          "hours": 18,
+          "source_refs": [
+            "SW06",
+            "SW05",
+            "formula-handbook"
+          ],
+          "result": {
+            "ru": "На стереопаре/последовательности с известными интринсиками: детект и матчинг фич, оценка essential matrix через RANSAC, триангуляция точек, проверка эпиполярной ошибки и порога параллакса. Формулы Handbook §12 сверены с реализацией OpenCV/Szeliski.",
+            "en": "On a stereo pair/sequence with known intrinsics: feature detection and matching, essential-matrix estimation via RANSAC, point triangulation, epipolar-error and parallax-threshold checks. Handbook §12 formulas cross-checked against the OpenCV/Szeliski implementation."
+          },
+          "refs": [
+            "SW06",
+            "SW05",
+            "formula-handbook"
+          ]
         }
       ],
-      "hours": 98,
+      "hours": 116,
       "prerequisites": [
         "M02",
         "M08",
@@ -1921,8 +2015,8 @@
         }
       ],
       "rationale": {
-        "ru": "98 ч: изучение 33, реализация 42, проверка 23. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "98 h: learning 33, implementation 42, verification 23. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "116 ч: изучение 39, реализация 51, проверка 26. Редакция 4.9 (2026-12-26): добавлена multi-view geometry как теоретическая база visual SLAM; DL-блок M14.5 остаётся поверх неё.",
+        "en": "116 h: learning 39, implementation 51, verification 26. Revision 4.9 (2026-12-26): multi-view geometry added as the theoretical base for visual SLAM; the M14.5 DL block sits on top of it."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -1938,11 +2032,11 @@
           "en": "Initial physical attempts use already-budgeted A3 trials: bounded speed, known geometry and operator authorization. No extra series outside A3 is added."
         }
       ],
-      "base": 98,
+      "base": 116,
       "track": "core",
-      "learn": 33,
-      "build": 42,
-      "verify": 23,
+      "learn": 39,
+      "build": 51,
+      "verify": 26,
       "hour_review": {
         "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
@@ -2038,9 +2132,32 @@
           "refs": [
             "M16 FSM/BT/recovery task"
           ]
+        },
+        {
+          "id": "M16.5",
+          "title": {
+            "ru": "Оптимизация траектории: сглаживание jerk и лимиты по времени против кубической",
+            "en": "Trajectory optimisation: jerk smoothing and timing limits vs cubic"
+          },
+          "learn": 5,
+          "build": 6,
+          "verify": 3,
+          "hours": 14,
+          "source_refs": [
+            "SW07",
+            "math-modern-robotics"
+          ],
+          "result": {
+            "ru": "Путь MoveIt (M16.2) как вход: minimum-snap или scipy-оптимизация тайминга/Jerk с joint limits; сравнение с кубической траекторией по пиковой скорости/ускорению/jerk и времени выполнения на симулированном манипуляторе.",
+            "en": "The MoveIt path (M16.2) as input: minimum-snap or scipy timing/jerk optimisation under joint limits; compared with the cubic trajectory on peak velocity/acceleration/jerk and execution time on the simulated arm."
+          },
+          "refs": [
+            "SW07",
+            "math-modern-robotics"
+          ]
         }
       ],
-      "hours": 40,
+      "hours": 54,
       "prerequisites": [
         "M08",
         "M10",
@@ -2053,13 +2170,13 @@
       },
       "deferred": [
         {
-          "ru": "Отдельный проект Дейкстра/A*, полный Nav2, карта стоимости, сложное дерево поведения и расширенное сравнение OMPL.",
-          "en": "Standalone Dijkstra/A*, full Nav2, costmaps, elaborate BT and broad OMPL benchmarking."
+          "ru": "Отдельный проект Дейкстра/A* вне M15.1, полный Nav2 с углублёнными costmap/BT и расширенное сравнение OMPL — elective.",
+          "en": "A standalone Dijkstra/A* project beyond M15.1, full Nav2 with deeper costmaps/BT and broad OMPL benchmarking remain elective."
         }
       ],
       "rationale": {
-        "ru": "40 ч: изучение 12, реализация 16, проверка 12. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "40 h: learning 12, implementation 16, verification 12. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "54 ч: изучение 17, реализация 22, проверка 15. Редакция 4.9 (2026-12-26): к MoveIt добавлена оптимизация траектории поверх готовой кубической; планировщик со стороны OMPL не переписывается.",
+        "en": "54 h: learning 17, implementation 22, verification 15. Revision 4.9 (2026-12-26): trajectory optimisation added over the ready cubic baseline; the OMPL-side planner is not rewritten."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2071,11 +2188,11 @@
           "en": "A successful plan is not authorization for physical execution; check hardware readiness immediately before launch."
         }
       ],
-      "base": 40,
+      "base": 54,
       "track": "core",
-      "learn": 12,
-      "build": 16,
-      "verify": 12,
+      "learn": 17,
+      "build": 22,
+      "verify": 15,
       "hour_review": {
         "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
@@ -2336,9 +2453,55 @@
             "M18 export/latency/reproduction task",
             "M17 execution contract"
           ]
+        },
+        {
+          "id": "M18.5",
+          "title": {
+            "ru": "ML-фундамент на своём эксперименте: градиенты, регуляризация, диагностика сдвига",
+            "en": "ML fundamentals on your own experiment: gradients, regularisation, shift diagnostics"
+          },
+          "learn": 8,
+          "build": 6,
+          "verify": 4,
+          "hours": 18,
+          "source_refs": [
+            "SW09",
+            "SW10"
+          ],
+          "result": {
+            "ru": "На модели M18: ручной разбор loss и градиентов на одном батче, подбор learning rate и регуляризации по validation, диагностика train/val gap и сдвига между сессиями; выводы — в отчёте эксперимента.",
+            "en": "On the M18 model: hand-worked loss/gradient analysis on one batch, learning-rate and regularisation selection on validation, train/val-gap and cross-session shift diagnostics; conclusions recorded in the experiment report."
+          },
+          "refs": [
+            "SW09",
+            "SW10"
+          ]
+        },
+        {
+          "id": "M18.6",
+          "title": {
+            "ru": "Классические ML-baselines против нейросети на тех же сплитах",
+            "en": "Classical ML baselines vs the neural net on the same splits"
+          },
+          "learn": 4,
+          "build": 10,
+          "verify": 6,
+          "hours": 20,
+          "source_refs": [
+            "SW10",
+            "SW12"
+          ],
+          "result": {
+            "ru": "Логистическая регрессия и gradient boosting (sklearn) на тех же эпизодных сплитах и признаках: метрики, latency на CPU и сравнение с нейросетью M18 и классическим правилом; выбор рабочего метода обоснован данными.",
+            "en": "Logistic regression and gradient boosting (sklearn) on the same episode splits and features: metrics, CPU latency and comparison with the M18 neural net and the classic rule; the working method is chosen from evidence."
+          },
+          "refs": [
+            "SW10",
+            "SW12"
+          ]
         }
       ],
-      "hours": 64,
+      "hours": 102,
       "prerequisites": [
         "M14",
         "M03",
@@ -2351,13 +2514,13 @@
       },
       "deferred": [
         {
-          "ru": "Отдельный классификатор контакта гексапода, CNN с переносом обучения, большой перебор гиперпараметров, несколько задач и моделей, обучение с подкреплением.",
-          "en": "Separate hexapod contact classifier, CNN/transfer learning, large hyperparameter sweeps, multiple tasks/models and RL."
+          "ru": "Отдельный классификатор контакта гексапода (G-CONTACT-ML), CNN с переносом обучения и большой перебор гиперпараметров; RL теперь в ядре M21.",
+          "en": "Separate hexapod contact classifier (G-CONTACT-ML), CNN/transfer learning and large hyperparameter sweeps remain; RL is now in core M21."
         }
       ],
       "rationale": {
-        "ru": "64 ч: изучение 22, реализация 23, проверка 19. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "64 h: learning 22, implementation 23, verification 19. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "102 ч: изучение 34, реализация 39, проверка 29. Редакция 4.9 (2026-12-26): эксперимент дополнен ML-фундаментом и классическими бейзлайнами на тех же сплитах; готовые код и данные переиспользуются.",
+        "en": "102 h: learning 34, implementation 39, verification 29. Revision 4.9 (2026-12-26): the experiment is extended with ML fundamentals and classical baselines on the same splits; existing code and data are reused."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2377,11 +2540,11 @@
           "en": "Retain all 30 positive physical A3 transfers. Test reject/unknown separately within already-budgeted A3 fault scenarios; record their N and results separately from transfers. Some positive trials use vision/ML, without a second transfer/endurance budget."
         }
       ],
-      "base": 64,
+      "base": 102,
       "track": "core",
-      "learn": 22,
-      "build": 23,
-      "verify": 19,
+      "learn": 34,
+      "build": 39,
+      "verify": 29,
       "hour_review": {
         "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
@@ -2390,8 +2553,8 @@
     "M24": {
       "id": "M24",
       "title": {
-        "ru": "Единый выпуск и доказательства трёх проектов",
-        "en": "One release and evidence package for three projects"
+        "ru": "Единый выпуск и доказательства четырёх устройств",
+        "en": "One release and evidence package for four devices"
       },
       "tasks": [
         {
@@ -2408,8 +2571,8 @@
             "M24 traceability task"
           ],
           "result": {
-            "ru": "Одна матрица связывает критерии, ревизии и исходные логи трёх устройств; выявлены пробелы без переписывания модульных отчётов.",
-            "en": "One matrix links criteria, revisions and raw logs for three devices; identify gaps without rewriting module reports."
+            "ru": "Одна матрица связывает критерии, ревизии и исходные логи четырёх устройств; выявлены пробелы без переписывания модульных отчётов.",
+            "en": "One matrix links criteria, revisions and raw logs for four devices; identify gaps without rewriting module reports."
           },
           "refs": [
             "M24 traceability task"
@@ -5486,16 +5649,16 @@
     "G4": {
       "id": "G4",
       "title": {
-        "ru": "Три проекта: итоговая приёмка",
-        "en": "Three projects: final acceptance"
+        "ru": "Четыре устройства: итоговая приёмка",
+        "en": "Four devices: final acceptance"
       },
       "track": "gate",
       "base": 4,
       "tasks": [
         {
           "title": {
-            "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность трёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не блокируют выпуск.",
-            "en": "Review core requirements, reproducibility and completeness of all three devices. An unmet criterion means HOLD and reforecast; further-development topics are not blockers."
+            "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность четырёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не блокируют выпуск.",
+            "en": "Review core requirements, reproducibility and completeness of all four devices. An unmet criterion means HOLD and reforecast; further-development topics are not blockers."
           },
           "learn": 0,
           "build": 1,
@@ -5759,6 +5922,52 @@
             "Roadmap 6.10",
             "Roadmap 7.10"
           ]
+        },
+        {
+          "id": "M15.4",
+          "title": {
+            "ru": "Visual SLAM минимум: визуальная одометрия на записанной последовательности против ground truth",
+            "en": "Visual SLAM minimum: visual odometry on a recorded sequence vs ground truth"
+          },
+          "learn": 7,
+          "build": 12,
+          "verify": 5,
+          "hours": 24,
+          "source_refs": [
+            "SW06",
+            "math-probabilistic-robotics"
+          ],
+          "result": {
+            "ru": "ORB/feature tracking + essential-matrix поза кадра к кадру (без лидара) на записанной TUM/Gazebo-последовательности: траектория, ATE/RPE против ground truth, условия отказа (нет текстуры, чистое вращение, малый параллакс) зафиксированы. Полная visual-SLAM система с loop closure — elective G-SLAM.",
+            "en": "ORB/feature tracking + essential-matrix frame-to-frame pose (no lidar) on a recorded TUM/Gazebo sequence: trajectory, ATE/RPE vs ground truth, failure conditions (no texture, pure rotation, small parallax) recorded. A full visual-SLAM system with loop closure remains elective G-SLAM."
+          },
+          "refs": [
+            "SW06",
+            "math-probabilistic-robotics"
+          ]
+        },
+        {
+          "id": "M15.5",
+          "title": {
+            "ru": "Sampling-планировщики своими руками: RRT/RRT* и PRM на occupancy grid",
+            "en": "Sampling planners by hand: RRT/RRT* and PRM on an occupancy grid"
+          },
+          "learn": 5,
+          "build": 8,
+          "verify": 3,
+          "hours": 16,
+          "source_refs": [
+            "SW07",
+            "math-probabilistic-robotics"
+          ],
+          "result": {
+            "ru": "Собственные RRT* и PRM на карте M15.2: сравнение с A* (M15.1) по длине пути, времени и успешности на узких проходах; shortcutting сглаживания; когда sampling выигрывает у грида — выводом в отчёте.",
+            "en": "Own RRT* and PRM implementations on the M15.2 map: compared with A* (M15.1) on path length, time and success through narrow passages; shortcut smoothing; when sampling beats the grid — concluded in the report."
+          },
+          "refs": [
+            "SW07",
+            "math-probabilistic-robotics"
+          ]
         }
       ],
       "prerequisites": [
@@ -5776,14 +5985,14 @@
       "gates": {},
       "core_reading": {},
       "source_refs": [],
-      "learn": 19,
-      "build": 25,
-      "verify": 11,
-      "hours": 55,
-      "base": 55,
+      "learn": 31,
+      "build": 45,
+      "verify": 19,
+      "hours": 95,
+      "base": 95,
       "rationale": {
-        "ru": "55 ч: изучение 19, реализация 25, проверка 11. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "55 h: learning 19, implementation 25, verification 11. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "95 ч: изучение 31, реализация 45, проверка 19. Редакция 4.9 (2026-12-26): к лидарному минимуму добавлены visual SLAM минимум и sampling-планировщики своими руками; полные G-SLAM/G-NAVIGATION остаются elective.",
+        "en": "95 h: learning 31, implementation 45, verification 19. Revision 4.9 (2026-12-26): visual-SLAM minimum and hand-written sampling planners added to the lidar minimum; full G-SLAM/G-NAVIGATION remain elective."
       },
       "hour_review": {
         "reviewed_on": "2026-12-26",
@@ -5793,8 +6002,8 @@
     "M21": {
       "id": "M21",
       "title": {
-        "ru": "Обучение по демонстрациям и RL (минимум ядра)",
-        "en": "Imitation learning and RL (core minimum)"
+        "ru": "Обучение по демонстрациям и RL",
+        "en": "Imitation learning and RL"
       },
       "track": "core",
       "tasks": [
@@ -5870,6 +6079,125 @@
             "Roadmap 8.7",
             "Roadmap 4.7"
           ]
+        },
+        {
+          "id": "M21.4",
+          "title": {
+            "ru": "Сравнение алгоритмов: SAC против PPO (TD3 при бюджете) на Reacher",
+            "en": "Algorithm comparison: SAC vs PPO (TD3 if budget allows) on Reacher"
+          },
+          "learn": 8,
+          "build": 12,
+          "verify": 6,
+          "hours": 26,
+          "source_refs": [
+            "rl-sb3",
+            "Roadmap 8.5"
+          ],
+          "result": {
+            "ru": "Один и тот же Reacher и reward из M21.1: кривые sample efficiency у PPO и SAC (TD3 — по остатку времени), минимум 3 seed, фиксированный бюджет шагов; вывод о выборе алгоритма по success/шаг и стабильности.",
+            "en": "Same Reacher and reward as M21.1: sample-efficiency curves for PPO and SAC (TD3 if time allows), at least 3 seeds, fixed step budget; algorithm choice justified by success/step and stability."
+          },
+          "refs": [
+            "rl-sb3",
+            "Roadmap 8.5"
+          ]
+        },
+        {
+          "id": "M21.5",
+          "title": {
+            "ru": "Diffusion Policy / ACT в симуляции: action chunking и temporal ensembling",
+            "en": "Diffusion Policy / ACT in simulation: action chunking and temporal ensembling"
+          },
+          "learn": 10,
+          "build": 20,
+          "verify": 6,
+          "hours": 36,
+          "source_refs": [
+            "il-lerobot-act",
+            "il-aloha-act"
+          ],
+          "result": {
+            "ru": "ACT (LeRobot) обучается на демонстрациях формата M21.2 в симуляции; сравнение BC (M21.2) и ACT на новых эпизодах: success rate, плавность действий, latency; diffusion policy — разбор архитектуры и один малый прогон при доступном бюджете.",
+            "en": "ACT (LeRobot) is trained on M21.2-format demonstrations in simulation; BC (M21.2) vs ACT compared on new episodes: success rate, action smoothness, latency; diffusion policy studied architecturally with one small run if budget allows."
+          },
+          "refs": [
+            "il-lerobot-act",
+            "il-aloha-act"
+          ]
+        },
+        {
+          "id": "M21.6",
+          "title": {
+            "ru": "Reward design и sim-to-real: доменная рандомизация, OOD-оценка, защитный ограничитель",
+            "en": "Reward design and sim-to-real: domain randomisation, OOD evaluation, safety shield"
+          },
+          "learn": 6,
+          "build": 14,
+          "verify": 8,
+          "hours": 28,
+          "source_refs": [
+            "Roadmap 6.8",
+            "Roadmap 8.4",
+            "rl-sb3"
+          ],
+          "result": {
+            "ru": "Политики M21.1/M21.4/M21.5 переобучены или оценены с рандомизацией трения, массы, задержки и шума сенсоров; найденные reward-эксплойты записаны; OOD success rate против номинального; защитный ограничитель (лимиты действия/скорости) включён в оценку.",
+            "en": "M21.1/M21.4/M21.5 policies retrained or evaluated with randomised friction, mass, latency and sensor noise; reward exploits found and recorded; OOD vs nominal success rate; a safety shield (action/velocity limits) included in evaluation."
+          },
+          "refs": [
+            "Roadmap 6.8",
+            "Roadmap 8.4",
+            "rl-sb3"
+          ]
+        },
+        {
+          "id": "M21.7",
+          "title": {
+            "ru": "VLA hands-on: готовая политика по текстовой инструкции в симуляции",
+            "en": "VLA hands-on: a ready policy following a text instruction in simulation"
+          },
+          "learn": 8,
+          "build": 10,
+          "verify": 4,
+          "hours": 22,
+          "source_refs": [
+            "Roadmap 8.7",
+            "il-lerobot-act"
+          ],
+          "result": {
+            "ru": "Открытая VLA-модель класса LeRobot (smolVLA/pi0 при доступном бюджете) или конвейер VLM-grounding + LLM-планировщик из M21.3 выполняет pick по текстовой инструкции на сцене манипулятора; success rate против скриптованного M17, границы и отказы зафиксированы. Обучение VLA с нуля не выполняется.",
+            "en": "An open VLA model of the LeRobot class (smolVLA/pi0 if budget allows) or the M21.3 VLM-grounding + LLM-planner pipeline executes a text-instructed pick on the arm scene; success rate vs the scripted M17 pipeline, limits and failures recorded. No VLA training from scratch."
+          },
+          "refs": [
+            "Roadmap 8.7",
+            "il-lerobot-act"
+          ]
+        },
+        {
+          "id": "M21.8",
+          "title": {
+            "ru": "Learning locomotion в симуляции: quadruped trot (MuJoCo) против crawl M19",
+            "en": "Learning locomotion in simulation: MuJoCo quadruped trot vs the M19 crawl"
+          },
+          "learn": 6,
+          "build": 12,
+          "verify": 6,
+          "hours": 24,
+          "source_refs": [
+            "Roadmap 8.8",
+            "rl-sb3",
+            "M19"
+          ],
+          "result": {
+            "ru": "PPO-политика trot для четвероногого робота в MuJoCo с доменной рандомизацией; сравнение с классическим crawl M19 по скорости, устойчивости, энергии и частоте падений на held-out возмущениях. Перенос на железо не выполняется (elective).",
+            "en": "A PPO trot policy for a quadruped in MuJoCo with domain randomisation; compared with the classic M19 crawl on speed, stability, energy and fall rate under held-out perturbations. No hardware transfer (elective)."
+          },
+          "refs": [
+            "Roadmap 8.8",
+            "rl-sb3",
+            "M19"
+          ]
         }
       ],
       "prerequisites": [
@@ -5887,14 +6215,14 @@
       "gates": {},
       "core_reading": {},
       "source_refs": [],
-      "learn": 22,
-      "build": 28,
-      "verify": 10,
-      "hours": 60,
-      "base": 60,
+      "learn": 60,
+      "build": 96,
+      "verify": 40,
+      "hours": 196,
+      "base": 196,
       "rationale": {
-        "ru": "60 ч: изучение 22, реализация 28, проверка 10. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "60 h: learning 22, implementation 28, verification 10. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "196 ч: изучение 60, реализация 96, проверка 40. Редакция 4.9 (2026-12-26): полноценный трек Robot Learning — алгоритмы, ACT/diffusion, sim-to-real, hands-on VLA и locomotion в симуляции; перенос на железо и обучение VLA с нуля остаются elective.",
+        "en": "196 h: learning 60, implementation 96, verification 40. Revision 4.9 (2026-12-26): full Robot Learning track — algorithms, ACT/diffusion, sim-to-real, hands-on VLA and simulated locomotion; hardware transfer and VLA training from scratch remain elective."
       },
       "hour_review": {
         "reviewed_on": "2026-12-26",
@@ -6118,14 +6446,14 @@
     "G4",
     "CAP"
   ],
-  "base_hours": 3049.6666666666665,
+  "base_hours": 3335.6666666666665,
   "reserve_hours": 0,
-  "allocated_hours": 3049.6666666666665,
-  "hours": 3406.6666666666665,
-  "padding_hours": 357,
-  "weeks": 91,
-  "full_weeks": 91,
-  "final_partial_week_hours": 0,
+  "allocated_hours": 3335.6666666666665,
+  "hours": 3626.6666666666665,
+  "padding_hours": 291,
+  "weeks": 96,
+  "full_weeks": 95,
+  "final_partial_week_hours": 13.333333333333334,
   "source_model": "Individually reviewed nominal task effort for experienced Python/TS developer; new hardware/robotics learning preserved.",
   "reports": {
     "math": {
@@ -8431,7 +8759,7 @@
             "D_STATE"
           ],
           "explanation": {
-            "ru": "Сравнительные испытания LQR/LQG не являются условием начала трёх проектов с позиционным управлением.",
+            "ru": "Сравнительные испытания LQR/LQG не являются условием начала четырёх устройств с позиционным управлением.",
             "en": "An LQR/LQG benchmark is not a prerequisite for the three position-controlled projects."
           }
         },
@@ -9853,8 +10181,8 @@
         {
           "id": "M24",
           "title": {
-            "ru": "Единый выпуск и доказательства трёх проектов",
-            "en": "One release and evidence package for three projects"
+            "ru": "Единый выпуск и доказательства четырёх устройств",
+            "en": "One release and evidence package for four devices"
           },
           "tasks": [
             {
@@ -9871,8 +10199,8 @@
                 "M24 traceability task"
               ],
               "result": {
-                "ru": "Одна матрица связывает критерии, ревизии и исходные логи трёх устройств; выявлены пробелы без переписывания модульных отчётов.",
-                "en": "One matrix links criteria, revisions and raw logs for three devices; identify gaps without rewriting module reports."
+                "ru": "Одна матрица связывает критерии, ревизии и исходные логи четырёх устройств; выявлены пробелы без переписывания модульных отчётов.",
+                "en": "One matrix links criteria, revisions and raw logs for four devices; identify gaps without rewriting module reports."
               }
             },
             {
@@ -15973,8 +16301,8 @@
     "supplier_lead_times_validated": false,
     "elapsed_waits_reserved": false,
     "explanation": {
-      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье, отпуска и праздники свободны. Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до 30.09.2028. 3 049 ч 40 мин обязательной работы завершаются 29.07.2028. Изучение — 818 ч, реализация — 1 478 ч, проверка — 753 ч 40 мин. Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
-      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 6 h 40 min, 40 h/week; Sundays, vacations and holidays are off. Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through 30 September 2028. 3,049 h 40 min of required work finish on 29 July 2028. Learning: 818 h; implementation: 1,478 h; verification: 753 h 40 min. All hours are scheduled within the 40-hour week; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
+      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье и отпуска свободны (включая 31 декабря и 1 января). Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до 31.10.2028. 3 335 ч 40 мин обязательной работы завершаются 11.09.2028. Изучение — 906 ч, реализация — 1 616 ч, проверка — 813 ч 40 мин. Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
+      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 6 h 40 min, 40 h/week; Sundays and vacations are off (including 31 December and 1 January). Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through 31 October 2028. 3,335 h 40 min of required work finish on 11 September 2028. Learning: 906 h; implementation: 1,616 h; verification: 813 h 40 min. All hours are scheduled within the 40-hour week; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
     },
     "material_ready_conditions": [
       {
@@ -15982,9 +16310,9 @@
         "stage": "L1",
         "task_index": 2,
         "source_task": "L1.L1c",
-        "nominal_slot_start": "2027-05-26",
+        "nominal_slot_start": "2027-06-01",
         "order_gate": "L1.L1a",
-        "nominal_gate_finish": "2027-05-24",
+        "nominal_gate_finish": "2027-05-29",
         "condition": {
           "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
           "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
@@ -15995,9 +16323,9 @@
         "stage": "A1",
         "task_index": 1,
         "source_task": "ARM.A02",
-        "nominal_slot_start": "2027-09-29",
+        "nominal_slot_start": "2027-10-11",
         "order_gate": "ARM.A01",
-        "nominal_gate_finish": "2027-09-29",
+        "nominal_gate_finish": "2027-10-11",
         "condition": {
           "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
           "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
@@ -16008,9 +16336,9 @@
         "stage": "T2",
         "task_index": 1,
         "source_task": "TAIL.T05",
-        "nominal_slot_start": "2028-01-28",
+        "nominal_slot_start": "2028-02-08",
         "order_gate": "TAIL_T04_PASS",
-        "nominal_gate_finish": "2028-01-28",
+        "nominal_gate_finish": "2028-02-08",
         "condition": {
           "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
           "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
@@ -16018,19 +16346,17 @@
       }
     ]
   },
-  "work_finish": "2028-07-29",
-  "calendar_finish": "2028-09-30",
-  "calendar_capacity_minutes": 204400,
-  "allocated_minutes": 182980,
-  "buffer_minutes": 21420,
+  "work_finish": "2028-09-11",
+  "calendar_finish": "2028-10-31",
+  "calendar_capacity_minutes": 217600,
+  "allocated_minutes": 200140,
+  "buffer_minutes": 17460,
   "daily_minutes": 400,
   "weekly_hours": 40.0,
   "week_start": "2027-01-04",
   "first_partial_week_minutes": 0,
-  "final_partial_week_minutes": 0,
+  "final_partial_week_minutes": 800,
   "excluded_dates": [
-    "2027-03-08",
-    "2027-06-28",
     "2027-08-16",
     "2027-08-17",
     "2027-08-18",
@@ -16050,7 +16376,6 @@
     "2027-09-01",
     "2027-09-02",
     "2027-09-03",
-    "2027-10-14",
     "2027-12-27",
     "2027-12-28",
     "2027-12-29",
@@ -16062,13 +16387,9 @@
     "2028-01-04",
     "2028-01-05",
     "2028-01-06",
-    "2028-01-07",
-    "2028-03-08",
-    "2028-05-01",
-    "2028-06-28",
-    "2028-08-24"
+    "2028-01-07"
   ],
-  "interior_excluded_minutes": 14000,
+  "interior_excluded_minutes": 11200,
   "practica_2027": {
     "added_on": "2026-10-19",
     "extra_hours": 60,

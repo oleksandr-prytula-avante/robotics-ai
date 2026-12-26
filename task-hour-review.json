@@ -7,17 +7,17 @@
   },
   "basis": "Nominal planning judgments, not measured population means or a guarantee of mastery. Routine debugging included; no blanket rework allowance.",
   "pre_compression_reference": "156da32:estimate.json",
-  "base_hours": 3049.6666666666665,
-  "base_minutes": 182980,
+  "base_hours": 3335.6666666666665,
+  "base_minutes": 200140,
   "capacity_hours": 3406.6666666666665,
   "calendar_adjustment": {
     "removed_minutes": 500,
     "scope": "Historical comparison only: M01 familiar environment/Python/replay and M24 release organization; active calendar is 40 h/week and learning/physical trials are retained"
   },
   "category_hours": {
-    "learn": 818,
-    "build": 1478,
-    "verify": 753.6666666666666
+    "learn": 906,
+    "build": 1616.0,
+    "verify": 813.6666666666666
   },
   "tasks": [
     {
@@ -652,7 +652,7 @@
       "reason_en": "Revision 4.9: IDE/toolchain and ESP32-S3 limits credited from Beetroot module 1; rig electrical limits retained.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
-        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
+        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all four devices; retain 110 h."
       }
     },
     {
@@ -678,7 +678,7 @@
       "reason_en": "Revision 4.9: GPIO/PWM/ADC and their labs credited from Beetroot modules 1–3; one physical bus on measured signals retained, CAN is separate task U6.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
-        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
+        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all four devices; retain 110 h."
       }
     },
     {
@@ -704,7 +704,7 @@
       "reason_en": "Apply prior development experience to packet format and data ownership. Study MCU constraints separately.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
-        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
+        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all four devices; retain 110 h."
       }
     },
     {
@@ -730,7 +730,7 @@
       "reason_en": "Revision 4.9: interrupts/timers and their live experiments credited from Beetroot module 2; RTOS, jitter measurement and the hardware watchdog retained.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
-        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
+        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all four devices; retain 110 h."
       }
     },
     {
@@ -756,7 +756,7 @@
       "reason_en": "Preserve all physical F1–F10 tests and the independent stop.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
-        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
+        "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all four devices; retain 110 h."
       }
     },
     {
@@ -3756,8 +3756,8 @@
       "key": "G4.1",
       "stage": "G4",
       "title": {
-        "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность трёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не блокируют выпуск.",
-        "en": "Review core requirements, reproducibility and completeness of all three devices. An unmet criterion means HOLD and reforecast; further-development topics are not blockers."
+        "ru": "Проверить требования обязательного ядра, воспроизводимость и комплектность четырёх устройств. Невыполненный критерий означает HOLD и новый прогноз; темы дальнейшего развития не блокируют выпуск.",
+        "en": "Review core requirements, reproducibility and completeness of all four devices. An unmet criterion means HOLD and reforecast; further-development topics are not blockers."
       },
       "before": {
         "learn": 0,
@@ -3774,6 +3774,329 @@
       "reason": "Итоговое решение по собранным доказательствам всех проектов, без второго выпуска.",
       "reason_en": "Make the final decision using the evidence already collected across all projects.",
       "previous_stage_rationale": null
+    },
+    {
+      "key": "M18.5",
+      "stage": "M18",
+      "title": {
+        "ru": "ML-фундамент на своём эксперименте: градиенты, регуляризация, диагностика сдвига",
+        "en": "ML fundamentals on your own experiment: gradients, regularisation, shift diagnostics"
+      },
+      "before": {
+        "learn": 8,
+        "build": 6,
+        "verify": 4
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 6,
+        "verify": 4
+      },
+      "hours": 18,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M18.6",
+      "stage": "M18",
+      "title": {
+        "ru": "Классические ML-baselines против нейросети на тех же сплитах",
+        "en": "Classical ML baselines vs the neural net on the same splits"
+      },
+      "before": {
+        "learn": 4,
+        "build": 10,
+        "verify": 6
+      },
+      "pre_compression_learn": 4,
+      "after": {
+        "learn": 4,
+        "build": 10,
+        "verify": 6
+      },
+      "hours": 20,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.4",
+      "stage": "M21",
+      "title": {
+        "ru": "Сравнение алгоритмов: SAC против PPO (TD3 при бюджете) на Reacher",
+        "en": "Algorithm comparison: SAC vs PPO (TD3 if budget allows) on Reacher"
+      },
+      "before": {
+        "learn": 8,
+        "build": 12,
+        "verify": 6
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 12,
+        "verify": 6
+      },
+      "hours": 26,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.5",
+      "stage": "M21",
+      "title": {
+        "ru": "Diffusion Policy / ACT в симуляции: action chunking и temporal ensembling",
+        "en": "Diffusion Policy / ACT in simulation: action chunking and temporal ensembling"
+      },
+      "before": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "hours": 36,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.6",
+      "stage": "M21",
+      "title": {
+        "ru": "Reward design и sim-to-real: доменная рандомизация, OOD-оценка, защитный ограничитель",
+        "en": "Reward design and sim-to-real: domain randomisation, OOD evaluation, safety shield"
+      },
+      "before": {
+        "learn": 6,
+        "build": 14,
+        "verify": 8
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 14,
+        "verify": 8
+      },
+      "hours": 28,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.7",
+      "stage": "M21",
+      "title": {
+        "ru": "VLA hands-on: готовая политика по текстовой инструкции в симуляции",
+        "en": "VLA hands-on: a ready policy following a text instruction in simulation"
+      },
+      "before": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "hours": 22,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.8",
+      "stage": "M21",
+      "title": {
+        "ru": "Learning locomotion в симуляции: quadruped trot (MuJoCo) против crawl M19",
+        "en": "Learning locomotion in simulation: MuJoCo quadruped trot vs the M19 crawl"
+      },
+      "before": {
+        "learn": 6,
+        "build": 12,
+        "verify": 6
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 12,
+        "verify": 6
+      },
+      "hours": 24,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при расширении Robot Learning/AI с минимума до полноценного прохождения.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when expanding Robot Learning/AI from a minimum to a full pass.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M08.7",
+      "stage": "M08",
+      "title": {
+        "ru": "DH-параметры своей ноги и манипулятора: вторая реализация FK",
+        "en": "DH parameters for your leg and arm: a second FK implementation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M08.8",
+      "stage": "M08",
+      "title": {
+        "ru": "PoE: винтовые оси и FK через экспоненты",
+        "en": "PoE: screw axes and FK via matrix exponentials"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M08.9",
+      "stage": "M08",
+      "title": {
+        "ru": "Сравнение представлений и стресс-тесты IK: сингулярности, недостижимость",
+        "en": "Representation comparison and IK stress tests: singularities, unreachable targets"
+      },
+      "before": {
+        "learn": 3,
+        "build": 3,
+        "verify": 2
+      },
+      "pre_compression_learn": 3,
+      "after": {
+        "learn": 3,
+        "build": 3,
+        "verify": 2
+      },
+      "hours": 8,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме D_KIN (DH/PoE) из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting D_KIN (DH/PoE) from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M14.7",
+      "stage": "M14",
+      "title": {
+        "ru": "Multi-view geometry: эпиполярная геометрия, essential matrix, триангуляция",
+        "en": "Multi-view geometry: epipolar geometry, essential matrix, triangulation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 9,
+        "verify": 3
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 9,
+        "verify": 3
+      },
+      "hours": 18,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.4",
+      "stage": "M15",
+      "title": {
+        "ru": "Visual SLAM минимум: визуальная одометрия на записанной последовательности против ground truth",
+        "en": "Visual SLAM minimum: visual odometry on a recorded sequence vs ground truth"
+      },
+      "before": {
+        "learn": 7,
+        "build": 12,
+        "verify": 5
+      },
+      "pre_compression_learn": 7,
+      "after": {
+        "learn": 7,
+        "build": 12,
+        "verify": 5
+      },
+      "hours": 24,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.5",
+      "stage": "M15",
+      "title": {
+        "ru": "Sampling-планировщики своими руками: RRT/RRT* и PRM на occupancy grid",
+        "en": "Sampling planners by hand: RRT/RRT* and PRM on an occupancy grid"
+      },
+      "before": {
+        "learn": 5,
+        "build": 8,
+        "verify": 3
+      },
+      "pre_compression_learn": 5,
+      "after": {
+        "learn": 5,
+        "build": 8,
+        "verify": 3
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M16.5",
+      "stage": "M16",
+      "title": {
+        "ru": "Оптимизация траектории: сглаживание jerk и лимиты по времени против кубической",
+        "en": "Trajectory optimisation: jerk smoothing and timing limits vs cubic"
+      },
+      "before": {
+        "learn": 5,
+        "build": 6,
+        "verify": 3
+      },
+      "pre_compression_learn": 5,
+      "after": {
+        "learn": 5,
+        "build": 6,
+        "verify": 3
+      },
+      "hours": 14,
+      "reason": "Редакция 4.9 (2026-12-26): задача добавлена при подъёме multi-view/visual SLAM и sampling-планировщиков из elective в ядро.",
+      "reason_en": "Revision 4.9 (2026-12-26): task added when promoting multi-view/visual SLAM and sampling planners from elective to core.",
+      "previous_stage_rationale": null
     }
-  ]
+  ],
+  "tasks_reviewed": 165
 }

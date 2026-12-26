@@ -3,12 +3,12 @@
   "baseline_commit": "eaa16b0",
   "orientation": "2027-01-02",
   "study_start": "2027-01-04",
-  "finish": "2028-07-29",
+  "finish": "2028-09-11",
   "weekly_hours": 40,
-  "before_minutes": 183480,
-  "after_minutes": 182980,
+  "before_minutes": 200640,
+  "after_minutes": 200140,
   "removed_minutes": 500,
-  "learning_minutes": 49080,
+  "learning_minutes": 54360,
   "physical_task_hours_unchanged": true,
   "changes": [
     {

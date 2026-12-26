@@ -6,12 +6,12 @@
     "en": "Connected applied foundations for the required projects, with independent knowledge-transfer checks."
   },
   "hours_policy": {
-    "ru": "820 ч изучения входят в 3 072 ч 40 мин; линии ниже связывают существующие темы, не добавляя часы. Они пересекаются по времени; фактический порядок работ задаётся календарём (40 ч/неделю, редакция 4.9).",
-    "en": "820 learning hours are inside 3,072 h 40 min; the strands below connect existing topics without adding hours. They overlap in time; follow the calendar for actual work order (40 h/week, revision 4.9)."
+    "ru": "906 ч изучения входят в 3 335 ч 40 мин; линии ниже связывают существующие темы, не добавляя часы. Они пересекаются по времени; фактический порядок работ задаётся календарём (40 ч/неделю, редакция 4.9).",
+    "en": "906 learning hours are inside 3,335 h 40 min; the strands below connect existing topics without adding hours. They overlap in time; follow the calendar for actual work order (40 h/week, revision 4.9)."
   },
   "limits": {
-    "ru": "Полные курсы EKF/LQR, SLAM, динамической ходьбы, MPC/RL и нелинейной континуальной механики в полной глубине остаются отдельным развитием; в ядре — минимальные обязательные версии M15/M20/M21 (редакция 4.9). Прохождение маршрута не объявляется освоением всей робототехники.",
-    "en": "Full-depth EKF/LQR, SLAM, dynamic walking, MPC/RL and nonlinear continuum mechanics remain further development; the core contains minimum required versions M15/M20/M21 (revision 4.9). Completion is not described as mastery of all robotics."
+    "ru": "Полные курсы EKF/LQR, SLAM, динамической ходьбы на железе, MPC/RL с переносом на оборудование и нелинейной континуальной механики остаются отдельным развитием; в ядре — M15/M20-минимумы и полноценный M21 (PPO/SAC, BC/DAgger/ACT, sim-to-real, hands-on VLA, locomotion только в симуляции). Прохождение маршрута не объявляется освоением всей робототехники.",
+    "en": "Full-depth EKF/LQR, SLAM, hardware dynamic walking, MPC/RL with hardware transfer and nonlinear continuum mechanics remain further development; the core contains the M15/M20 minimums and a full M21 (PPO/SAC, BC/DAgger/ACT, sim-to-real, hands-on VLA, locomotion in simulation only). Completion is not described as mastery of all robotics."
   },
   "steps": [
     {

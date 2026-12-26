@@ -1029,11 +1029,11 @@
       "status": "no_purchase",
       "note": {
         "ru": "Отдельный курс не нужен: собрать воспроизводимый release, протоколы и доказательства по трём проектам. Покупка общего курса не заменяет приёмку.",
-        "en": "No separate course needed: assemble a reproducible release, protocols and evidence for all three projects. A general course does not replace acceptance."
+        "en": "No separate course needed: assemble a reproducible release, protocols and evidence for all four devices. A general course does not replace acceptance."
       },
       "title": {
-        "ru": "Единый выпуск и доказательства трёх проектов",
-        "en": "One release and evidence package for three projects"
+        "ru": "Единый выпуск и доказательства четырёх устройств",
+        "en": "One release and evidence package for four devices"
       }
     },
     "G4": {
