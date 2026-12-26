@@ -58,6 +58,7 @@ def main():
     core = allocate(items)
     categories = {name: sum(round(task[name] * 60) for item in items for task in item['tasks'])
                   for name in ('learn', 'build', 'verify')}
+    task_count = sum(len(item['tasks']) for item in items)
     assert sum(categories.values()) == core['total_minutes']
     capacity, allocated = defaultdict(int), defaultdict(int)
     for day in calendar_days(START, DEADLINE):
@@ -104,11 +105,11 @@ def main():
         'buffer_minutes': buffer_minutes,
         'assumptions': [
             CONFIG['notes']['en'],
-            'All 127 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.',
+            f'All {task_count} tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.',
             'Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.',
             'Selected reading and course study are already included in learning hours.',
             'Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.',
-            'Retain all 701 learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed.',
+            f'Retain all {as_hours(categories["learn"])} learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed.',
         ],
         'months': [{'month': month, 'capacity_minutes': minutes,
                     'allocated_minutes': allocated[month],
@@ -119,7 +120,7 @@ def main():
     (ROOT / 'timeline-review.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     lines = [
         f'# Пересчёт программы: учёба с {START:%d.%m.%Y}', '',
-        'Расчёт проверен 18.11.2026. Отчёт соответствует текущему календарю schedule.json и индивидуальной проверке всех 127 заданий.', '',
+        f'Расчёт проверен 26.12.2026. Отчёт соответствует текущему календарю schedule.json и индивидуальной проверке всех {task_count} заданий.', '',
         '**2 января 2027 — ознакомление с планом, без учебных заданий. Учёба с понедельника, 4 января.**', '',
         '**40 часов в неделю:** понедельник–суббота по 6 часов 40 минут; воскресенье — выходной. '
         'Отпусков и параллельной работы нет. До дедлайна включительно — '
@@ -130,7 +131,7 @@ def main():
         'в эти часы. Новые темы не сокращаются пропорционально дедлайну. Оценка учитывает повторное использование знакомой программной работы, инструментов и готовых доказательств. '
         'Обычная отладка включена в реализацию; отдельный процент на непредсказуемые переделки не добавлен. Порядок заданий сохранён. '
         'Обоснование каждого задания: [task-hour-review.md](task-hour-review.md).', '',
-        'Все 701 ч изучения и физические испытания сохранены; часы не ужаты за счёт сокращения содержания.', '',
+        f'Все {as_hours(categories["learn"])} ч изучения и физические испытания сохранены; часы не ужаты за счёт сокращения содержания.', '',
         f'**Плановое завершение — {date.fromisoformat(core["finish"]):%d.%m.%Y}.** '
         f'До {DEADLINE:%d.%m.%Y} остаётся **{duration(buffer_minutes)}** общего запаса на задержки и переделки '
         f'({buffer_minutes / core["total_minutes"]:.1%} обязательной работы). '

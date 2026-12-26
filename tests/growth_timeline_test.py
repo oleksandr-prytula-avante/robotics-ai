@@ -38,7 +38,7 @@ class GrowthTimelineTests(unittest.TestCase):
         config=read('growth-timeline-config.json')
         core=read('schedule.json')
         model=build_model(source,config,core)
-        self.assertEqual(model['start'],'2028-01-03')
+        self.assertEqual(model['start'],'2028-10-02')
         for scenario,total in [('low',865),('high',1455)]:
             plan=model['scenarios'][scenario]
             self.assertEqual(Counter(t['id'] for t in plan['tracks']),Counter(t['id'] for t in source['tracks']))
@@ -54,9 +54,9 @@ class GrowthTimelineTests(unittest.TestCase):
                 for part in parts:
                     self.assertEqual(part['day_offset_minutes'],position)
                     position+=part['minutes']
-                self.assertLessEqual(position,500)
+                self.assertLessEqual(position,config['daily_minutes'])
                 if day!=plan['end']:
-                    self.assertEqual(position,500)
+                    self.assertEqual(position,config['daily_minutes'])
             seen=set()
             for track in plan['tracks']:
                 self.assertTrue(set(track['dependencies'])<=seen)

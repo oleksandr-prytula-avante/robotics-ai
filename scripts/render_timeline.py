@@ -134,16 +134,16 @@ def calendar_messages(estimate, finish, buffer_minutes):
               'en':f'Through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}: {duration_text(buffer_minutes,"en")} unallocated.'}
     policy = {
         'ru': f'2 января {START.year} — ознакомление с планом; учебные задания с понедельника, {START:%d.%m.%Y}. '
-              f'Пн–Сб по 8 ч 20 мин, 50 ч в неделю; воскресенье свободно. Отпусков и параллельной работы нет; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
+              f'Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье, отпуска и праздники свободны. Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
               f'{duration_text(minutes)} обязательной работы завершаются {end:%d.%m.%Y}. '
               f'Изучение — {duration_text(categories["learn"])}, реализация — {duration_text(categories["build"])}, проверка — {duration_text(categories["verify"])}. '
-              'Все часы распределены по 50-часовой неделе; изучение новых тем и физические испытания не сокращались. '
+              'Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. '
               'Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.',
         'en': f'2 January {START.year}: programme orientation; study tasks start Monday {START.day} {EN_MONTHS[START.month-1]} {START.year}. '
-              f'Mon–Sat at 8 h 20 min, 50 h/week; Sunday off. No vacation or parallel work is assumed; the calendar runs through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. '
+              f'Mon–Sat at 6 h 40 min, 40 h/week; Sundays, vacations and holidays are off. Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. '
               f'{duration_text(minutes,"en")} of required work finish on {end.day} {EN_MONTHS[end.month-1]} {end.year}. '
               f'Learning: {duration_text(categories["learn"],"en")}; implementation: {duration_text(categories["build"],"en")}; verification: {duration_text(categories["verify"],"en")}. '
-              'All hours are scheduled within the 50-hour week; new learning and physical trials are retained. '
+              'All hours are scheduled within the 40-hour week; new learning and physical trials are retained. '
               'Dates depend on acceptance and materials; no blanket rework percentage is added.'}
     return summary,buffer,policy
 
@@ -339,20 +339,20 @@ def main():
             continue
         # Refresh all shared navigation and stage date spans, preserving source archives.
         for before, after in {
-            'до конца 2027 года': 'до 31 марта 2028 года',
-            'к концу 2027 года': 'к 31 марта 2028 года',
-            'through the end of 2027': 'through 31 March 2028',
-            'до конца 2027': 'до 31.03.2028',
-            'до 2027': 'до 31.03.2028',
-            'before the end of 2027': 'before 31 March 2028',
-            'through 2027': 'through 31 March 2028',
-            'Почему этот план укладывается в 2027': 'Почему этот план укладывается до марта 2028',
-            'Why this plan fits within 2027': 'Why this plan fits through March 2028',
+            'до конца 2027 года': 'до 30 сентября 2028 года',
+            'к концу 2027 года': 'к 30 сентября 2028 года',
+            'through the end of 2027': 'through 30 September 2028',
+            'до конца 2027': 'до 30.09.2028',
+            'до 2027': 'до 30.09.2028',
+            'before the end of 2027': 'before 30 September 2028',
+            'through 2027': 'through 30 September 2028',
+            'Почему этот план укладывается в 2027': 'Почему этот план укладывается до сентября 2028',
+            'Why this plan fits within 2027': 'Why this plan fits through September 2028',
         }.items():
             text = text.replace(before, after)
         if path.name == 'changes.html':
-            text = text.replace('Календарь и 2 960 ч сохранены.', 'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — 2 591 ч 40 мин до 31.03.2028.')
-            text = text.replace('The calendar and 2,960 h are unchanged.', 'The archived 2,960 h estimate remains for audit; the active calendar is 2,591 h 40 min through 31 March 2028.')
+            text = text.replace('Календарь и 2 960 ч сохранены.', f'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — {duration_text(core_minutes)} до {DEADLINE:%d.%m.%Y}.')
+            text = text.replace('The calendar and 2,960 h are unchanged.', f'The archived 2,960 h estimate remains for audit; the active calendar is {duration_text(core_minutes, "en")} through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}.')
         nav = ''.join(f'<a class="" href="{m["page"]}">{label(m["page"][7:14])}<small>{duration(m["allocated_minutes"])}</small></a>' for m in months)
         text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'month-links', lambda _s, _a: f'<div class="month-links">{nav}</div>')
         if path.name == 'curriculum.html':
@@ -360,7 +360,7 @@ def main():
                 key = attrs.get('id')
                 if key in ['R1', 'R2', 'R3', 'R4']:
                     title = estimate['items'][key]['title']
-                    return f'<section class="module anchor" id="{key}"><span class="tag reserve">{key}</span><h2>{bi(title)}</h2><p>'+bi('Направление риска без отдельного блока в календаре. Запаса нет; при необходимости пересчитать срок.', 'Risk guidance without a separate calendar block. No buffer remains; reforecast if needed.')+'</p></section>'
+                    return f'<section class="module anchor" id="{key}"><span class="tag reserve">{key}</span><h2>{bi(title)}</h2><p>'+bi(f'Направление риска без отдельного блока в календаре. Покрывается общим CAP-буфером ({duration_text(buffer_minutes)} до {DEADLINE:%d.%m.%Y}); при исчерпании — пересчитать срок.', f'Risk guidance without a separate calendar block. Covered by the shared CAP buffer ({duration_text(buffer_minutes, "en")} through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}); reforecast if it is exhausted.')+'</p></section>'
                 if key == 'CAP':
                     return f'<section class="module anchor" id="CAP"><h2>{bi(estimate["items"]["CAP"]["title"])}</h2><p>{BUFFER}</p></section>'
                 return block
@@ -393,7 +393,7 @@ def main():
         if path.name == 'method.html':
             def method_row(block, attrs):
                 if 'Separate allowance' in block:
-                    return '<tr><td>'+bi('Запас до дедлайна','Buffer through deadline')+'</td><td>0</td><td>'+bi('Запаса нет; календарь заполнен полностью','No buffer; the calendar is fully allocated')+'</td></tr>'
+                    return '<tr><td>'+bi('Запас до дедлайна','Buffer through deadline')+'</td><td>'+amount(buffer_minutes)+'</td><td>'+bi('Общий CAP-буфер; блоки R1–R4 делят его по рискам','Shared CAP buffer; blocks R1–R4 draw on it by risk')+'</td></tr>'
                 if 'Total planned' in block or ('Required programme' in block and ('<td>2 720</td>' in block or '<td>2 600</td>' in block)):
                     return '<tr><td>'+bi('Обязательная программа','Required programme')+f'</td><td>{amount(core_minutes)}</td><td>{fmt(by_id["G4"]["end"])}</td></tr>'
                 if 'Available capacity' in block or 'Доступное время' in block:
@@ -405,11 +405,13 @@ def main():
         # Replace old calendar claims as complete bilingual paragraphs, not isolated
         # numbers that could also be prices, source citations or project effort.
         def calendar_paragraph(block, attrs):
+            if block.startswith('<p class="small">'):
+                return block
             plain = html.unescape(re.sub('<[^>]+>', '', block))
-            if ('2028' in plain and ('Старт ' in plain or 'Start ' in plain)):
+            if '2 января 2027 — ознакомление' in plain or '2 January 2027:' in plain or ('2028' in plain and ('Старт ' in plain or 'Start ' in plain)):
                 return '<p>'+POLICY+'</p>'
             if ('40–60' in plain or '40–60' in block) and ('85' in plain or '2,960' in plain or '2 960' in plain):
-                return '<p>'+bi('Опциональная плата хвоста не входит в 340 ч хвоста и 2 720 ч обязательной программы. Если добавить 40–60 ч, запас 88 ч 20 мин уменьшится до 48 ч 20 мин — 28 ч 20 мин; дату завершения нужно пересчитать. Изготовление и доставка требуют отдельного календарного времени.', 'The optional tail PCB is outside the tail’s 340 h and the required programme’s 2,720 h. Adding 40–60 h reduces the 88 h 20 min buffer to 48 h 20 min–28 h 20 min; reforecast completion. Fabrication and delivery require elapsed time.')+'</p>'
+                return '<p>'+bi(f'Опциональная плата хвоста не входит в 340 ч хвоста и {amount(core_minutes)} ч обязательной программы. Если добавить 40–60 ч, запас {duration_text(buffer_minutes)} уменьшится до {duration_text(buffer_minutes - 60 * 60)} — {duration_text(buffer_minutes - 40 * 60)}; дату завершения нужно пересчитать. Изготовление и доставка требуют отдельного календарного времени.', f'The optional tail PCB is outside the tail’s 340 h and the programme’s {amount(core_minutes)} h. Adding 40–60 h reduces the {duration_text(buffer_minutes, "en")} buffer to {duration_text(buffer_minutes - 60 * 60, "en")}–{duration_text(buffer_minutes - 40 * 60, "en")}; reforecast completion. Fabrication and delivery require elapsed time.')+'</p>'
             if (re.search(r'\b85 (?:ч|h)\b|\b300 (?:ч|h)\b|3 045|3,045|\b50 ч/нед|\b50 h/week|Пн–Пт по 9|Mon–Fri 9|60 complete weeks|31\.12\.2026|31 December 2026|18\.12\.2027|18 December 2027', plain)
                     and not any(s in plain for s in ['Редакция 3', 'Revision 3', 'price', 'UAH'])):
                 return '<p>'+POLICY+'</p>'
@@ -417,7 +419,7 @@ def main():
         text = replace_elements(text, lambda t, a: t == 'p', calendar_paragraph)
         # A few pre-existing notices are divs rather than paragraphs.
         text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'note',
-                                lambda b, a: '<div class="note">'+POLICY+'</div>' if re.search(r'85 ч|300 ч|3 045', re.sub('<p.*?</p>', '', b, flags=re.S)) else b)
+                                lambda b, a: '<div class="note">'+POLICY+'</div>' if re.search(r'85 ч|300 ч|3 045|2 января 2027 — ознакомление|2 January 2027:', b) else b)
         if path.name in {'index.html','method.html','changes.html'}:
             text = re.sub(r'<!-- timeline-summary -->.*?<!-- /timeline-summary -->', '', text, flags=re.S)
             text = text.replace('<main class="main">', '<main class="main"><!-- timeline-summary --><section class="note" id="timeline-summary"><p><strong>'+SUMMARY+'</strong></p><p>'+BUFFER+'</p><p>'+POLICY+'</p></section><!-- /timeline-summary -->', 1)
@@ -426,9 +428,9 @@ def main():
                       lambda m: f'months/{by_id[m[1]]["start"][:7]}.html#guide-{m[1]}' if m[1] in by_id else f'curriculum.html#{m[1]}', text)
         # These notices use list items or a warning div rather than paragraphs.
         text = replace_elements(text, lambda t, a: t == 'div' and 'warning' in a.get('class', '').split(),
-                                lambda b, a: '<div class="warning">'+POLICY+'</div>' if re.search(r'85 h|85 ч|50 h/week|50 ч/нед|120 ч чтения|120 h of reading|31\.12\.2026|31 December 2026|18\.12\.2027|18 December 2027', b) or ('2028' in b and ('Старт ' in b or 'Start ' in b)) else b)
-        text = text.replace('300 ч резерва не превращаются', '88 ч 20 мин запаса не превращаются')
-        text = text.replace('The 300 h allowance is not an extra book list.', 'The 88 h 20 min buffer is not an extra book list.')
+                                lambda b, a: '<div class="warning">'+POLICY+'</div>' if re.search(r'85 h|85 ч|50 h/week|50 ч/нед|120 ч чтения|120 h of reading|31\.12\.2026|31 December 2026|18\.12\.2027|18 December 2027|2 января 2027 — ознакомление|2 January 2027:', b) or ('2028' in b and ('Старт ' in b or 'Start ' in b)) else b)
+        text = text.replace('300 ч резерва не превращаются', f'{duration_text(buffer_minutes)} запаса не превращаются')
+        text = text.replace('The 300 h allowance is not an extra book list.', f'The {duration_text(buffer_minutes, "en")} buffer is not an extra book list.')
         if path.name == 'growth.html':
             text = text.replace('2 960', '2 720').replace('2,960', '2,720')
         if path.name == 'changes.html':
@@ -530,13 +532,15 @@ def main():
             text=text.replace('SLAM/навигация, распределение сил через QP','SLAM/навигация, трёхмерное распределение сил через QP').replace('SLAM/navigation, force-QP/MPC/WBC','SLAM/navigation, 3D force-QP/MPC/WBC')
             def revision_note(block,attrs):
                 if '701 ч изучения вместо 525' in block:
-                    return '<p>'+bi(f'Редакция 4.8: ознакомление 2 января, учёба с понедельника 4 января, завершение {DEADLINE:%d.%m.%Y}. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. План рассчитан на 50 ч в неделю без отпусков и параллельной работы; физические испытания сохранены.', f'Revision 4.8: orientation on 2 January, study from Monday 4 January, finish {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. The plan uses 50 h/week with no vacation or parallel work; physical trials remain.')+'</p>'
+                    cats = {c: sum(round(t[c] * 60) for it in estimate['items'].values() if it.get('track') not in {'reserve', 'capacity'} for t in it.get('tasks', [])) for c in ('learn', 'build', 'verify')}
+                    return '<p>'+bi(f'Редакция {VERSION}: ознакомление 2 января, учёба с понедельника 4 января, завершение {DEADLINE:%d.%m.%Y}. Изучение — {duration_text(cats["learn"])}, реализация — {duration_text(cats["build"])}, проверка — {duration_text(cats["verify"])}. План рассчитан на 40 ч в неделю без отпусков и параллельной работы; физические испытания сохранены.', f'Revision {VERSION}: orientation on 2 January, study from Monday 4 January, finish {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. Learning: {duration_text(cats["learn"], "en")}; implementation: {duration_text(cats["build"], "en")}; verification: {duration_text(cats["verify"], "en")}. The plan uses 40 h/week with no vacation or parallel work; physical trials remain.')+'</p>'
                 return block
             text=replace_elements(text,lambda t,a:t=='p',revision_note)
         if path.name == 'method.html':
             groups = [
-                ('Математика, кинематика, управление и походка', 'Maths, kinematics, control and gait', ['M02','M03','M08','D1','D2','M11','M10','M19']),
-                ('ПО, ROS, симуляция, зрение и ML', 'Software, ROS, simulation, vision and ML', ['M01','S1','S2','M13','M16','M17','M14','M18','M24']),
+                ('Математика, кинематика, управление и походка', 'Maths, kinematics, control and gait', ['M02','M03','M08','D1','D2','M11','M10','M20','M19']),
+                ('ПО, ROS, симуляция, зрение и ML', 'Software, ROS, simulation, vision and ML', ['M01','S1','S2','M13','M15','M16','M17','M14','M18','M21','M24']),
+                ('Модульный колёсно-шагающий дуэт D1', 'Modular wheel-legged D1 duo', ['D1S','D1P']),
                 ('Электроника, CAD, MCU и привод', 'Electronics, CAD, MCU and actuator', ['M04','M05','M06','M07']),
                 ('Первая физическая нога', 'First physical leg', ['L1']),
                 ('Четыре → шесть ног', 'Four → six legs', ['M22','M23']),
@@ -554,11 +558,11 @@ def main():
                     rows.append('<tr><td>'+bi(ru,en)+f'</td><td>{amount(round(value*60))}</td><td>{refs}</td></tr>')
                 rows += ['<tr><td>'+bi('Обязательная программа','Required programme')+f'</td><td>{amount(core_minutes)}</td><td>{fmt(by_id["G4"]["end"])}</td></tr>',
                          '<tr><td>'+bi('Свободная ёмкость','Unallocated capacity')+'</td><td>0</td><td>'+bi('Средняя рабочая оценка без отдельного процента на переделки','Nominal effort without a blanket rework percentage')+'</td></tr>',
-                         '<tr><td>'+bi('Доступное время','Available capacity')+f'</td><td>{amount(capacity_minutes)}</td><td>'+bi(f'{workday_count} рабочих дней по 8 ч 20 мин',f'{workday_count} workdays at 8 h 20 min')+'</td></tr>']
+                         '<tr><td>'+bi('Доступное время','Available capacity')+f'</td><td>{amount(capacity_minutes)}</td><td>'+bi(f'{workday_count} рабочих дней по {duration_text(DAY_MINUTES)}',f'{workday_count} workdays at {duration_text(DAY_MINUTES, "en")}')+'</td></tr>']
                 return '<table><thead><tr><th>'+bi('Часть','Part')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Этапы','Stages')+'</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
             text = replace_elements(text, lambda t, a: t == 'table', method_summary)
             text = re.sub(r'<!-- task-hour-review -->.*?<!-- /task-hour-review -->', '', text, flags=re.S)
-            audit = ['<!-- task-hour-review --><section id="hour-review"><h2>'+bi('Все 127 заданий: индивидуальная оценка','All 127 tasks: individual estimates')+'</h2><p>'+POLICY+'</p>']
+            audit = ['<!-- task-hour-review --><section id="hour-review"><h2>'+bi(f'Все {len(review["tasks"])} заданий: индивидуальная оценка',f'All {len(review["tasks"])} tasks: individual estimates')+'</h2><p>'+POLICY+'</p>']
             for stage, item in by_id.items():
                 rows = [r for r in review['tasks'] if r['stage'] == stage]
                 if not rows:
@@ -633,14 +637,14 @@ def main():
             if stage == 'CAP':
                 parts.append('<details id="guide-CAP"><summary>'+bi('Запас на задержки и переделки','Buffer for delays and rework')+'</summary><div><p>'+BUFFER+'</p></div></details>')
             else:
-                assert stage in guides, stage
-                parts.append(update_reading_block(guides[stage], stage, by_id, literature, '../'))
+                guide = guides.get(stage) or ('<details id="guide-'+stage+'"><summary>'+stage+' · '+bi(by_id[stage]['title'])+'</summary><div><p>'+bi(by_id[stage].get('rationale', {'ru': '', 'en': ''}))+'</p><div class="reading-route" data-reading-stage="'+stage+'"></div></div></details>')
+                parts.append(update_reading_block(guide, stage, by_id, literature, '../'))
         parts.append('<div class="panel"><h3>'+bi('Закрытие месяца','Month-end check')+'</h3><p>'+bi('Записать фактические часы, результаты и PASS/HOLD. Если работа задерживается, пересчитать прогноз; непройденные проверки не засчитывать.', 'Record actual hours, outcomes and PASS/HOLD. If work is delayed, reforecast completion; do not mark unmet gates as passed.')+'</p></div><div class="month-nav">')
         for neighbor in [month_index-1,month_index+1]:
             if 0 <= neighbor < len(months):
                 target = months[neighbor]['page'][7:]
                 parts.append(f'<a href="{target}">{label(target[:7])}</a>')
-        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 04.12.2026 · 50 ч/неделю, без отпусков.',f'Calendar {VERSION} · 4 December 2026 · 50 h/week, no vacation.')+'</footer></main></div></body></html>')
+        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 26.12.2026 · 40 ч/неделю, без отпусков.',f'Calendar {VERSION} · 26 December 2026 · 40 h/week, no vacation.')+'</footer></main></div></body></html>')
         pages[ROOT/month['page']] = '\n'.join(parts)
     # Remove obsolete months before the active programme; keep later URLs usable.
     active_month_paths = {ROOT / month['page'] for month in months}

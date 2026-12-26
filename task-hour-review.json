@@ -1,23 +1,23 @@
 {
-  "reviewed_on": "2026-11-11",
-  "version": "4.8",
+  "reviewed_on": "2026-12-26",
+  "version": "4.9",
   "profile": {
     "ru": "10 лет Python/TS, основы C++/Rust, ранее изученная высшая математика; механика, CAD и электроника новые.",
     "en": "Ten years Python/TS, basic C++/Rust, prior university mathematics; mechanics, CAD and electronics are new."
   },
   "basis": "Nominal planning judgments, not measured population means or a guarantee of mastery. Routine debugging included; no blanket rework allowance.",
   "pre_compression_reference": "156da32:estimate.json",
-  "base_hours": 2591.6666666666665,
-  "base_minutes": 155500,
-  "capacity_hours": 2593.3333333333335,
+  "base_hours": 3049.6666666666665,
+  "base_minutes": 182980,
+  "capacity_hours": 3406.6666666666665,
   "calendar_adjustment": {
     "removed_minutes": 500,
     "scope": "Historical comparison only: M01 familiar environment/Python/replay and M24 release organization; active calendar is 40 h/week and learning/physical trials are retained"
   },
   "category_hours": {
-    "learn": 701,
-    "build": 1231,
-    "verify": 659.6666666666666
+    "learn": 818,
+    "build": 1478,
+    "verify": 753.6666666666666
   },
   "tasks": [
     {
@@ -363,13 +363,13 @@
       },
       "pre_compression_learn": 24,
       "after": {
-        "learn": 26,
-        "build": 9,
+        "learn": 12,
+        "build": 7,
         "verify": 5
       },
-      "hours": 40,
-      "reason": "Электроника с нуля: токовые пути, схема, расчёт, паспорт и самостоятельное измерение.",
-      "reason_en": "Electronics starts from scratch and covers current paths, schematics, calculations, datasheets and independent measurements.",
+      "hours": 24,
+      "reason": "Редакция 4.9: основы и лабораторные работы зачтены self-paced модулем 0 и live М1 Beetroot; собственное измерение и расчёт сохранены.",
+      "reason_en": "Revision 4.9: basics and labs credited from Beetroot module 0 self-paced and module 1 live; own measurement and calculation retained.",
       "previous_stage_rationale": {
         "ru": "Опыт Python позволяет быстро строить графики, но электроника остаётся новой. Убирается одна расширенная DSP-лабораторная; расчёт схем, приборы, соединения, наложение спектров, причинность и защитные измерения сохранены.",
         "en": "Python experience accelerates plotting, but electronics is new. Defer one extended DSP laboratory; retain circuit calculations, instruments, connections, aliasing, causality and protective measurements."
@@ -389,13 +389,13 @@
       },
       "pre_compression_learn": 8,
       "after": {
-        "learn": 10,
-        "build": 13,
+        "learn": 6,
+        "build": 10,
         "verify": 5
       },
-      "hours": 28,
-      "reason": "Новые ручные навыки пайки/обжима и подключения приборов требуют практики.",
-      "reason_en": "Practise the new manual skills of soldering, crimping and connecting instruments.",
+      "hours": 21,
+      "reason": "Редакция 4.9: измерение мультиметром зачтено из Beetroot М1; ручные навыки пайки/обжима сохранены, лабораторная часть сокращена на зачтённые live-опыты.",
+      "reason_en": "Revision 4.9: multimeter measurement credited from Beetroot module 1; manual soldering/crimping retained, lab part reduced by credited live experiments.",
       "previous_stage_rationale": {
         "ru": "Опыт Python позволяет быстро строить графики, но электроника остаётся новой. Убирается одна расширенная DSP-лабораторная; расчёт схем, приборы, соединения, наложение спектров, причинность и защитные измерения сохранены.",
         "en": "Python experience accelerates plotting, but electronics is new. Defer one extended DSP laboratory; retain circuit calculations, instruments, connections, aliasing, causality and protective measurements."
@@ -452,6 +452,29 @@
         "ru": "Опыт Python позволяет быстро строить графики, но электроника остаётся новой. Убирается одна расширенная DSP-лабораторная; расчёт схем, приборы, соединения, наложение спектров, причинность и защитные измерения сохранены.",
         "en": "Python experience accelerates plotting, but electronics is new. Defer one extended DSP laboratory; retain circuit calculations, instruments, connections, aliasing, causality and protective measurements."
       }
+    },
+    {
+      "key": "M04.5",
+      "stage": "M04",
+      "title": {
+        "ru": "Мини-робот избегания препятствий на ESP32 (ранний гейт)",
+        "en": "Obstacle-avoiding mini-robot on ESP32 (early gate)"
+      },
+      "before": {
+        "learn": 3,
+        "build": 7,
+        "verify": 2
+      },
+      "pre_compression_learn": 3,
+      "after": {
+        "learn": 3,
+        "build": 7,
+        "verify": 2
+      },
+      "hours": 12,
+      "reason": "Ранний физический гейт на ESP32 после Beetroot М1–М3: шасси, ультразвук, e-stop, лог в Python.",
+      "reason_en": "Early physical gate on ESP32 after Beetroot modules 1–3: chassis, ultrasonic, e-stop, Python log.",
+      "previous_stage_rationale": null
     },
     {
       "key": "M05.1",
@@ -584,6 +607,29 @@
       }
     },
     {
+      "key": "M05.6",
+      "stage": "M05",
+      "title": {
+        "ru": "Материалы, производство и GD&T: выбор алюминий/пластик по расчёту",
+        "en": "Materials, manufacturing and GD&T: choosing aluminium vs plastic by calculation"
+      },
+      "before": {
+        "learn": 10,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 20,
+      "reason": "Редакция 4.9: материалы, производство и GD&T добавлены по бакалаврскому слою; выбор алюминий/пластик — только после расчёта D1.",
+      "reason_en": "Revision 4.9: materials, manufacturing and GD&T added from the bachelor layer; aluminium-vs-plastic decided only after the D1 calculation.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M06.1",
       "stage": "M06",
       "title": {
@@ -597,13 +643,13 @@
       },
       "pre_compression_learn": 8,
       "after": {
-        "learn": 9,
+        "learn": 5,
         "build": 8,
         "verify": 2
       },
-      "hours": 19,
-      "reason": "Новые MCU и электрические пределы; обычная организация кода уже знакома.",
-      "reason_en": "Microcontrollers and electrical limits are new. Code organisation is familiar.",
+      "hours": 15,
+      "reason": "Редакция 4.9: IDE/toolchain и границы ESP32-S3 зачтены из Beetroot М1; электрические ограничения стенда сохранены.",
+      "reason_en": "Revision 4.9: IDE/toolchain and ESP32-S3 limits credited from Beetroot module 1; rig electrical limits retained.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
         "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
@@ -623,13 +669,13 @@
       },
       "pre_compression_learn": 10,
       "after": {
-        "learn": 12,
-        "build": 13,
+        "learn": 6,
+        "build": 8,
         "verify": 5
       },
-      "hours": 30,
-      "reason": "Освоение периферии и одной реальной шины по измеренным сигналам.",
-      "reason_en": "Learn peripherals and one physical bus using measured signals.",
+      "hours": 19,
+      "reason": "Редакция 4.9: GPIO/PWM/ADC и их лабораторные работы зачтены из Beetroot М1–М3; одна реальная шина по измеренным сигналам сохранена, CAN — отдельной задачей U6.",
+      "reason_en": "Revision 4.9: GPIO/PWM/ADC and their labs credited from Beetroot modules 1–3; one physical bus on measured signals retained, CAN is separate task U6.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
         "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
@@ -675,13 +721,13 @@
       },
       "pre_compression_learn": 8,
       "after": {
-        "learn": 9,
-        "build": 10,
+        "learn": 7,
+        "build": 7,
         "verify": 6
       },
-      "hours": 25,
-      "reason": "Новые RTOS/ISR, измерение джиттера и аппаратный watchdog.",
-      "reason_en": "RTOS and ISRs are new, along with jitter measurement and the hardware watchdog.",
+      "hours": 20,
+      "reason": "Редакция 4.9: прерывания/таймеры и их live-опыты зачтены из Beetroot М2; RTOS, измерение джиттера и аппаратный watchdog сохранены.",
+      "reason_en": "Revision 4.9: interrupts/timers and their live experiments credited from Beetroot module 2; RTOS, jitter measurement and the hardware watchdog retained.",
       "previous_stage_rationale": {
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
         "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
@@ -712,6 +758,52 @@
         "ru": "Сокращение не обосновано: исходник уже реализует только один основной транспорт и один сенсорный интерфейс. Минимальные RTOS/ISR, очередь, временные характеристики, сторожевой таймер и независимая остановка нужны всем трём устройствам; 110 ч сохранены.",
         "en": "No reduction is justified: the source already implements only one primary transport and one sensor interface. Minimal RTOS/ISR, queues, timing, watchdog and independent stopping serve all three devices; retain 110 h."
       }
+    },
+    {
+      "key": "M06.6",
+      "stage": "M06",
+      "title": {
+        "ru": "CAN/TWAI на ESP32-S3: кадр, терминация, ошибки шины",
+        "en": "CAN/TWAI on ESP32-S3: frames, termination, bus errors"
+      },
+      "before": {
+        "learn": 4,
+        "build": 3,
+        "verify": 1
+      },
+      "pre_compression_learn": 4,
+      "after": {
+        "learn": 4,
+        "build": 3,
+        "verify": 1
+      },
+      "hours": 8,
+      "reason": "Редакция 4.9: CAN/TWAI — новая шина сверх UART/I2C/SPI из Beetroot М4; терминация и ошибки на двух узлах.",
+      "reason_en": "Revision 4.9: CAN/TWAI is a new bus beyond Beetroot module 4 UART/I2C/SPI; termination and errors on two nodes.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M06.7",
+      "stage": "M06",
+      "title": {
+        "ru": "Своя плата в KiCad: схема → PCB → Gerber → оживление стенда привода",
+        "en": "Own KiCad board: schematic → PCB → Gerber → actuator-rig bring-up"
+      },
+      "before": {
+        "learn": 8,
+        "build": 24,
+        "verify": 8
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 6,
+        "build": 18,
+        "verify": 6
+      },
+      "hours": 30,
+      "reason": "Редакция 4.9: собственная плата по образцу Beetroot М5 (KiCad/Gerber), уроки модуля зачтены частично; плата — под стенд M07, изготовление на стороне.",
+      "reason_en": "Revision 4.9: own board following Beetroot module 5 (KiCad/Gerber), module lessons partly credited; designed for the M07 rig, fabrication outsourced.",
+      "previous_stage_rationale": null
     },
     {
       "key": "M07.1",
@@ -1675,6 +1767,75 @@
       }
     },
     {
+      "key": "M20.1",
+      "stage": "M20",
+      "title": {
+        "ru": "EKF на IMU поверх M11: предсказание, ковариация, одна проверка наблюдаемости",
+        "en": "EKF over M11 IMU fusion: prediction, covariance, one observability check"
+      },
+      "before": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 10,
+        "verify": 4
+      },
+      "hours": 22,
+      "reason": "Редакция 4.9: EKF поверх M11 на записанном отказе; полный D_STATE остаётся elective.",
+      "reason_en": "Revision 4.9: EKF over M11 on a recorded failure; full D_STATE remains elective.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M20.2",
+      "stage": "M20",
+      "title": {
+        "ru": "LQR против PID на одном суставе: модель, полюса, насыщение",
+        "en": "LQR vs PID on one joint: model, poles, saturation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 4
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 4
+      },
+      "hours": 18,
+      "reason": "Редакция 4.9: LQR против PID на одном суставе/стенде из M10.",
+      "reason_en": "Revision 4.9: LQR vs PID on one M10 joint/rig.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M20.3",
+      "stage": "M20",
+      "title": {
+        "ru": "MPC малого горизонта и постановка QP для распределения сил",
+        "en": "Small-horizon MPC and QP formulation for force distribution"
+      },
+      "before": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "pre_compression_learn": 2,
+      "after": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "hours": 4,
+      "reason": "Редакция 4.9: малый MPC и QP-постановка для двух опор; полные D_FORCE/D_MPC — elective.",
+      "reason_en": "Revision 4.9: small MPC and QP formulation for two supports; full D_FORCE/D_MPC elective.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M13.1",
       "stage": "M13",
       "title": {
@@ -1803,6 +1964,98 @@
         "ru": "86 ч сохраняют реальную аппаратную границу и проверку физики. Установка уже выполнена в M01; вся нога и её драйвер уже созданы в L1; сборка четырёхногой модели и генератор походки здесь повторно не оплачиваются. Добавлен отдельный вводный практикум: 16 ч; оценка предполагает готовую инфраструктуру предыдущих заданий.",
         "en": "The 86 h retain the real hardware boundary and physics checks. M01 owns installation; L1 owns the leg and driver; the four-leg model and gait generator are not counted again here. A separate introductory lab adds 16 h, assuming the preceding tasks provide working infrastructure."
       }
+    },
+    {
+      "key": "M13.6",
+      "stage": "M13",
+      "title": {
+        "ru": "Сравнительный стенд PyBullet и MuJoCo: контакт, трение, один и тот же URDF",
+        "en": "PyBullet/MuJoCo comparison bench: contact, friction, same URDF"
+      },
+      "before": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 8,
+        "verify": 2
+      },
+      "hours": 16,
+      "reason": "Редакция 4.9: PyBullet/MuJoCo — короткий сравнительный контактный стенд на том же URDF; Isaac/Webots только таблицей.",
+      "reason_en": "Revision 4.9: PyBullet/MuJoCo short contact comparison on the same URDF; Isaac/Webots table only.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.1",
+      "stage": "M15",
+      "title": {
+        "ru": "Карты и планировщики с нуля: occupancy grid, A*, potential fields",
+        "en": "Maps and planners from scratch: occupancy grid, A*, potential fields"
+      },
+      "before": {
+        "learn": 10,
+        "build": 7,
+        "verify": 3
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 7,
+        "verify": 3
+      },
+      "hours": 20,
+      "reason": "Редакция 4.9: свои A* и potential fields на гриде; локальный минимум воспроизведён.",
+      "reason_en": "Revision 4.9: own A* and potential fields on a grid; local minimum reproduced.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.2",
+      "stage": "M15",
+      "title": {
+        "ru": "2D SLAM и AMCL в Gazebo: карта, локализация, ошибка траектории",
+        "en": "2D SLAM and AMCL in Gazebo: map, localisation, trajectory error"
+      },
+      "before": {
+        "learn": 8,
+        "build": 14,
+        "verify": 6
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 14,
+        "verify": 6
+      },
+      "hours": 28,
+      "reason": "Редакция 4.9: slam_toolbox + AMCL в симуляции с таблицей ошибок траектории.",
+      "reason_en": "Revision 4.9: slam_toolbox + AMCL in simulation with a trajectory-error table.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M15.3",
+      "stage": "M15",
+      "title": {
+        "ru": "Nav2 delivery-demo: goal в три точки, динамическое препятствие, recovery",
+        "en": "Nav2 delivery demo: goals in three rooms, dynamic obstacle, recovery"
+      },
+      "before": {
+        "learn": 1,
+        "build": 4,
+        "verify": 2
+      },
+      "pre_compression_learn": 1,
+      "after": {
+        "learn": 1,
+        "build": 4,
+        "verify": 2
+      },
+      "hours": 7,
+      "reason": "Редакция 4.9: Nav2 delivery-демо с динамическим препятствием и recovery.",
+      "reason_en": "Revision 4.9: Nav2 delivery demo with a dynamic obstacle and recovery.",
+      "previous_stage_rationale": null
     },
     {
       "key": "A1.1",
@@ -2500,6 +2753,98 @@
       }
     },
     {
+      "key": "D1S.1",
+      "stage": "D1S",
+      "title": {
+        "ru": "Два бипед-модуля с колёсами в симуляции: кинематика ноги с колесом, стыковка",
+        "en": "Two wheeled biped modules in simulation: wheel-leg kinematics, docking"
+      },
+      "before": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 20,
+        "verify": 6
+      },
+      "hours": 36,
+      "reason": "Редакция 4.9: два колёсно-шагающих модуля и стыковка в симуляции по образцу DDT D1.",
+      "reason_en": "Revision 4.9: two wheel-legged modules and docking in simulation modelled on DDT D1.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "D1S.2",
+      "stage": "D1S",
+      "title": {
+        "ru": "Слияние с BOX-модулем: удлинённая платформа и переноска груза в симуляции",
+        "en": "Merging with a BOX module: elongated platform and cargo in simulation"
+      },
+      "before": {
+        "learn": 6,
+        "build": 14,
+        "verify": 4
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 14,
+        "verify": 4
+      },
+      "hours": 24,
+      "reason": "Редакция 4.9: слияние с BOX-модулем и совместная координация в симуляции.",
+      "reason_en": "Revision 4.9: merging with a BOX module and joint coordination in simulation.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "D1P.1",
+      "stage": "D1P",
+      "title": {
+        "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
+        "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+      },
+      "before": {
+        "learn": 8,
+        "build": 34,
+        "verify": 8
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 34,
+        "verify": 8
+      },
+      "hours": 50,
+      "reason": "Редакция 4.9: один физический бипед-модуль на приводах M07, баланс в страховочной раме.",
+      "reason_en": "Revision 4.9: one physical biped module on M07 actuators, balance in a safety frame.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "D1P.2",
+      "stage": "D1P",
+      "title": {
+        "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
+        "en": "Docking interface and two-module merge on a stand"
+      },
+      "before": {
+        "learn": 6,
+        "build": 24,
+        "verify": 10
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 24,
+        "verify": 10
+      },
+      "hours": 40,
+      "reason": "Редакция 4.9: стенд стыковки второго модуля/BOX: питание, шина, совместная поза.",
+      "reason_en": "Revision 4.9: docking stand for a second module/BOX: power, bus, joint pose.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M16.1",
       "stage": "M16",
       "title": {
@@ -2751,6 +3096,52 @@
       }
     },
     {
+      "key": "M17.4",
+      "stage": "M17",
+      "title": {
+        "ru": "Vision grasp pipeline: поза объекта → выбор grasp → MoveIt → проверка удержания",
+        "en": "Vision grasp pipeline: object pose → grasp choice → MoveIt → retention check"
+      },
+      "before": {
+        "learn": 8,
+        "build": 16,
+        "verify": 6
+      },
+      "pre_compression_learn": 8,
+      "after": {
+        "learn": 8,
+        "build": 16,
+        "verify": 6
+      },
+      "hours": 30,
+      "reason": "Редакция 4.9: полный vision grasp pipeline в симуляции поверх M14/DL и M16; таксономия отказов обязательна.",
+      "reason_en": "Revision 4.9: full vision grasp pipeline in simulation over M14/DL and M16; failure taxonomy required.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M17.5",
+      "stage": "M17",
+      "title": {
+        "ru": "Устойчивость захвата: повторные попытки и границы данных",
+        "en": "Grasp robustness: repeated trials and data boundaries"
+      },
+      "before": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "pre_compression_learn": 2,
+      "after": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "hours": 4,
+      "reason": "Редакция 4.9: 25+ повторных попыток и явная граница применимости вместо единичного успеха.",
+      "reason_en": "Revision 4.9: 25+ repeated trials and an explicit applicability boundary instead of a single success.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M14.1",
       "stage": "M14",
       "title": {
@@ -2855,6 +3246,52 @@
       }
     },
     {
+      "key": "M14.5",
+      "stage": "M14",
+      "title": {
+        "ru": "DL-восприятие: detection/segmentation/pose на pretrained моделях против классики M14.2",
+        "en": "DL perception: detection/segmentation/pose with pretrained models vs the M14.2 classic baseline"
+      },
+      "before": {
+        "learn": 14,
+        "build": 18,
+        "verify": 8
+      },
+      "pre_compression_learn": 14,
+      "after": {
+        "learn": 14,
+        "build": 18,
+        "verify": 8
+      },
+      "hours": 40,
+      "reason": "Редакция 4.9: DL-восприятие на pretrained моделях против классики M14.2, метрики на CPU и негативные сценарии.",
+      "reason_en": "Revision 4.9: DL perception with pretrained models against the M14.2 classic baseline, CPU metrics and negative scenes.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M14.6",
+      "stage": "M14",
+      "title": {
+        "ru": "Глубина и 3D: RGB-D/point cloud (Open3D) и ball-tracking гейт",
+        "en": "Depth and 3D: RGB-D/point cloud (Open3D) and ball-tracking gate"
+      },
+      "before": {
+        "learn": 3,
+        "build": 4,
+        "verify": 1
+      },
+      "pre_compression_learn": 3,
+      "after": {
+        "learn": 3,
+        "build": 4,
+        "verify": 1
+      },
+      "hours": 8,
+      "reason": "Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт (Roadmap 4.8–4.9) поверх классической калибровки.",
+      "reason_en": "Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate (Roadmap 4.8–4.9) over the classic calibration.",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "M18.1",
       "stage": "M18",
       "title": {
@@ -2957,6 +3394,75 @@
         "ru": "70 ч используют готовую камеру, область интереса, ROS и измерения M14. Новые задачи — постановка задачи машинного обучения, подготовка данных, обучение и оценка. Отсутствие улучшения относительно классического метода — допустимый научно корректный результат; слабую модель нельзя считать готовой системой управления.",
         "en": "The 70 h reuse M14 camera, ROIs, ROS and measurements. New work is ML formulation, dataset discipline, training and evaluation. Failure to beat the classical method is a valid result, not a reason to present a weak model as a qualified controller."
       }
+    },
+    {
+      "key": "M21.1",
+      "stage": "M21",
+      "title": {
+        "ru": "PPO: Pendulum → Reacher, reward design и оценка 20–50 трайалов",
+        "en": "PPO: Pendulum → Reacher, reward design and 20–50-trial evaluation"
+      },
+      "before": {
+        "learn": 10,
+        "build": 14,
+        "verify": 6
+      },
+      "pre_compression_learn": 10,
+      "after": {
+        "learn": 10,
+        "build": 14,
+        "verify": 6
+      },
+      "hours": 30,
+      "reason": "Редакция 4.9: PPO Pendulum→Reacher, reward и held-out оценка на 20–50 трайалах.",
+      "reason_en": "Revision 4.9: PPO Pendulum→Reacher, reward design and held-out evaluation over 20–50 trials.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.2",
+      "stage": "M21",
+      "title": {
+        "ru": "Imitation learning в симуляции: BC и одна итерация DAgger",
+        "en": "Imitation learning in simulation: BC and one DAgger iteration"
+      },
+      "before": {
+        "learn": 6,
+        "build": 12,
+        "verify": 4
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 12,
+        "verify": 4
+      },
+      "hours": 22,
+      "reason": "Редакция 4.9: BC и одна DAgger-итерация в симуляции против классического контроллера.",
+      "reason_en": "Revision 4.9: BC and one DAgger iteration in simulation against the classic controller.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M21.3",
+      "stage": "M21",
+      "title": {
+        "ru": "VLA/VLM обзорный лаб: grounding по тексту и LLM-планировщик",
+        "en": "VLA/VLM overview lab: text grounding and an LLM planner"
+      },
+      "before": {
+        "learn": 6,
+        "build": 2,
+        "verify": 0
+      },
+      "pre_compression_learn": 6,
+      "after": {
+        "learn": 6,
+        "build": 2,
+        "verify": 0
+      },
+      "hours": 8,
+      "reason": "Редакция 4.9: VLA/VLM только обзор и инференс готовой модели; обучения VLA нет.",
+      "reason_en": "Revision 4.9: VLA/VLM overview and ready-model inference only; no VLA training.",
+      "previous_stage_rationale": null
     },
     {
       "key": "A3.1",
@@ -3201,6 +3707,52 @@
       }
     },
     {
+      "key": "M24.5",
+      "stage": "M24",
+      "title": {
+        "ru": "Страницы проектов и демо-видео по каждому устройству",
+        "en": "Project pages and a demo video per device"
+      },
+      "before": {
+        "learn": 2,
+        "build": 12,
+        "verify": 6
+      },
+      "pre_compression_learn": 2,
+      "after": {
+        "learn": 2,
+        "build": 12,
+        "verify": 6
+      },
+      "hours": 20,
+      "reason": "Редакция 4.9: страница проекта и демо-видео 30–90 с на каждое устройство по формату Roadmap 9.3, а не один пакет в конце.",
+      "reason_en": "Revision 4.9: a project page and 30–90 s demo video per device in Roadmap 9.3 format, not one end-of-programme package.",
+      "previous_stage_rationale": null
+    },
+    {
+      "key": "M24.6",
+      "stage": "M24",
+      "title": {
+        "ru": "Резюме, интервью и чеклист ответственности",
+        "en": "Resume, interview prep and responsibility checklist"
+      },
+      "before": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "pre_compression_learn": 2,
+      "after": {
+        "learn": 2,
+        "build": 1,
+        "verify": 1
+      },
+      "hours": 4,
+      "reason": "Редакция 4.9: резюме/интервью на своих артефактах и чеклист безопасности/этики (Roadmap 9.5–9.7).",
+      "reason_en": "Revision 4.9: resume/interview answers from own artefacts and a safety/ethics checklist (Roadmap 9.5–9.7).",
+      "previous_stage_rationale": null
+    },
+    {
       "key": "G4.1",
       "stage": "G4",
       "title": {
@@ -3223,6 +3775,5 @@
       "reason_en": "Make the final decision using the evidence already collected across all projects.",
       "previous_stage_rationale": null
     }
-  ],
-  "materials_revision": "4.8"
+  ]
 }

@@ -1,15 +1,15 @@
 {
   "version": "1.1",
-  "updated_on": "2026-11-13",
+  "updated_on": "2026-12-26",
   "decision": {
-    "ru": "Сохранить три устройства и полный объём основной программы редакции 4.8 с плановым завершением 31.12.2027. Автономная инспекция — отдельное продолжение в 2028 году после приёмки G4; в обязательные часы 2027 года не входит.",
-    "en": "Retain all three devices and the full revision 4.8 core programme, planned to finish on 31 December 2027. Autonomous inspection is a separate 2028 extension after G4 acceptance, outside the required 2027 hours."
+    "ru": "Сохранить три устройства и полный объём основной программы редакции 4.9 с плановым завершением 23.06.2028. Автономная инспекция — отдельное продолжение в 2028 году после приёмки G4; в обязательные часы 2027 года не входит.",
+    "en": "Retain all three devices and the full revision 4.9 core programme, planned to finish on 23 June 2028. Autonomous inspection is a separate 2028 extension after G4 acceptance, outside the required 2027 hours."
   },
   "title": {
     "ru": "Автономный гексапод для инспекции помещения",
     "en": "Autonomous hexapod for indoor inspection"
   },
-  "start": "2028-01-03",
+  "start": "2028-06-26",
   "daily_minutes": 400,
   "workdays": [
     0,
@@ -49,7 +49,7 @@
         "en": "PASS: synchronized sensor recordings; the fully loaded hexapod retains its accepted operating envelope; command loss triggers a verified stop. Otherwise HOLD until the hardware configuration is corrected."
       },
       "planned_calendar": {
-        "start": "2028-01-03",
+        "start": "2028-06-26",
         "end": "2028-01-07",
         "start_day_offset_minutes": 0,
         "end_day_offset_minutes": 400
@@ -316,7 +316,7 @@
     "gate_planned_finish": "2027-12-31",
     "gate_acceptance_verified": false,
     "note": {
-      "ru": "Снимок планового календаря, не подтверждение выполнения. После 2 591 ч 40 мин основной работы до конца 2027 года остаётся 0 ч запаса. Резерв продолжения не является резервом основной программы.",
+      "ru": "Снимок планового календаря, не подтверждение выполнения. После 3 072 ч 40 мин основной работы до 23.06.2028 остаётся буфер 567 ч 20 мин до дедлайна 30.09.2028. Резерв продолжения не является резервом основной программы.",
       "en": "Planning-calendar snapshot, not evidence of completion. The 2,591 h 40 min core workload leaves zero buffer through the end of 2027. The extension buffer is separate from the core programme."
     }
   },

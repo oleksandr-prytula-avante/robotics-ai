@@ -1,6 +1,6 @@
 {
-  "version": "4.8",
-  "checked_on": "2026-12-04",
+  "version": "4.9",
+  "checked_on": "2026-12-26",
   "references": [
     {
       "id": "dev-cpp",
@@ -3163,11 +3163,11 @@
           }
         }
       ],
-      "learn_hours": 56,
+      "learn_hours": 41,
       "study_units": [
         {
           "task": "M04.1",
-          "hours": 26,
+          "hours": 12,
           "sources": [
             "H-KUPHALDT"
           ],
@@ -3182,7 +3182,7 @@
         },
         {
           "task": "M04.2",
-          "hours": 10,
+          "hours": 6,
           "sources": [
             "H-KUPHALDT"
           ],
@@ -3224,6 +3224,21 @@
             "ru": "Наложение спектров, АЦП и временные метки; один причинный фильтр на синтетическом или готовом журнале с обоснованной настройкой и проверками NaN и пропусков. Базовое FFT показывает наложение спектров; комплементарная оценка наклона — только краткая иллюстрация. Реальный IMU появляется в M06, его калибровка — в M03, рабочий AHRS и физическая проверка крена и тангажа — в M11.",
             "en": "Aliasing/ADC/timestamps; one causal filter on synthetic or supplied logs with justified tuning and NaN/gap recovery. Basic FFT illustrates aliasing; complementary tilt is only a brief illustration. M06 introduces the actual IMU, M03 calibrates it, and M11 owns operational AHRS and physical roll/pitch PASS."
           }
+        },
+        {
+          "task": "M04.5",
+          "hours": 3,
+          "sources": [
+            "H-KUPHALDT"
+          ],
+          "focus": {
+            "ru": "Мини-робот избегания препятствий на ESP32 (ранний гейт)",
+            "en": "Obstacle-avoiding mini-robot on ESP32 (early gate)"
+          },
+          "mastery_check": {
+            "ru": "Двухколёсное шасси, ультразвук 20 Гц, стоп/поворот при <25 см, e-stop и low-battery, лог в Python и демо-видео. GPIO/PWM/ADC из Beetroot модулей 1–3 не повторяются.",
+            "en": "Two-wheel chassis, ultrasonic at 20 Hz, stop/turn below 25 cm, e-stop and low-battery warning, Python log and demo video. GPIO/PWM/ADC from Beetroot modules 1–3 are credited, not repeated."
+          }
         }
       ],
       "study_policy": {
@@ -3255,7 +3270,7 @@
           }
         }
       ],
-      "learn_hours": 64,
+      "learn_hours": 74,
       "study_units": [
         {
           "task": "M05.1",
@@ -3341,6 +3356,23 @@
             "ru": "FDM-образцы в двух ориентациях, измеренные нагрузка/прогиб/остаточная деформация, пассивная сборка и критическая ревизия. FEA не заменяет этот физический тест.",
             "en": "FDM coupons in two orientations, measured load/deflection/permanent set, passive assembly and a critical revision. FEA does not replace this physical test."
           }
+        },
+        {
+          "task": "M05.6",
+          "hours": 10,
+          "sources": [
+            "H-FREECAD",
+            "H-ROY",
+            "H-SLOCUM"
+          ],
+          "focus": {
+            "ru": "Материалы, производство и GD&T: выбор алюминий/пластик по расчёту",
+            "en": "Materials, manufacturing and GD&T: choosing aluminium vs plastic by calculation"
+          },
+          "mastery_check": {
+            "ru": "Сравнение PETG/PLA и алюминиевых профилей/листа по жёсткости, массе и цене; посадки и допуски (GD&T-минимум) на чертеже; решение о материале каждой детали после заморозки массы/момента D1. Изготовление алюминия — заказ CNC/лазерной резки на стороне.",
+            "en": "Compare PETG/PLA with aluminium profiles/sheet by stiffness, mass and cost; fits and tolerances (GD&T minimum) on drawings; decide each part material after the D1 mass/torque freeze. Aluminium fabrication is outsourced CNC/cutting."
+          }
         }
       ],
       "study_policy": {
@@ -3358,11 +3390,11 @@
           }
         }
       ],
-      "learn_hours": 38,
+      "learn_hours": 36,
       "study_units": [
         {
           "task": "M06.1",
-          "hours": 9,
+          "hours": 5,
           "sources": [
             "H-IDF"
           ],
@@ -3377,7 +3409,7 @@
         },
         {
           "task": "M06.2",
-          "hours": 12,
+          "hours": 6,
           "sources": [
             "H-IDF"
           ],
@@ -3407,7 +3439,7 @@
         },
         {
           "task": "M06.4",
-          "hours": 9,
+          "hours": 7,
           "sources": [
             "H-IDF"
           ],
@@ -3433,6 +3465,36 @@
           "mastery_check": {
             "ru": "Состояния BOOT/DISARMED/ARMED/FAULT, явное повторное разрешение привода, пройденные проверки F1–F10, независимая остановка и физическое измерение состояния выхода при зависании.",
             "en": "BOOT/DISARMED/ARMED/FAULT, explicit re-arming, F1–F10 evidence, independent stopping and measured physical output during a hang."
+          }
+        },
+        {
+          "task": "M06.6",
+          "hours": 4,
+          "sources": [
+            "H-IDF"
+          ],
+          "focus": {
+            "ru": "CAN/TWAI на ESP32-S3: кадр, терминация, ошибки шины",
+            "en": "CAN/TWAI on ESP32-S3: frames, termination, bus errors"
+          },
+          "mastery_check": {
+            "ru": "Два узла на CAN 500 кбит/с с терминаторами 120 Ом: отправка/приём кадров, счётчики ошибок, реакция на отключённый узел. UART/I2C/SPI зачтены из Beetroot модуля 4 и не повторяются лабораторно.",
+            "en": "Two nodes on 500 kbit/s CAN with 120 ohm terminators: frame TX/RX, error counters, response to a disconnected node. UART/I2C/SPI are credited from Beetroot module 4 and not repeated as labs."
+          }
+        },
+        {
+          "task": "M06.7",
+          "hours": 6,
+          "sources": [
+            "H-IDF"
+          ],
+          "focus": {
+            "ru": "Своя плата в KiCad: схема → PCB → Gerber → оживление стенда привода",
+            "en": "Own KiCad board: schematic → PCB → Gerber → actuator-rig bring-up"
+          },
+          "mastery_check": {
+            "ru": "Принципиальная схема с защитой, трассировка с DRC и разделением аналоговых/цифровых цепей, Gerber в производство, прошивка и измеренная проверка готовой платы (питание, одна шина, watchdog). Опорный источник — Beetroot модуль 5, плата делается под задачи M07.",
+            "en": "Schematic with protection, routing with DRC and analogue/digital separation, Gerber to fabrication, flashing and measured bring-up (power, one bus, watchdog). Beetroot module 5 is the reference; the board is designed for M07 rig tasks."
           }
         }
       ],
@@ -4291,7 +4353,7 @@
           }
         }
       ],
-      "learn_hours": 27,
+      "learn_hours": 33,
       "study_units": [
         {
           "task": "M13.1",
@@ -4375,6 +4437,23 @@
           "mastery_check": {
             "ru": "В существующем симуляторе исследовать одну стопу: касание, удержание, начало скольжения и отрыв. Записать нормальную/касательную реакции, проникновение и импульс; сравнить dt и dt/2, два коэффициента трения и две жёсткости контакта, если параметр доступен. Проверить простой эталон mg и порог скольжения μN; объяснить отличия силы от импульса и жёсткого контакта от податливого. Результат — воспроизводимый сценарий и границы достоверности. Новый физический движок и собственный решатель ударов не входят.",
             "en": "In the existing simulator, study one foot touching down, sticking, beginning to slide and lifting off. Log normal/tangential reactions, penetration and impulse; compare dt with dt/2, two friction coefficients and two contact stiffnesses where configurable. Check simple mg and mu*N references; distinguish force from impulse and rigid from compliant contact. Deliver a reproducible scenario and validity limits. No second physics engine or custom impact solver."
+          }
+        },
+        {
+          "task": "M13.6",
+          "hours": 6,
+          "sources": [
+            "SW03",
+            "SW02",
+            "math-contact"
+          ],
+          "focus": {
+            "ru": "Сравнительный стенд PyBullet и MuJoCo: контакт, трение, один и тот же URDF",
+            "en": "PyBullet/MuJoCo comparison bench: contact, friction, same URDF"
+          },
+          "mastery_check": {
+            "ru": "Одна нога/маятник в PyBullet и MuJoCo: приложение силы, шаг интегрирования, трение контакта; расхождения с Gazebo-HIL зафиксированы в журнале. Isaac Sim/Webots — только сравнительная таблица без установки.",
+            "en": "One leg/pendulum in PyBullet and MuJoCo: applied force, integration step, contact friction; divergences from Gazebo-HIL are logged. Isaac Sim/Webots are a comparison table only, not installed."
           }
         }
       ],
@@ -5282,7 +5361,7 @@
           }
         }
       ],
-      "learn_hours": 5,
+      "learn_hours": 15,
       "study_units": [
         {
           "task": "M17.1",
@@ -5331,6 +5410,38 @@
             "ru": "Оператор видит цель/режим, отдельно разрешает исполнение и может отменить. Неподтверждённый объект, неизвестный объект/отклонение и восстановленная старая команда не запускают движение.",
             "en": "The operator sees target/mode, separately authorizes execution and can cancel. Unconfirmed objects, unknown/reject and recovered old commands do not initiate motion."
           }
+        },
+        {
+          "task": "M17.4",
+          "hours": 8,
+          "sources": [
+            "safety-standards",
+            "SW08"
+          ],
+          "focus": {
+            "ru": "Vision grasp pipeline: поза объекта → выбор grasp → MoveIt → проверка удержания",
+            "en": "Vision grasp pipeline: object pose → grasp choice → MoveIt → retention check"
+          },
+          "mastery_check": {
+            "ru": "End-to-end в симуляции: поза из M14/DL, top-grasp + сэмплирование альтернатив, планирование MoveIt, закрытие захвата, проверка силой/зрением, таксономия отказов (поза, clutter, прозрачный объект).",
+            "en": "End-to-end in simulation: pose from M14/DL, top-grasp plus sampled alternatives, MoveIt planning, gripper close, force/vision retention check, failure taxonomy (pose, clutter, transparent object)."
+          }
+        },
+        {
+          "task": "M17.5",
+          "hours": 2,
+          "sources": [
+            "safety-standards",
+            "SW08"
+          ],
+          "focus": {
+            "ru": "Устойчивость захвата: повторные попытки и границы данных",
+            "en": "Grasp robustness: repeated trials and data boundaries"
+          },
+          "mastery_check": {
+            "ru": "25+ повторных попыток на изменяющихся позах; доля успеха, причины отказов и явная граница применимости (какие объекты/освещение не поддерживаются).",
+            "en": "25+ repeated trials at varied poses; success rate, failure causes and an explicit applicability boundary (unsupported objects/lighting)."
+          }
         }
       ],
       "study_policy": {
@@ -5366,7 +5477,7 @@
         "ru": "Szeliski, 2-е издание, — дополнительное объяснение геометрии камеры в каталоге. Авторский PDF требует формы; покупка или доступ к этой книге не блокируют этап.",
         "en": "Szeliski, second edition, is an optional camera-geometry explanation in the catalog. The author PDF requires a form; purchase or access to that book does not block this stage."
       },
-      "learn_hours": 16,
+      "learn_hours": 33,
       "study_units": [
         {
           "task": "M14.1",
@@ -5432,6 +5543,38 @@
           "mastery_check": {
             "ru": "Результат ROS содержит измерение, оценку качества, временную метку и версию калибровки. Устаревшие данные, пустой кадр, плохая калибровка или отсутствие объекта не вызывают движения. M18 использует те же области интереса и журналы.",
             "en": "ROS output carries measurement, quality, timestamp and calibration version; stale/empty frames, bad calibration or no object never create motion. M18 reuses the same ROIs and logs."
+          }
+        },
+        {
+          "task": "M14.5",
+          "hours": 14,
+          "sources": [
+            "SW05",
+            "SW14"
+          ],
+          "focus": {
+            "ru": "DL-восприятие: detection/segmentation/pose на pretrained моделях против классики M14.2",
+            "en": "DL perception: detection/segmentation/pose with pretrained models vs the M14.2 classic baseline"
+          },
+          "mastery_check": {
+            "ru": "Pretrained детектор (OpenCV DNN/Ultralytics), одна сегментация и один pose-трекер на записанных сценах робота; метрики precision/recall/IoU и latency на CPU в сравнении с классическим методом M14.2, включая отказ на негативном сценарии.",
+            "en": "A pretrained detector (OpenCV DNN/Ultralytics), one segmentation model and one pose tracker on recorded robot scenes; precision/recall/IoU and CPU latency compared with the M14.2 classic method, including a negative-scene refusal."
+          }
+        },
+        {
+          "task": "M14.6",
+          "hours": 3,
+          "sources": [
+            "SW05",
+            "SW14"
+          ],
+          "focus": {
+            "ru": "Глубина и 3D: RGB-D/point cloud (Open3D) и ball-tracking гейт",
+            "en": "Depth and 3D: RGB-D/point cloud (Open3D) and ball-tracking gate"
+          },
+          "mastery_check": {
+            "ru": "Проекция глубины в 3D, downsample, удаление пола, кластеризация объектов; поверх — цветовой ball-tracking на колёсной платформе симуляции/железа с ошибкой по центру кадра при разном освещении.",
+            "en": "Depth-to-3D projection, downsampling, floor removal, object clustering; on top, colour ball-tracking on a simulated/hardware wheeled platform with centre-error logging under varied lighting."
           }
         }
       ],
@@ -5686,7 +5829,7 @@
           }
         }
       ],
-      "learn_hours": 2,
+      "learn_hours": 6,
       "study_units": [
         {
           "task": "M24.2",
@@ -5717,6 +5860,406 @@
             "ru": "Один понятный README/демо-пакет с принятыми критериями, ошибками, ограничениями и следующими направлениями; кратко объяснить основные инженерные решения. Выбрать один основной проект и самостоятельно объяснить C++-владение/потоки, TF/time/QoS, кинематику, реальный отказ и ML-разбиения; включить краткое техническое описание на английском.",
             "en": "One clear README/demo package with accepted criteria, failures, limits and next directions; concisely explain the principal engineering decisions. Choose one flagship project and independently explain C++ ownership/concurrency, TF/time/QoS, kinematics, an actual failure and ML splits; include a concise technical explanation in English."
           }
+        },
+        {
+          "task": "M24.5",
+          "hours": 2,
+          "sources": [
+            "systems-nasa"
+          ],
+          "focus": {
+            "ru": "Страницы проектов и демо-видео по каждому устройству",
+            "en": "Project pages and a demo video per device"
+          },
+          "mastery_check": {
+            "ru": "Каждое устройство (нога M22, манипулятор A3, хвост T3, D1-модуль) имеет страницу: видео 30–90 с сверху, системная диаграмма, BOM/схема, README с запуском, результаты и отказы, уроки. Формат — Roadmap 9.3.",
+            "en": "Each device (M22 leg platform, A3 arm, T3 tail, D1 module) has a page: 30–90 s video on top, system diagram, BOM/wiring, runnable README, results and failures, lessons. Format per Roadmap 9.3."
+          }
+        },
+        {
+          "task": "M24.6",
+          "hours": 2,
+          "sources": [
+            "systems-nasa"
+          ],
+          "focus": {
+            "ru": "Резюме, интервью и чеклист ответственности",
+            "en": "Resume, interview prep and responsibility checklist"
+          },
+          "mastery_check": {
+            "ru": "Резюме под Robotics & AI роли; ответы на вопросы Roadmap 9.7 на своих артефактах; чеклист безопасности/этики: e-stop, лимиты, приватность камер, bias в восприятии, dual-use и применимые нормы.",
+            "en": "Resume targeted at Robotics & AI roles; Roadmap 9.7 interview answers grounded in own artefacts; safety/ethics checklist: e-stop, limits, camera privacy, perception bias, dual-use and applicable standards."
+          }
+        }
+      ],
+      "study_policy": {
+        "ru": "Часы блоков ниже уже входят в изучение этапа. Чтение, разбор и самостоятельное объяснение делят эти часы; реализация и испытания выполняются в существующих заданиях. Полные книги не добавляются.",
+        "en": "The units below already occupy stage learning hours, shared by reading, worked examples and independent explanation. Implementation/trials remain in existing tasks; no complete books are added."
+      }
+    },
+    "M15": {
+      "readings": [
+        {
+          "ref": "SW01",
+          "selection": {
+            "ru": "Jazzy: QoS, TF, nav2-совместимые сообщения и launch; только нужные разделы для симулятора.",
+            "en": "Jazzy: QoS, TF, Nav2-compatible messages and launch; only the sections needed for the simulator."
+          }
+        },
+        {
+          "ref": "math-probabilistic-robotics",
+          "selection": {
+            "ru": "SLAM, Monte Carlo localisation (AMCL) и occupancy grid: постановка и предположения.",
+            "en": "SLAM, Monte Carlo localisation (AMCL) and occupancy grids: formulation and assumptions."
+          }
+        },
+        {
+          "ref": "SW07",
+          "selection": {
+            "ru": "A*, potential fields и global/local planning: сравнение и локальные минимумы.",
+            "en": "A*, potential fields and global/local planning: comparison and local minima."
+          }
+        },
+        {
+          "ref": "SW03",
+          "selection": {
+            "ru": "Gazebo Harmonic: мир, лидар, мост к ROS 2 и телеоперация.",
+            "en": "Gazebo Harmonic: world, lidar, ROS 2 bridge and teleoperation."
+          }
+        }
+      ],
+      "learn_hours": 19,
+      "study_units": [
+        {
+          "task": "M15.1",
+          "hours": 10,
+          "sources": [
+            "math-probabilistic-robotics"
+          ],
+          "focus": {
+            "ru": "Карты и планировщики с нуля: occupancy grid, A*, potential fields",
+            "en": "Maps and planners from scratch: occupancy grid, A*, potential fields"
+          },
+          "mastery_check": {
+            "ru": "Свои A* (с диагоналями) и potential-field на гриде с визуализацией; локальный минимум potential field воспроизведён и объяснён. Дифференциальный привод — уравнениями Roadmap 5.9/Handbook 10.",
+            "en": "Own A* (with diagonals) and potential field on a grid with visualisation; the potential-field local minimum is reproduced and explained. Differential drive per Roadmap 5.9 / Handbook 10."
+          }
+        },
+        {
+          "task": "M15.2",
+          "hours": 8,
+          "sources": [
+            "SW01",
+            "SW03"
+          ],
+          "focus": {
+            "ru": "2D SLAM и AMCL в Gazebo: карта, локализация, ошибка траектории",
+            "en": "2D SLAM and AMCL in Gazebo: map, localisation, trajectory error"
+          },
+          "mastery_check": {
+            "ru": "slam_toolbox строит карту симуляторного помещения, AMCL локализуется на сохранённой карте (particle filter); таблица ошибок траектории против ground truth и условия потери позиции.",
+            "en": "slam_toolbox builds a map of a simulated room; AMCL localises on the saved map (particle filter); trajectory error table vs ground truth and loss-of-fix conditions."
+          }
+        },
+        {
+          "task": "M15.3",
+          "hours": 1,
+          "sources": [
+            "SW01",
+            "SW03"
+          ],
+          "focus": {
+            "ru": "Nav2 delivery-demo: goal в три точки, динамическое препятствие, recovery",
+            "en": "Nav2 delivery demo: goals in three rooms, dynamic obstacle, recovery"
+          },
+          "mastery_check": {
+            "ru": "URDF-робот с лидаром в Gazebo: телеоперация, автономный объезд, Nav2 goals в три комнаты, динамическое препятствие и recovery; экранное демо и разбор отказов. Полные G-SLAM/G-NAVIGATION — elective.",
+            "en": "URDF robot with lidar in Gazebo: teleoperation, autonomous avoidance, Nav2 goals to three rooms, a dynamic obstacle and recovery; screen demo and failure analysis. Full G-SLAM/G-NAVIGATION remain elective."
+          }
+        }
+      ],
+      "study_policy": {
+        "ru": "Часы блоков ниже уже входят в изучение этапа. Чтение, разбор и самостоятельное объяснение делят эти часы; реализация и испытания выполняются в существующих заданиях. Полные книги не добавляются.",
+        "en": "The units below already occupy stage learning hours, shared by reading, worked examples and independent explanation. Implementation/trials remain in existing tasks; no complete books are added."
+      }
+    },
+    "M20": {
+      "readings": [
+        {
+          "ref": "math-feedback",
+          "selection": {
+            "ru": "State-space, линеаризация, LQR и MPC: модель перед контроллером.",
+            "en": "State-space, linearisation, LQR and MPC: the model before the controller."
+          }
+        },
+        {
+          "ref": "math-labbe",
+          "selection": {
+            "ru": "Kalman/EKF по шагам на Python: predict/correct и ковариации.",
+            "en": "Step-by-step Kalman/EKF in Python: predict/correct and covariances."
+          }
+        },
+        {
+          "ref": "math-qp",
+          "selection": {
+            "ru": "CVXPY: постановка QP, ограничения и статус решателя для сил опоры.",
+            "en": "CVXPY: QP formulation, constraints and solver status for support forces."
+          }
+        }
+      ],
+      "learn_hours": 16,
+      "study_units": [
+        {
+          "task": "M20.1",
+          "hours": 8,
+          "sources": [
+            "math-labbe"
+          ],
+          "focus": {
+            "ru": "EKF на IMU поверх M11: предсказание, ковариация, одна проверка наблюдаемости",
+            "en": "EKF over M11 IMU fusion: prediction, covariance, one observability check"
+          },
+          "mastery_check": {
+            "ru": "Собственный EKF для крена/тангажа с ковариацией; сравнение с комплементарным фильтром M11 на записанном отказе (дрейф без ориентира). Полный D_STATE остаётся elective.",
+            "en": "Own EKF for roll/pitch with covariance; compared with the M11 complementary filter on a recorded failure (drift without a landmark). Full D_STATE remains elective."
+          }
+        },
+        {
+          "task": "M20.2",
+          "hours": 6,
+          "sources": [
+            "math-feedback"
+          ],
+          "focus": {
+            "ru": "LQR против PID на одном суставе: модель, полюса, насыщение",
+            "en": "LQR vs PID on one joint: model, poles, saturation"
+          },
+          "mastery_check": {
+            "ru": "Линеаризованная модель одного сустава, LQR через Riccati (готовый решатель), сравнение overshoot/усилие с PID M10 на том же стенде и в симуляции.",
+            "en": "Linearised one-joint model, LQR via a ready Riccati solver, overshoot/effort compared with M10 PID on the same rig and in simulation."
+          }
+        },
+        {
+          "task": "M20.3",
+          "hours": 2,
+          "sources": [
+            "math-qp",
+            "math-feedback"
+          ],
+          "focus": {
+            "ru": "MPC малого горизонта и постановка QP для распределения сил",
+            "en": "Small-horizon MPC and QP formulation for force distribution"
+          },
+          "mastery_check": {
+            "ru": "Одна задача MPC на конечном горизонте (малый горизонт, готовый решатель) и постановка QP для двух опор из M19-G с явными ограничениями; полный D_FORCE/D_MPC — elective.",
+            "en": "One finite-horizon MPC task (short horizon, ready solver) and the QP formulation for two-support force distribution from M19-G with explicit constraints; full D_FORCE/D_MPC remain elective."
+          }
+        }
+      ],
+      "study_policy": {
+        "ru": "Часы блоков ниже уже входят в изучение этапа. Чтение, разбор и самостоятельное объяснение делят эти часы; реализация и испытания выполняются в существующих заданиях. Полные книги не добавляются.",
+        "en": "The units below already occupy stage learning hours, shared by reading, worked examples and independent explanation. Implementation/trials remain in existing tasks; no complete books are added."
+      }
+    },
+    "M21": {
+      "readings": [
+        {
+          "ref": "SW09",
+          "selection": {
+            "ru": "PyTorch basics: тензоры, autograd и цикл обучения BC-политики.",
+            "en": "PyTorch basics: tensors, autograd and the BC training loop."
+          }
+        },
+        {
+          "ref": "il-aloha-act",
+          "selection": {
+            "ru": "ACT/ALOHA как ориентир данных и chunking; в ядре — только BC+DAgger в симуляции.",
+            "en": "ACT/ALOHA as a data/chunking reference; the core uses BC+DAgger in simulation only."
+          }
+        },
+        {
+          "ref": "il-lerobot-act",
+          "selection": {
+            "ru": "LeRobot: формат датасета эпизодов и подключение своего симулятора.",
+            "en": "LeRobot: episode dataset format and connecting your own simulator."
+          }
+        }
+      ],
+      "learn_hours": 22,
+      "study_units": [
+        {
+          "task": "M21.1",
+          "hours": 10,
+          "sources": [
+            "SW09"
+          ],
+          "focus": {
+            "ru": "PPO: Pendulum → Reacher, reward design и оценка 20–50 трайалов",
+            "en": "PPO: Pendulum → Reacher, reward design and 20–50-trial evaluation"
+          },
+          "mastery_check": {
+            "ru": "Gymnasium/SB3 PPO на Pendulum, затем Reacher (MuJoCo/Gazebo рука): награда как минус дистанция + штрафы, кривая обучения, randomised targets, success rate на held-out позициях и видео политики.",
+            "en": "Gymnasium/SB3 PPO on Pendulum, then Reacher (MuJoCo/Gazebo arm): reward as negative distance plus penalties, learning curve, randomised targets, held-out success rate and policy video."
+          }
+        },
+        {
+          "task": "M21.2",
+          "hours": 6,
+          "sources": [
+            "SW09",
+            "il-lerobot-act"
+          ],
+          "focus": {
+            "ru": "Imitation learning в симуляции: BC и одна итерация DAgger",
+            "en": "Imitation learning in simulation: BC and one DAgger iteration"
+          },
+          "mastery_check": {
+            "ru": "20+ демонстраций телеоперацией в симуляции (камера+суставы+действия синхронно), behaviour cloning (PyTorch MLP), одна DAgger-итерация с коррекцией ошибок; сравнение с классическим контроллером.",
+            "en": "20+ teleoperated demonstrations in simulation (synchronised camera/joints/actions), behaviour cloning (PyTorch MLP), one DAgger iteration correcting failures; compared with the classic controller."
+          }
+        },
+        {
+          "task": "M21.3",
+          "hours": 6,
+          "sources": [
+            "il-aloha-act"
+          ],
+          "focus": {
+            "ru": "VLA/VLM обзорный лаб: grounding по тексту и LLM-планировщик",
+            "en": "VLA/VLM overview lab: text grounding and an LLM planner"
+          },
+          "mastery_check": {
+            "ru": "Готовая VLM находит объект по текстовой инструкции на своих кадрах; LLM декомпозирует pick-and-deliver в шаги для M17. Обучение VLA не выполняется; diffusion/ACT остаются в D_IL elective.",
+            "en": "A ready VLM grounds an object from a text instruction on own frames; an LLM decomposes pick-and-deliver into M17 steps. No VLA training; diffusion/ACT stay in elective D_IL."
+          }
+        }
+      ],
+      "study_policy": {
+        "ru": "Часы блоков ниже уже входят в изучение этапа. Чтение, разбор и самостоятельное объяснение делят эти часы; реализация и испытания выполняются в существующих заданиях. Полные книги не добавляются.",
+        "en": "The units below already occupy stage learning hours, shared by reading, worked examples and independent explanation. Implementation/trials remain in existing tasks; no complete books are added."
+      }
+    },
+    "D1S": {
+      "readings": [
+        {
+          "ref": "SW03",
+          "selection": {
+            "ru": "Gazebo/MuJoCo-сцена модуля: URDF, масса, контакт колёс.",
+            "en": "Gazebo/MuJoCo module scene: URDF, mass, wheel contact."
+          }
+        },
+        {
+          "ref": "math-modern-robotics",
+          "selection": {
+            "ru": "Кинематика ноги с колесом и преобразования корпуса.",
+            "en": "Wheel-leg kinematics and body transforms."
+          }
+        },
+        {
+          "ref": "math-contact",
+          "selection": {
+            "ru": "Контакт и трение колеса/ноги при качении и шаге.",
+            "en": "Wheel/leg contact and friction in rolling and stepping."
+          }
+        }
+      ],
+      "learn_hours": 16,
+      "study_units": [
+        {
+          "task": "D1S.1",
+          "hours": 10,
+          "sources": [
+            "SW03",
+            "math-modern-robotics"
+          ],
+          "focus": {
+            "ru": "Два бипед-модуля с колёсами в симуляции: кинематика ноги с колесом, стыковка",
+            "en": "Two wheeled biped modules in simulation: wheel-leg kinematics, docking"
+          },
+          "mastery_check": {
+            "ru": "MuJoCo/Gazebo: модуль = корпус + 2 ноги с колёсными ступнями (direct-drive аналоги), баланс PID/LQR из M20; механический+электрический интерфейс стыковки и переконфигурация biped↔quadruped за один сценарий.",
+            "en": "MuJoCo/Gazebo: a module is a body plus two wheel-footed legs (direct-drive analogues), PID/LQR balance from M20; mechanical+electrical docking interface and biped↔quadruped reconfiguration in one scenario."
+          }
+        },
+        {
+          "task": "D1S.2",
+          "hours": 6,
+          "sources": [
+            "math-contact",
+            "SW03"
+          ],
+          "focus": {
+            "ru": "Слияние с BOX-модулем: удлинённая платформа и переноска груза в симуляции",
+            "en": "Merging with a BOX module: elongated platform and cargo in simulation"
+          },
+          "mastery_check": {
+            "ru": "Два модуля + грузовой ящик между ними: совместная походка/качение, координация модулей по CAN/Ethernet-шина в симуляции, сценарий «разошлись — объехали — состыковались».",
+            "en": "Two modules plus a cargo crate between them: joint gait/rolling, inter-module coordination over a simulated CAN/Ethernet bus, and a split–detour–redock scenario."
+          }
+        }
+      ],
+      "study_policy": {
+        "ru": "Часы блоков ниже уже входят в изучение этапа. Чтение, разбор и самостоятельное объяснение делят эти часы; реализация и испытания выполняются в существующих заданиях. Полные книги не добавляются.",
+        "en": "The units below already occupy stage learning hours, shared by reading, worked examples and independent explanation. Implementation/trials remain in existing tasks; no complete books are added."
+      }
+    },
+    "D1P": {
+      "readings": [
+        {
+          "ref": "H-DRIVES",
+          "selection": {
+            "ru": "Драйверы и датчики выбранных приводов: лимиты, энкодер, ток.",
+            "en": "Selected drive/driver manuals: limits, encoders, current."
+          }
+        },
+        {
+          "ref": "H-IDF",
+          "selection": {
+            "ru": "ESP-IDF для ESP32-S3: PWM/PCNT, watchdog и безопасные выходы.",
+            "en": "ESP-IDF for ESP32-S3: PWM/PCNT, watchdog and safe outputs."
+          }
+        },
+        {
+          "ref": "math-feedback",
+          "selection": {
+            "ru": "Баланс бипеда как контур управления: устойчивость и насыщение.",
+            "en": "Biped balance as a control loop: stability and saturation."
+          }
+        }
+      ],
+      "learn_hours": 14,
+      "study_units": [
+        {
+          "task": "D1P.1",
+          "hours": 8,
+          "sources": [
+            "H-DRIVES",
+            "H-IDF"
+          ],
+          "focus": {
+            "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
+            "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+          },
+          "mastery_check": {
+            "ru": "Один модуль по образцу D1S: корпус (FDM-прототип, алюминиевые детали — по расчёту C6), две ноги с колёсными ступнями на приводах M07, IMU+энкодеры, баланс на месте с ограничителями и страховочной рамой.",
+            "en": "One module following D1S: body (FDM prototype, aluminium parts per C6 calculation), two wheel-footed legs on M07 actuators, IMU+encoders, in-place balance with limiters and a safety frame."
+          }
+        },
+        {
+          "task": "D1P.2",
+          "hours": 6,
+          "sources": [
+            "math-feedback",
+            "H-DRIVES"
+          ],
+          "focus": {
+            "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
+            "en": "Docking interface and two-module merge on a stand"
+          },
+          "mastery_check": {
+            "ru": "Механическая/электрическая стыковка второго модуля (или стендового имитатора) с BOX-рамой: выравнивание, фиксация, передача питания/шины, совместное удержание позы; полный промышленный клон D1 не делается.",
+            "en": "Mechanical/electrical docking of a second module (or stand-in rig) with a BOX frame: alignment, latching, power/bus pass-through, joint pose holding; no full industrial D1 clone."
+          }
         }
       ],
       "study_policy": {
@@ -5725,7 +6268,7 @@
       }
     }
   },
-  "learning_hours_total": 701,
+  "learning_hours_total": 818,
   "added_hours": 0,
   "original_roadmap_entries": 144,
   "original_roadmap_unique_urls": 133,

@@ -1,7 +1,7 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "start": "2027-01-04",
-  "deadline": "2028-03-31",
+  "deadline": "2028-09-30",
   "items": {
     "M02": {
       "id": "M02",
@@ -173,7 +173,7 @@
       "build": 22,
       "verify": 11,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -304,7 +304,7 @@
       "build": 20,
       "verify": 10,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -475,7 +475,7 @@
       "build": 47,
       "verify": 19,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -851,7 +851,7 @@
       "build": 41,
       "verify": 25,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -994,7 +994,7 @@
       "build": 25,
       "verify": 14,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -1200,7 +1200,7 @@
       "build": 66,
       "verify": 29,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -1346,7 +1346,7 @@
       "build": 7.0,
       "verify": 4.0,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -1694,9 +1694,30 @@
             "https://underactuated.mit.edu/contact.html",
             "https://drake.mit.edu/doxygen_cxx/group__compliant__contact.html"
           ]
+        },
+        {
+          "id": "M13.6",
+          "title": {
+            "ru": "Сравнительный стенд PyBullet и MuJoCo: контакт, трение, один и тот же URDF",
+            "en": "PyBullet/MuJoCo comparison bench: contact, friction, same URDF"
+          },
+          "learn": 6,
+          "build": 8,
+          "verify": 2,
+          "hours": 16,
+          "source_refs": [
+            "Roadmap 6.6-6.7"
+          ],
+          "result": {
+            "ru": "Одна нога/маятник в PyBullet и MuJoCo: приложение силы, шаг интегрирования, трение контакта; расхождения с Gazebo-HIL зафиксированы в журнале. Isaac Sim/Webots — только сравнительная таблица без установки.",
+            "en": "One leg/pendulum in PyBullet and MuJoCo: applied force, integration step, contact friction; divergences from Gazebo-HIL are logged. Isaac Sim/Webots are a comparison table only, not installed."
+          },
+          "refs": [
+            "Roadmap 6.6-6.7"
+          ]
         }
       ],
-      "hours": 84,
+      "hours": 100,
       "prerequisites": [
         "M12B",
         "L1",
@@ -1717,8 +1738,8 @@
         }
       ],
       "rationale": {
-        "ru": "84 ч: изучение 27, реализация 32, проверка 25. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "84 h: learning 27, implementation 32, verification 25. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "100 ч: изучение 33, реализация 40, проверка 27. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "100 h: learning 33, implementation 40, verification 27. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -1734,13 +1755,13 @@
           "en": "Validate power-off stopping on the real supported mechanism; successful animation does not close this criterion."
         }
       ],
-      "base": 84,
+      "base": 100,
       "track": "core",
-      "learn": 27,
-      "build": 32,
-      "verify": 25,
+      "learn": 33,
+      "build": 40,
+      "verify": 27,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -1836,9 +1857,53 @@
           "refs": [
             "M14 fault/replay task"
           ]
+        },
+        {
+          "id": "M14.5",
+          "title": {
+            "ru": "DL-восприятие: detection/segmentation/pose на pretrained моделях против классики M14.2",
+            "en": "DL perception: detection/segmentation/pose with pretrained models vs the M14.2 classic baseline"
+          },
+          "learn": 14,
+          "build": 18,
+          "verify": 8,
+          "hours": 40,
+          "source_refs": [
+            "Roadmap 4.7",
+            "G-ADV-VISION partial"
+          ],
+          "result": {
+            "ru": "Pretrained детектор (OpenCV DNN/Ultralytics), одна сегментация и один pose-трекер на записанных сценах робота; метрики precision/recall/IoU и latency на CPU в сравнении с классическим методом M14.2, включая отказ на негативном сценарии.",
+            "en": "A pretrained detector (OpenCV DNN/Ultralytics), one segmentation model and one pose tracker on recorded robot scenes; precision/recall/IoU and CPU latency compared with the M14.2 classic method, including a negative-scene refusal."
+          },
+          "refs": [
+            "Roadmap 4.7",
+            "G-ADV-VISION partial"
+          ]
+        },
+        {
+          "id": "M14.6",
+          "title": {
+            "ru": "Глубина и 3D: RGB-D/point cloud (Open3D) и ball-tracking гейт",
+            "en": "Depth and 3D: RGB-D/point cloud (Open3D) and ball-tracking gate"
+          },
+          "learn": 3,
+          "build": 4,
+          "verify": 1,
+          "hours": 8,
+          "source_refs": [
+            "Roadmap 4.8-4.9"
+          ],
+          "result": {
+            "ru": "Проекция глубины в 3D, downsample, удаление пола, кластеризация объектов; поверх — цветовой ball-tracking на колёсной платформе симуляции/железа с ошибкой по центру кадра при разном освещении.",
+            "en": "Depth-to-3D projection, downsampling, floor removal, object clustering; on top, colour ball-tracking on a simulated/hardware wheeled platform with centre-error logging under varied lighting."
+          },
+          "refs": [
+            "Roadmap 4.8-4.9"
+          ]
         }
       ],
-      "hours": 50,
+      "hours": 98,
       "prerequisites": [
         "M02",
         "M08",
@@ -1856,8 +1921,8 @@
         }
       ],
       "rationale": {
-        "ru": "50 ч: изучение 16, реализация 20, проверка 14. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "50 h: learning 16, implementation 20, verification 14. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "98 ч: изучение 33, реализация 42, проверка 23. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "98 h: learning 33, implementation 42, verification 23. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -1873,13 +1938,13 @@
           "en": "Initial physical attempts use already-budgeted A3 trials: bounded speed, known geometry and operator authorization. No extra series outside A3 is added."
         }
       ],
-      "base": 50,
+      "base": 98,
       "track": "core",
-      "learn": 16,
-      "build": 20,
-      "verify": 14,
+      "learn": 33,
+      "build": 42,
+      "verify": 23,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2012,7 +2077,7 @@
       "build": 16,
       "verify": 12,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2087,9 +2152,57 @@
           "refs": [
             "M17 operator modes/HRI task"
           ]
+        },
+        {
+          "id": "M17.4",
+          "title": {
+            "ru": "Vision grasp pipeline: поза объекта → выбор grasp → MoveIt → проверка удержания",
+            "en": "Vision grasp pipeline: object pose → grasp choice → MoveIt → retention check"
+          },
+          "learn": 8,
+          "build": 16,
+          "verify": 6,
+          "hours": 30,
+          "source_refs": [
+            "Roadmap 7.8-7.9",
+            "M14",
+            "M16"
+          ],
+          "result": {
+            "ru": "End-to-end в симуляции: поза из M14/DL, top-grasp + сэмплирование альтернатив, планирование MoveIt, закрытие захвата, проверка силой/зрением, таксономия отказов (поза, clutter, прозрачный объект).",
+            "en": "End-to-end in simulation: pose from M14/DL, top-grasp plus sampled alternatives, MoveIt planning, gripper close, force/vision retention check, failure taxonomy (pose, clutter, transparent object)."
+          },
+          "refs": [
+            "Roadmap 7.8-7.9",
+            "M14",
+            "M16"
+          ]
+        },
+        {
+          "id": "M17.5",
+          "title": {
+            "ru": "Устойчивость захвата: повторные попытки и границы данных",
+            "en": "Grasp robustness: repeated trials and data boundaries"
+          },
+          "learn": 2,
+          "build": 1,
+          "verify": 1,
+          "hours": 4,
+          "source_refs": [
+            "Roadmap 7.9",
+            "M17.4"
+          ],
+          "result": {
+            "ru": "25+ повторных попыток на изменяющихся позах; доля успеха, причины отказов и явная граница применимости (какие объекты/освещение не поддерживаются).",
+            "en": "25+ repeated trials at varied poses; success rate, failure causes and an explicit applicability boundary (unsupported objects/lighting)."
+          },
+          "refs": [
+            "Roadmap 7.9",
+            "M17.4"
+          ]
         }
       ],
-      "hours": 16,
+      "hours": 50,
       "prerequisites": [
         "M16",
         "M12B",
@@ -2106,8 +2219,8 @@
         }
       ],
       "rationale": {
-        "ru": "16 ч: изучение 5, реализация 6, проверка 5. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "16 h: learning 5, implementation 6, verification 5. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "50 ч: изучение 15, реализация 23, проверка 12. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "50 h: learning 15, implementation 23, verification 12. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2119,13 +2232,13 @@
           "en": "Simulation attachment does not validate physical grip. Physical tests belong to A3; do not charge a second series here."
         }
       ],
-      "base": 16,
+      "base": 50,
       "track": "core",
-      "learn": 5,
-      "build": 6,
-      "verify": 5,
+      "learn": 15,
+      "build": 23,
+      "verify": 12,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2270,7 +2383,7 @@
       "build": 23,
       "verify": 19,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2364,9 +2477,55 @@
           "refs": [
             "M24 report/portfolio task"
           ]
+        },
+        {
+          "id": "M24.5",
+          "title": {
+            "ru": "Страницы проектов и демо-видео по каждому устройству",
+            "en": "Project pages and a demo video per device"
+          },
+          "learn": 2,
+          "build": 12,
+          "verify": 6,
+          "hours": 20,
+          "source_refs": [
+            "Roadmap 9.3",
+            "Beetroot final defence"
+          ],
+          "result": {
+            "ru": "Каждое устройство (нога M22, манипулятор A3, хвост T3, D1-модуль) имеет страницу: видео 30–90 с сверху, системная диаграмма, BOM/схема, README с запуском, результаты и отказы, уроки. Формат — Roadmap 9.3.",
+            "en": "Each device (M22 leg platform, A3 arm, T3 tail, D1 module) has a page: 30–90 s video on top, system diagram, BOM/wiring, runnable README, results and failures, lessons. Format per Roadmap 9.3."
+          },
+          "refs": [
+            "Roadmap 9.3",
+            "Beetroot final defence"
+          ]
+        },
+        {
+          "id": "M24.6",
+          "title": {
+            "ru": "Резюме, интервью и чеклист ответственности",
+            "en": "Resume, interview prep and responsibility checklist"
+          },
+          "learn": 2,
+          "build": 1,
+          "verify": 1,
+          "hours": 4,
+          "source_refs": [
+            "Roadmap 9.5-9.7",
+            "G-SECURITY-HRI partial"
+          ],
+          "result": {
+            "ru": "Резюме под Robotics & AI роли; ответы на вопросы Roadmap 9.7 на своих артефактах; чеклист безопасности/этики: e-stop, лимиты, приватность камер, bias в восприятии, dual-use и применимые нормы.",
+            "en": "Resume targeted at Robotics & AI roles; Roadmap 9.7 interview answers grounded in own artefacts; safety/ethics checklist: e-stop, limits, camera privacy, perception bias, dual-use and applicable standards."
+          },
+          "refs": [
+            "Roadmap 9.5-9.7",
+            "G-SECURITY-HRI partial"
+          ]
         }
       ],
-      "hours": 11.666666666666666,
+      "hours": 35.666666666666664,
       "prerequisites": [
         "M18",
         "A3",
@@ -2384,8 +2543,8 @@
         }
       ],
       "rationale": {
-        "ru": "11:40 ч: изучение 2, реализация 3, проверка 6:40. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "11:40 h: learning 2, implementation 3, verification 6:40. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "35:40 ч: изучение 6, реализация 16, проверка 13:40. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "35:40 h: learning 6, implementation 16, verification 13:40. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "core_reading": {
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
@@ -2397,13 +2556,13 @@
           "en": "An unmet criterion remains open. An archive or video does not replace physical PASS; a budget does not guarantee successful mechanics by a date."
         }
       ],
-      "base": 11.666666666666666,
+      "base": 35.666666666666664,
       "track": "core",
-      "learn": 2,
-      "build": 3.0,
-      "verify": 6.666666666666667,
+      "learn": 6,
+      "build": 16.0,
+      "verify": 13.666666666666668,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2413,10 +2572,10 @@
         "ru": "Электроника, измерения и сигналы",
         "en": "Electronics, measurement and signals"
       },
-      "learn": 56,
-      "build": 45,
-      "verify": 19,
-      "hours": 120,
+      "learn": 41,
+      "build": 47,
+      "verify": 21,
+      "hours": 109,
       "tasks": [
         {
           "id": "E1",
@@ -2424,10 +2583,10 @@
             "ru": "DC, схемы, документация и простые расчёты",
             "en": "DC, schematics, documentation and calculations"
           },
-          "learn": 26,
-          "build": 9,
+          "learn": 12,
+          "build": 7,
           "verify": 5,
-          "hours": 40,
+          "hours": 24,
           "source_refs": [
             "M04.E1"
           ],
@@ -2449,10 +2608,10 @@
             "ru": "Мультиметр, пайка, обжим и проводка",
             "en": "Multimeter, soldering, crimping and wiring"
           },
-          "learn": 10,
-          "build": 13,
+          "learn": 6,
+          "build": 10,
           "verify": 5,
-          "hours": 28,
+          "hours": 21,
           "source_refs": [
             "M04.E2"
           ],
@@ -2517,6 +2676,29 @@
           "refs": [
             "M04.E4"
           ]
+        },
+        {
+          "id": "E5",
+          "title": {
+            "ru": "Мини-робот избегания препятствий на ESP32 (ранний гейт)",
+            "en": "Obstacle-avoiding mini-robot on ESP32 (early gate)"
+          },
+          "learn": 3,
+          "build": 7,
+          "verify": 2,
+          "hours": 12,
+          "source_refs": [
+            "Roadmap 3.10",
+            "Beetroot M1-M3 credited"
+          ],
+          "result": {
+            "ru": "Двухколёсное шасси, ультразвук 20 Гц, стоп/поворот при <25 см, e-stop и low-battery, лог в Python и демо-видео. GPIO/PWM/ADC из Beetroot модулей 1–3 не повторяются.",
+            "en": "Two-wheel chassis, ultrasonic at 20 Hz, stop/turn below 25 cm, e-stop and low-battery warning, Python log and demo video. GPIO/PWM/ADC from Beetroot modules 1–3 are credited, not repeated."
+          },
+          "refs": [
+            "Roadmap 3.10",
+            "Beetroot M1-M3 credited"
+          ]
         }
       ],
       "kept": {
@@ -2530,8 +2712,8 @@
         }
       ],
       "rationale": {
-        "ru": "120 ч: изучение 56, реализация 45, проверка 19. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "120 h: learning 56, implementation 45, verification 19. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "109 ч: изучение 41, реализация 47, проверка 21. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "109 h: learning 41, implementation 47, verification 21. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "prerequisites": [
         "P_UNITS",
@@ -2551,10 +2733,10 @@
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
         "en": "Follow the task-linked sources and units in What to read now. All learning hours are allocated there; do not add repeated reading or full books."
       },
-      "base": 120,
+      "base": 109,
       "track": "core",
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2564,10 +2746,10 @@
         "ru": "CAD, конструкции, FDM и пассивная нога",
         "en": "CAD, structures, FDM and a passive leg"
       },
-      "learn": 64,
-      "build": 71,
-      "verify": 25,
-      "hours": 160,
+      "learn": 74,
+      "build": 79,
+      "verify": 27,
+      "hours": 180,
       "tasks": [
         {
           "id": "C1",
@@ -2698,6 +2880,29 @@
           "refs": [
             "M05.C5"
           ]
+        },
+        {
+          "id": "C6",
+          "title": {
+            "ru": "Материалы, производство и GD&T: выбор алюминий/пластик по расчёту",
+            "en": "Materials, manufacturing and GD&T: choosing aluminium vs plastic by calculation"
+          },
+          "learn": 10,
+          "build": 8,
+          "verify": 2,
+          "hours": 20,
+          "source_refs": [
+            "Warsaw BSc materials/manufacturing",
+            "M05 C3-C4"
+          ],
+          "result": {
+            "ru": "Сравнение PETG/PLA и алюминиевых профилей/листа по жёсткости, массе и цене; посадки и допуски (GD&T-минимум) на чертеже; решение о материале каждой детали после заморозки массы/момента D1. Изготовление алюминия — заказ CNC/лазерной резки на стороне.",
+            "en": "Compare PETG/PLA with aluminium profiles/sheet by stiffness, mass and cost; fits and tolerances (GD&T minimum) on drawings; decide each part material after the D1 mass/torque freeze. Aluminium fabrication is outsourced CNC/cutting."
+          },
+          "refs": [
+            "Warsaw BSc materials/manufacturing",
+            "M05 C3-C4"
+          ]
         }
       ],
       "kept": {
@@ -2711,8 +2916,8 @@
         }
       ],
       "rationale": {
-        "ru": "160 ч: изучение 64, реализация 71, проверка 25. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "160 h: learning 64, implementation 71, verification 25. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "180 ч: изучение 74, реализация 79, проверка 27. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "180 h: learning 74, implementation 79, verification 27. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "prerequisites": [
         "P_STATICS",
@@ -2733,10 +2938,10 @@
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
         "en": "Follow the task-linked sources and units in What to read now. All learning hours are allocated there; do not add repeated reading or full books."
       },
-      "base": 160,
+      "base": 180,
       "track": "core",
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -2746,10 +2951,10 @@
         "ru": "Встраиваемый контроллер и реальные интерфейсы",
         "en": "Embedded controller and physical interfaces"
       },
-      "learn": 38,
-      "build": 55,
-      "verify": 27,
-      "hours": 120,
+      "learn": 36,
+      "build": 68,
+      "verify": 34,
+      "hours": 138,
       "tasks": [
         {
           "id": "U1",
@@ -2757,10 +2962,10 @@
             "ru": "MCU/инструменты и электрические ограничения",
             "en": "MCU/toolchain and electrical limits"
           },
-          "learn": 9,
+          "learn": 5,
           "build": 8,
           "verify": 2,
-          "hours": 19,
+          "hours": 15,
           "source_refs": [
             "M06.U1"
           ],
@@ -2781,10 +2986,10 @@
             "ru": "GPIO/PWM/ADC, датчики и одна физическая шина",
             "en": "GPIO/PWM/ADC, sensors and one physical bus"
           },
-          "learn": 12,
-          "build": 13,
+          "learn": 6,
+          "build": 8,
           "verify": 5,
-          "hours": 30,
+          "hours": 19,
           "source_refs": [
             "M06.U2"
           ],
@@ -2829,10 +3034,10 @@
             "ru": "RTOS, временные характеристики и сторожевой таймер",
             "en": "RTOS, timing and watchdog"
           },
-          "learn": 9,
-          "build": 10,
+          "learn": 7,
+          "build": 7,
           "verify": 6,
-          "hours": 25,
+          "hours": 20,
           "source_refs": [
             "M06.U4"
           ],
@@ -2870,6 +3075,52 @@
           "refs": [
             "M06.U5"
           ]
+        },
+        {
+          "id": "U6",
+          "title": {
+            "ru": "CAN/TWAI на ESP32-S3: кадр, терминация, ошибки шины",
+            "en": "CAN/TWAI on ESP32-S3: frames, termination, bus errors"
+          },
+          "learn": 4,
+          "build": 3,
+          "verify": 1,
+          "hours": 8,
+          "source_refs": [
+            "Roadmap 3.6",
+            "Beetroot M4 credited"
+          ],
+          "result": {
+            "ru": "Два узла на CAN 500 кбит/с с терминаторами 120 Ом: отправка/приём кадров, счётчики ошибок, реакция на отключённый узел. UART/I2C/SPI зачтены из Beetroot модуля 4 и не повторяются лабораторно.",
+            "en": "Two nodes on 500 kbit/s CAN with 120 ohm terminators: frame TX/RX, error counters, response to a disconnected node. UART/I2C/SPI are credited from Beetroot module 4 and not repeated as labs."
+          },
+          "refs": [
+            "Roadmap 3.6",
+            "Beetroot M4 credited"
+          ]
+        },
+        {
+          "id": "U7",
+          "title": {
+            "ru": "Своя плата в KiCad: схема → PCB → Gerber → оживление стенда привода",
+            "en": "Own KiCad board: schematic → PCB → Gerber → actuator-rig bring-up"
+          },
+          "learn": 6,
+          "build": 18,
+          "verify": 6,
+          "hours": 30,
+          "source_refs": [
+            "Beetroot M5",
+            "KiCad official docs"
+          ],
+          "result": {
+            "ru": "Принципиальная схема с защитой, трассировка с DRC и разделением аналоговых/цифровых цепей, Gerber в производство, прошивка и измеренная проверка готовой платы (питание, одна шина, watchdog). Опорный источник — Beetroot модуль 5, плата делается под задачи M07.",
+            "en": "Schematic with protection, routing with DRC and analogue/digital separation, Gerber to fabrication, flashing and measured bring-up (power, one bus, watchdog). Beetroot module 5 is the reference; the board is designed for M07 rig tasks."
+          },
+          "refs": [
+            "Beetroot M5",
+            "KiCad official docs"
+          ]
         }
       ],
       "kept": {
@@ -2878,8 +3129,8 @@
       },
       "deferred": [],
       "rationale": {
-        "ru": "120 ч: изучение 38, реализация 55, проверка 27. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
-        "en": "120 h: learning 38, implementation 55, verification 27. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+        "ru": "138 ч: изучение 36, реализация 68, проверка 34. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "138 h: learning 36, implementation 68, verification 34. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "prerequisites": [
         "M04"
@@ -2898,10 +3149,10 @@
         "ru": "Сначала источники и блоки «Что читать сейчас» с привязкой к заданиям. Все часы изучения распределены там; повторное чтение и полные книги отдельно не прибавляются.",
         "en": "Follow the task-linked sources and units in What to read now. All learning hours are allocated there; do not add repeated reading or full books."
       },
-      "base": 120,
+      "base": 138,
       "track": "core",
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -3071,7 +3322,7 @@
       "base": 104,
       "track": "core",
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -3383,7 +3634,7 @@
       "build": 37,
       "verify": 27,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -3529,7 +3780,7 @@
       "build": 78,
       "verify": 47,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -3671,7 +3922,7 @@
       "build": 66,
       "verify": 49,
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -3720,8 +3971,8 @@
             "en": "Most loaded joint passes holding/motion/thermal tests under equivalent load before the full order."
           },
           "material_ready_condition": {
-            "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-            "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+            "ru": "Поставка: выбор плечевого привода завершается по плану 10.09.2027; PR5 разрешает заказ только после этого. 10.09 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+            "en": "Materials: shoulder-actuator selection is targeted for 10 September 2027; PR5 permits ordering only afterward. 10 September is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
           }
         },
         {
@@ -3992,8 +4243,8 @@
             "en": "Three sections/six drives assembled; distal tendon routing and inter-section coupling verified."
           },
           "material_ready_condition": {
-            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+            "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 28.12.2027. Слот T05 с 28.12 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+            "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 28 December 2027. The T05 slot from 28 December does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
           }
         },
         {
@@ -4324,7 +4575,7 @@
         "en": "180 h: learning 40, implementation 105, verification 35. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4404,7 +4655,7 @@
         "en": "130 h: learning 14, implementation 80, verification 36. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4484,7 +4735,7 @@
         "en": "96 h: learning 11, implementation 52, verification 33. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4564,7 +4815,7 @@
         "en": "140 h: learning 37, implementation 74, verification 29. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4648,7 +4899,7 @@
         "en": "150 h: learning 22, implementation 87, verification 41. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4711,7 +4962,7 @@
         "en": "50 h: learning 6, implementation 29, verification 15. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4793,7 +5044,7 @@
         "en": "42 h: learning 14, implementation 19, verification 9. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -4895,7 +5146,7 @@
         "en": "54 h: learning 19, implementation 24, verification 11. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       },
       "core_reading": {
@@ -5011,7 +5262,7 @@
         "en": "36 h: learning 14, implementation 13, verification 9. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5126,7 +5377,7 @@
         "en": "54 h: learning 18, implementation 22, verification 14. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5160,7 +5411,7 @@
         "en": "4 h: learning 0, implementation 1, verification 3. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5194,7 +5445,7 @@
         "en": "4 h: learning 0, implementation 1, verification 3. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5228,7 +5479,7 @@
         "en": "4 h: learning 0, implementation 1, verification 3. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5262,7 +5513,7 @@
         "en": "4 h: learning 0, implementation 1, verification 3. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
       },
       "hour_review": {
-        "reviewed_on": "2026-11-11",
+        "reviewed_on": "2026-12-26",
         "report": "task-hour-review.json"
       }
     },
@@ -5324,6 +5575,505 @@
       "track": "capacity",
       "tasks": [],
       "hours": 0
+    },
+    "M20": {
+      "id": "M20",
+      "title": {
+        "ru": "QP, MPC и продвинутое управление (минимум ядра)",
+        "en": "QP, MPC and advanced control (core minimum)"
+      },
+      "track": "core",
+      "tasks": [
+        {
+          "id": "M20.1",
+          "title": {
+            "ru": "EKF на IMU поверх M11: предсказание, ковариация, одна проверка наблюдаемости",
+            "en": "EKF over M11 IMU fusion: prediction, covariance, one observability check"
+          },
+          "learn": 8,
+          "build": 10,
+          "verify": 4,
+          "hours": 22,
+          "source_refs": [
+            "Formula Handbook 11",
+            "D_STATE partial"
+          ],
+          "result": {
+            "ru": "Собственный EKF для крена/тангажа с ковариацией; сравнение с комплементарным фильтром M11 на записанном отказе (дрейф без ориентира). Полный D_STATE остаётся elective.",
+            "en": "Own EKF for roll/pitch with covariance; compared with the M11 complementary filter on a recorded failure (drift without a landmark). Full D_STATE remains elective."
+          },
+          "refs": [
+            "Formula Handbook 11",
+            "D_STATE partial"
+          ]
+        },
+        {
+          "id": "M20.2",
+          "title": {
+            "ru": "LQR против PID на одном суставе: модель, полюса, насыщение",
+            "en": "LQR vs PID on one joint: model, poles, saturation"
+          },
+          "learn": 6,
+          "build": 8,
+          "verify": 4,
+          "hours": 18,
+          "source_refs": [
+            "Formula Handbook 9",
+            "D_STATE partial"
+          ],
+          "result": {
+            "ru": "Линеаризованная модель одного сустава, LQR через Riccati (готовый решатель), сравнение overshoot/усилие с PID M10 на том же стенде и в симуляции.",
+            "en": "Linearised one-joint model, LQR via a ready Riccati solver, overshoot/effort compared with M10 PID on the same rig and in simulation."
+          },
+          "refs": [
+            "Formula Handbook 9",
+            "D_STATE partial"
+          ]
+        },
+        {
+          "id": "M20.3",
+          "title": {
+            "ru": "MPC малого горизонта и постановка QP для распределения сил",
+            "en": "Small-horizon MPC and QP formulation for force distribution"
+          },
+          "learn": 2,
+          "build": 1,
+          "verify": 1,
+          "hours": 4,
+          "source_refs": [
+            "Formula Handbook 9-11",
+            "D_FORCE/D_MPC partial"
+          ],
+          "result": {
+            "ru": "Одна задача MPC на конечном горизонте (малый горизонт, готовый решатель) и постановка QP для двух опор из M19-G с явными ограничениями; полный D_FORCE/D_MPC — elective.",
+            "en": "One finite-horizon MPC task (short horizon, ready solver) and the QP formulation for two-support force distribution from M19-G with explicit constraints; full D_FORCE/D_MPC remain elective."
+          },
+          "refs": [
+            "Formula Handbook 9-11",
+            "D_FORCE/D_MPC partial"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "M10",
+        "M11"
+      ],
+      "kept": {
+        "ru": [],
+        "en": []
+      },
+      "deferred": {
+        "ru": [],
+        "en": []
+      },
+      "gates": {},
+      "core_reading": {},
+      "source_refs": [],
+      "learn": 16,
+      "build": 19,
+      "verify": 9,
+      "hours": 44,
+      "base": 44,
+      "rationale": {
+        "ru": "44 ч: изучение 16, реализация 19, проверка 9. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "44 h: learning 16, implementation 19, verification 9. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+      },
+      "hour_review": {
+        "reviewed_on": "2026-12-26",
+        "report": "task-hour-review.json"
+      }
+    },
+    "M15": {
+      "id": "M15",
+      "title": {
+        "ru": "SLAM и навигация (минимум ядра)",
+        "en": "SLAM and navigation (core minimum)"
+      },
+      "track": "core",
+      "tasks": [
+        {
+          "id": "M15.1",
+          "title": {
+            "ru": "Карты и планировщики с нуля: occupancy grid, A*, potential fields",
+            "en": "Maps and planners from scratch: occupancy grid, A*, potential fields"
+          },
+          "learn": 10,
+          "build": 7,
+          "verify": 3,
+          "hours": 20,
+          "source_refs": [
+            "Roadmap 7.3-7.7",
+            "Formula Handbook 10"
+          ],
+          "result": {
+            "ru": "Свои A* (с диагоналями) и potential-field на гриде с визуализацией; локальный минимум potential field воспроизведён и объяснён. Дифференциальный привод — уравнениями Roadmap 5.9/Handbook 10.",
+            "en": "Own A* (with diagonals) and potential field on a grid with visualisation; the potential-field local minimum is reproduced and explained. Differential drive per Roadmap 5.9 / Handbook 10."
+          },
+          "refs": [
+            "Roadmap 7.3-7.7",
+            "Formula Handbook 10"
+          ]
+        },
+        {
+          "id": "M15.2",
+          "title": {
+            "ru": "2D SLAM и AMCL в Gazebo: карта, локализация, ошибка траектории",
+            "en": "2D SLAM and AMCL in Gazebo: map, localisation, trajectory error"
+          },
+          "learn": 8,
+          "build": 14,
+          "verify": 6,
+          "hours": 28,
+          "source_refs": [
+            "Roadmap 7.2-7.4",
+            "G-SLAM partial"
+          ],
+          "result": {
+            "ru": "slam_toolbox строит карту симуляторного помещения, AMCL локализуется на сохранённой карте (particle filter); таблица ошибок траектории против ground truth и условия потери позиции.",
+            "en": "slam_toolbox builds a map of a simulated room; AMCL localises on the saved map (particle filter); trajectory error table vs ground truth and loss-of-fix conditions."
+          },
+          "refs": [
+            "Roadmap 7.2-7.4",
+            "G-SLAM partial"
+          ]
+        },
+        {
+          "id": "M15.3",
+          "title": {
+            "ru": "Nav2 delivery-demo: goal в три точки, динамическое препятствие, recovery",
+            "en": "Nav2 delivery demo: goals in three rooms, dynamic obstacle, recovery"
+          },
+          "learn": 1,
+          "build": 4,
+          "verify": 2,
+          "hours": 7,
+          "source_refs": [
+            "Roadmap 6.10",
+            "Roadmap 7.10"
+          ],
+          "result": {
+            "ru": "URDF-робот с лидаром в Gazebo: телеоперация, автономный объезд, Nav2 goals в три комнаты, динамическое препятствие и recovery; экранное демо и разбор отказов. Полные G-SLAM/G-NAVIGATION — elective.",
+            "en": "URDF robot with lidar in Gazebo: teleoperation, autonomous avoidance, Nav2 goals to three rooms, a dynamic obstacle and recovery; screen demo and failure analysis. Full G-SLAM/G-NAVIGATION remain elective."
+          },
+          "refs": [
+            "Roadmap 6.10",
+            "Roadmap 7.10"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "S2",
+        "M13"
+      ],
+      "kept": {
+        "ru": [],
+        "en": []
+      },
+      "deferred": {
+        "ru": [],
+        "en": []
+      },
+      "gates": {},
+      "core_reading": {},
+      "source_refs": [],
+      "learn": 19,
+      "build": 25,
+      "verify": 11,
+      "hours": 55,
+      "base": 55,
+      "rationale": {
+        "ru": "55 ч: изучение 19, реализация 25, проверка 11. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "55 h: learning 19, implementation 25, verification 11. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+      },
+      "hour_review": {
+        "reviewed_on": "2026-12-26",
+        "report": "task-hour-review.json"
+      }
+    },
+    "M21": {
+      "id": "M21",
+      "title": {
+        "ru": "Обучение по демонстрациям и RL (минимум ядра)",
+        "en": "Imitation learning and RL (core minimum)"
+      },
+      "track": "core",
+      "tasks": [
+        {
+          "id": "M21.1",
+          "title": {
+            "ru": "PPO: Pendulum → Reacher, reward design и оценка 20–50 трайалов",
+            "en": "PPO: Pendulum → Reacher, reward design and 20–50-trial evaluation"
+          },
+          "learn": 10,
+          "build": 14,
+          "verify": 6,
+          "hours": 30,
+          "source_refs": [
+            "Roadmap 8.2-8.5",
+            "Roadmap 8.11",
+            "D_RL partial"
+          ],
+          "result": {
+            "ru": "Gymnasium/SB3 PPO на Pendulum, затем Reacher (MuJoCo/Gazebo рука): награда как минус дистанция + штрафы, кривая обучения, randomised targets, success rate на held-out позициях и видео политики.",
+            "en": "Gymnasium/SB3 PPO on Pendulum, then Reacher (MuJoCo/Gazebo arm): reward as negative distance plus penalties, learning curve, randomised targets, held-out success rate and policy video."
+          },
+          "refs": [
+            "Roadmap 8.2-8.5",
+            "Roadmap 8.11",
+            "D_RL partial"
+          ]
+        },
+        {
+          "id": "M21.2",
+          "title": {
+            "ru": "Imitation learning в симуляции: BC и одна итерация DAgger",
+            "en": "Imitation learning in simulation: BC and one DAgger iteration"
+          },
+          "learn": 6,
+          "build": 12,
+          "verify": 4,
+          "hours": 22,
+          "source_refs": [
+            "Roadmap 8.6",
+            "Roadmap 8.9",
+            "D_IL partial"
+          ],
+          "result": {
+            "ru": "20+ демонстраций телеоперацией в симуляции (камера+суставы+действия синхронно), behaviour cloning (PyTorch MLP), одна DAgger-итерация с коррекцией ошибок; сравнение с классическим контроллером.",
+            "en": "20+ teleoperated demonstrations in simulation (synchronised camera/joints/actions), behaviour cloning (PyTorch MLP), one DAgger iteration correcting failures; compared with the classic controller."
+          },
+          "refs": [
+            "Roadmap 8.6",
+            "Roadmap 8.9",
+            "D_IL partial"
+          ]
+        },
+        {
+          "id": "M21.3",
+          "title": {
+            "ru": "VLA/VLM обзорный лаб: grounding по тексту и LLM-планировщик",
+            "en": "VLA/VLM overview lab: text grounding and an LLM planner"
+          },
+          "learn": 6,
+          "build": 2,
+          "verify": 0,
+          "hours": 8,
+          "source_refs": [
+            "Roadmap 8.7",
+            "Roadmap 4.7"
+          ],
+          "result": {
+            "ru": "Готовая VLM находит объект по текстовой инструкции на своих кадрах; LLM декомпозирует pick-and-deliver в шаги для M17. Обучение VLA не выполняется; diffusion/ACT остаются в D_IL elective.",
+            "en": "A ready VLM grounds an object from a text instruction on own frames; an LLM decomposes pick-and-deliver into M17 steps. No VLA training; diffusion/ACT stay in elective D_IL."
+          },
+          "refs": [
+            "Roadmap 8.7",
+            "Roadmap 4.7"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "M18",
+        "M19"
+      ],
+      "kept": {
+        "ru": [],
+        "en": []
+      },
+      "deferred": {
+        "ru": [],
+        "en": []
+      },
+      "gates": {},
+      "core_reading": {},
+      "source_refs": [],
+      "learn": 22,
+      "build": 28,
+      "verify": 10,
+      "hours": 60,
+      "base": 60,
+      "rationale": {
+        "ru": "60 ч: изучение 22, реализация 28, проверка 10. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "60 h: learning 22, implementation 28, verification 10. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+      },
+      "hour_review": {
+        "reviewed_on": "2026-12-26",
+        "report": "task-hour-review.json"
+      }
+    },
+    "D1S": {
+      "id": "D1S",
+      "title": {
+        "ru": "Модульный колёсно-шагающий дуэт в симуляции (D1-inspired)",
+        "en": "Modular wheel-legged duo in simulation (D1-inspired)"
+      },
+      "track": "d1",
+      "tasks": [
+        {
+          "id": "D1S.1",
+          "title": {
+            "ru": "Два бипед-модуля с колёсами в симуляции: кинематика ноги с колесом, стыковка",
+            "en": "Two wheeled biped modules in simulation: wheel-leg kinematics, docking"
+          },
+          "learn": 10,
+          "build": 20,
+          "verify": 6,
+          "hours": 36,
+          "source_refs": [
+            "Direct Drive Tech D1",
+            "M08",
+            "M20"
+          ],
+          "result": {
+            "ru": "MuJoCo/Gazebo: модуль = корпус + 2 ноги с колёсными ступнями (direct-drive аналоги), баланс PID/LQR из M20; механический+электрический интерфейс стыковки и переконфигурация biped↔quadruped за один сценарий.",
+            "en": "MuJoCo/Gazebo: a module is a body plus two wheel-footed legs (direct-drive analogues), PID/LQR balance from M20; mechanical+electrical docking interface and biped↔quadruped reconfiguration in one scenario."
+          },
+          "refs": [
+            "Direct Drive Tech D1",
+            "M08",
+            "M20"
+          ]
+        },
+        {
+          "id": "D1S.2",
+          "title": {
+            "ru": "Слияние с BOX-модулем: удлинённая платформа и переноска груза в симуляции",
+            "en": "Merging with a BOX module: elongated platform and cargo in simulation"
+          },
+          "learn": 6,
+          "build": 14,
+          "verify": 4,
+          "hours": 24,
+          "source_refs": [
+            "Direct Drive Tech D1+BOX",
+            "M15"
+          ],
+          "result": {
+            "ru": "Два модуля + грузовой ящик между ними: совместная походка/качение, координация модулей по CAN/Ethernet-шина в симуляции, сценарий «разошлись — объехали — состыковались».",
+            "en": "Two modules plus a cargo crate between them: joint gait/rolling, inter-module coordination over a simulated CAN/Ethernet bus, and a split–detour–redock scenario."
+          },
+          "refs": [
+            "Direct Drive Tech D1+BOX",
+            "M15"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "M13",
+        "M19",
+        "M20"
+      ],
+      "kept": {
+        "ru": [],
+        "en": []
+      },
+      "deferred": {
+        "ru": [],
+        "en": []
+      },
+      "gates": {},
+      "core_reading": {},
+      "source_refs": [],
+      "learn": 16,
+      "build": 34,
+      "verify": 10,
+      "hours": 60,
+      "base": 60,
+      "rationale": {
+        "ru": "60 ч: изучение 16, реализация 34, проверка 10. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "60 h: learning 16, implementation 34, verification 10. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+      },
+      "hour_review": {
+        "reviewed_on": "2026-12-26",
+        "report": "task-hour-review.json"
+      }
+    },
+    "D1P": {
+      "id": "D1P",
+      "title": {
+        "ru": "Один физический колёсно-шагающий бипед-модуль и стенд стыковки",
+        "en": "One physical wheel-legged biped module and docking stand"
+      },
+      "track": "d1",
+      "tasks": [
+        {
+          "id": "D1P.1",
+          "title": {
+            "ru": "Физический бипед-модуль: нога с колесом на приводах M07, баланс на месте",
+            "en": "Physical biped module: wheel leg on M07 actuators, standing balance"
+          },
+          "learn": 8,
+          "build": 34,
+          "verify": 8,
+          "hours": 50,
+          "source_refs": [
+            "D1S",
+            "M07",
+            "M10"
+          ],
+          "result": {
+            "ru": "Один модуль по образцу D1S: корпус (FDM-прототип, алюминиевые детали — по расчёту C6), две ноги с колёсными ступнями на приводах M07, IMU+энкодеры, баланс на месте с ограничителями и страховочной рамой.",
+            "en": "One module following D1S: body (FDM prototype, aluminium parts per C6 calculation), two wheel-footed legs on M07 actuators, IMU+encoders, in-place balance with limiters and a safety frame."
+          },
+          "refs": [
+            "D1S",
+            "M07",
+            "M10"
+          ]
+        },
+        {
+          "id": "D1P.2",
+          "title": {
+            "ru": "Интерфейс стыковки и слияние двух модулей на стенде",
+            "en": "Docking interface and two-module merge on a stand"
+          },
+          "learn": 6,
+          "build": 24,
+          "verify": 10,
+          "hours": 40,
+          "source_refs": [
+            "D1P.1",
+            "D1S.1"
+          ],
+          "result": {
+            "ru": "Механическая/электрическая стыковка второго модуля (или стендового имитатора) с BOX-рамой: выравнивание, фиксация, передача питания/шины, совместное удержание позы; полный промышленный клон D1 не делается.",
+            "en": "Mechanical/electrical docking of a second module (or stand-in rig) with a BOX frame: alignment, latching, power/bus pass-through, joint pose holding; no full industrial D1 clone."
+          },
+          "refs": [
+            "D1P.1",
+            "D1S.1"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "D1S",
+        "M07",
+        "M22"
+      ],
+      "kept": {
+        "ru": [],
+        "en": []
+      },
+      "deferred": {
+        "ru": [],
+        "en": []
+      },
+      "gates": {},
+      "core_reading": {},
+      "source_refs": [],
+      "learn": 14,
+      "build": 58,
+      "verify": 18,
+      "hours": 90,
+      "base": 90,
+      "rationale": {
+        "ru": "90 ч: изучение 14, реализация 58, проверка 18. Индивидуальная средняя рабочая оценка для указанного опыта; новые темы изучаются полностью в границах задания. Готовые код, стенды, журналы и методики используются повторно. Обычная отладка входит в реализацию; отдельный процент на непредсказуемые переделки не добавлен.",
+        "en": "90 h: learning 14, implementation 58, verification 18. Individually reviewed nominal effort for the stated experience; new topics retain their defined learning scope. Reuse code, rigs, logs and protocols. Implementation includes routine debugging; no blanket rework percentage is added."
+      },
+      "hour_review": {
+        "reviewed_on": "2026-12-26",
+        "report": "task-hour-review.json"
+      }
     }
   },
   "order": [
@@ -5343,7 +6093,9 @@
     "D2",
     "M11",
     "M10",
+    "M20",
     "M13",
+    "M15",
     "A1",
     "T1",
     "M19",
@@ -5351,11 +6103,14 @@
     "G2",
     "T2",
     "M23",
+    "D1S",
+    "D1P",
     "M16",
     "A2",
     "M17",
     "M14",
     "M18",
+    "M21",
     "A3",
     "G3",
     "T3",
@@ -5363,14 +6118,14 @@
     "G4",
     "CAP"
   ],
-  "base_hours": 2591.6666666666665,
+  "base_hours": 3049.6666666666665,
   "reserve_hours": 0,
-  "allocated_hours": 2591.6666666666665,
-  "hours": 3241.6666666666665,
-  "padding_hours": 650,
-  "weeks": 65,
-  "full_weeks": 64,
-  "final_partial_week_hours": 41.666666666666664,
+  "allocated_hours": 3049.6666666666665,
+  "hours": 3406.6666666666665,
+  "padding_hours": 357,
+  "weeks": 91,
+  "full_weeks": 91,
+  "final_partial_week_hours": 0,
   "source_model": "Individually reviewed nominal task effort for experienced Python/TS developer; new hardware/robotics learning preserved.",
   "reports": {
     "math": {
@@ -11615,8 +12370,8 @@
                 "M06"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
-                "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
+                "ru": "Поставка: образец привода нужен к началу L1 25.05.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 26.05; сборка трёх приводов с 28.05 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
+                "en": "Materials: the actuator sample is needed before L1 on 25 May 2027. Order two more compatible drives after the sample check targeted for 26 May; the three-drive assembly slot from 28 May is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
               }
             },
             {
@@ -12050,8 +12805,8 @@
                 "M07"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
-                "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
+                "ru": "Поставка: выбор плечевого привода завершается по плану 10.09.2027; PR5 разрешает заказ только после этого. 10.09 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
+                "en": "Materials: shoulder-actuator selection is targeted for 10 September 2027; PR5 permits ordering only afterward. 10 September is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
               }
             },
             {
@@ -12501,8 +13256,8 @@
                 "TAIL_T04_PASS"
               ],
               "material_ready_condition": {
-                "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
-                "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
+                "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 28.12.2027. Слот T05 с 28.12 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
+                "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 28 December 2027. The T05 slot from 28 December does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
               }
             },
             {
@@ -15218,8 +15973,8 @@
     "supplier_lead_times_validated": false,
     "elapsed_waits_reserved": false,
     "explanation": {
-      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 8 ч 20 мин, 50 ч в неделю; воскресенье свободно. Отпусков и параллельной работы нет; календарь рассчитан до 31.03.2028. 2 591 ч 40 мин обязательной работы завершаются 31.12.2027. Изучение — 701 ч, реализация — 1 231 ч, проверка — 659 ч 40 мин. Все часы распределены по 50-часовой неделе; изучение новых тем и физические испытания не сокращались. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
-      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 8 h 20 min, 50 h/week; Sunday off. No vacation or parallel work is assumed; the calendar runs through 31 March 2028. 2,591 h 40 min of required work finish on 31 December 2027. Learning: 701 h; implementation: 1,231 h; verification: 659 h 40 min. All hours are scheduled within the 50-hour week; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
+      "ru": "2 января 2027 — ознакомление с планом; учебные задания с понедельника, 04.01.2027. Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье, отпуска и праздники свободны. Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до 30.09.2028. 3 049 ч 40 мин обязательной работы завершаются 29.07.2028. Изучение — 818 ч, реализация — 1 478 ч, проверка — 753 ч 40 мин. Все часы распределены по 40-часовой неделе; изучение новых тем и физические испытания не сокращались. Даты зависят от приёмок и наличия деталей; отдельный процент на непредсказуемые переделки не добавлен.",
+      "en": "2 January 2027: programme orientation; study tasks start Monday 4 January 2027. Mon–Sat at 6 h 40 min, 40 h/week; Sundays, vacations and holidays are off. Parallel work is not assumed; Beetroot sessions (Jan-Apr 2027) sit inside these 40 h and are credited in M04/M06/U7; the calendar runs through 30 September 2028. 3,049 h 40 min of required work finish on 29 July 2028. Learning: 818 h; implementation: 1,478 h; verification: 753 h 40 min. All hours are scheduled within the 40-hour week; new learning and physical trials are retained. Dates depend on acceptance and materials; no blanket rework percentage is added."
     },
     "material_ready_conditions": [
       {
@@ -15227,9 +15982,9 @@
         "stage": "L1",
         "task_index": 2,
         "source_task": "L1.L1c",
-        "nominal_slot_start": "2027-04-22",
+        "nominal_slot_start": "2027-05-26",
         "order_gate": "L1.L1a",
-        "nominal_gate_finish": "2027-04-21",
+        "nominal_gate_finish": "2027-05-24",
         "condition": {
           "ru": "Поставка: образец привода нужен к началу L1 19.04.2027. Ещё два совместимых привода заказываются после проверки образца, намеченной на 21.04; сборка трёх приводов с 22.04 возможна только после их получения. Время доставки не подтверждено. Пока детали в пути, выполнять независимые CAD/подготовительные работы и пересчитать даты зависимой сборки и испытаний.",
           "en": "Materials: the actuator sample is needed before L1 on 19 April 2027. Order two more compatible drives after the sample check targeted for 21 April; the three-drive assembly slot from 22 April is conditional on receipt. Delivery time is unconfirmed. Use independent CAD/preparation work during the wait and reforecast dependent assembly and trials."
@@ -15240,9 +15995,9 @@
         "stage": "A1",
         "task_index": 1,
         "source_task": "ARM.A02",
-        "nominal_slot_start": "2027-06-30",
+        "nominal_slot_start": "2027-09-29",
         "order_gate": "ARM.A01",
-        "nominal_gate_finish": "2027-06-30",
+        "nominal_gate_finish": "2027-09-29",
         "condition": {
           "ru": "Поставка: выбор плечевого привода завершается по плану 30.06.2027; PR5 разрешает заказ только после этого. 30.06 — начало планового слота A02, а не обещание получения привода в тот же день. Работы с приводом и нагрузочная проверка ждут фактической поставки; независимую подготовку оснастки можно продолжать. Если ожидание не помещается в перестановку работ, пересчитать окончание A02 и последующие даты.",
           "en": "Materials: shoulder-actuator selection is targeted for 30 June 2027; PR5 permits ordering only afterward. 30 June is the nominal A02 work slot, not a promise of same-day receipt. Motor-dependent work and loaded qualification wait for actual delivery; independent fixture preparation may continue. If resequencing cannot absorb the wait, reforecast A02 completion and dependent dates."
@@ -15253,9 +16008,9 @@
         "stage": "T2",
         "task_index": 1,
         "source_task": "TAIL.T05",
-        "nominal_slot_start": "2027-09-23",
+        "nominal_slot_start": "2028-01-28",
         "order_gate": "TAIL_T04_PASS",
-        "nominal_gate_finish": "2027-09-23",
+        "nominal_gate_finish": "2028-01-28",
         "condition": {
           "ru": "Поставка: ещё четыре привода заказываются только после PASS первой активной секции T04, намеченного на 23.09.2027. Слот T05 с 23.09 не предполагает поставку в тот же день. Монтаж этих приводов, полная калибровка и завершение T05 зависят от получения деталей; на время доставки перенести независимые работы и при необходимости пересчитать даты. 0 ч свободной ёмкости не гарантируют покрытие календарного срока доставки.",
           "en": "Materials: order the other four drives only after first-active-section T04 PASS, targeted for 23 September 2027. The T05 slot from 23 September does not assume same-day delivery. Installing these drives, full calibration and T05 completion depend on receipt; bring independent work forward during shipping and reforecast dates when needed. The 0 h of unallocated capacity do not guarantee coverage of elapsed delivery time."
@@ -15263,18 +16018,57 @@
       }
     ]
   },
-  "work_finish": "2027-12-31",
-  "calendar_finish": "2028-03-31",
-  "calendar_capacity_minutes": 194500,
-  "allocated_minutes": 155500,
-  "buffer_minutes": 39000,
-  "daily_minutes": 500,
-  "weekly_hours": 50.0,
+  "work_finish": "2028-07-29",
+  "calendar_finish": "2028-09-30",
+  "calendar_capacity_minutes": 204400,
+  "allocated_minutes": 182980,
+  "buffer_minutes": 21420,
+  "daily_minutes": 400,
+  "weekly_hours": 40.0,
   "week_start": "2027-01-04",
   "first_partial_week_minutes": 0,
-  "final_partial_week_minutes": 2500,
-  "excluded_dates": [],
-  "interior_excluded_minutes": 0,
+  "final_partial_week_minutes": 0,
+  "excluded_dates": [
+    "2027-03-08",
+    "2027-06-28",
+    "2027-08-16",
+    "2027-08-17",
+    "2027-08-18",
+    "2027-08-19",
+    "2027-08-20",
+    "2027-08-21",
+    "2027-08-22",
+    "2027-08-23",
+    "2027-08-24",
+    "2027-08-25",
+    "2027-08-26",
+    "2027-08-27",
+    "2027-08-28",
+    "2027-08-29",
+    "2027-08-30",
+    "2027-08-31",
+    "2027-09-01",
+    "2027-09-02",
+    "2027-09-03",
+    "2027-10-14",
+    "2027-12-27",
+    "2027-12-28",
+    "2027-12-29",
+    "2027-12-30",
+    "2027-12-31",
+    "2028-01-01",
+    "2028-01-02",
+    "2028-01-03",
+    "2028-01-04",
+    "2028-01-05",
+    "2028-01-06",
+    "2028-01-07",
+    "2028-03-08",
+    "2028-05-01",
+    "2028-06-28",
+    "2028-08-24"
+  ],
+  "interior_excluded_minutes": 14000,
   "practica_2027": {
     "added_on": "2026-10-19",
     "extra_hours": 60,
@@ -15286,8 +16080,8 @@
     ]
   },
   "hour_review": {
-    "reviewed_on": "2026-11-11",
-    "tasks_reviewed": 127,
+    "reviewed_on": "2026-12-26",
+    "tasks_reviewed": 151,
     "report": "task-hour-review.json",
     "method": "individual nominal effort, no proportional compression",
     "new_learning_floor_source": "156da32:estimate.json",

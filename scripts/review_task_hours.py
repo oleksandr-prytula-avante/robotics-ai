@@ -11,7 +11,9 @@ from pathlib import Path
 from calendar_settings import VERSION, START, DEADLINE, capacity_minutes, as_hours
 
 ROOT = Path(__file__).resolve().parents[1]
-REVIEWED_ON = '2026-11-11'
+REVIEWED_ON = '2026-12-26'
+# Редакция 4.9: изучение по этим задачам зачтено пройденной частью Beetroot (модули 0–2, ноябрь–декабрь 2026), а не сокращено.
+BEETROOT_CREDITED = {'M04.1', 'M04.2', 'M06.1', 'M06.2', 'M06.4', 'M06.7'}
 
 # New robotics learning is retained or increased. Savings are in familiar coding,
 # reused infrastructure and reviews of evidence already produced by experiments.
@@ -36,10 +38,11 @@ REVIEW = {
         ('0/3/4', 'Единый проверяемый модуль; время оставлено на объяснение ошибок единиц и вырожденности.', 'Build one testable module and retain time to explain unit errors and degeneracy.'),
     ],
     'M04': [
-        ('26/9/5', 'Электроника с нуля: токовые пути, схема, расчёт, паспорт и самостоятельное измерение.', 'Electronics starts from scratch and covers current paths, schematics, calculations, datasheets and independent measurements.'),
-        ('10/13/5', 'Новые ручные навыки пайки/обжима и подключения приборов требуют практики.', 'Practise the new manual skills of soldering, crimping and connecting instruments.'),
+        ('12/7/5', 'Редакция 4.9: основы и лабораторные работы зачтены self-paced модулем 0 и live М1 Beetroot; собственное измерение и расчёт сохранены.', 'Revision 4.9: basics and labs credited from Beetroot module 0 self-paced and module 1 live; own measurement and calculation retained.'),
+        ('6/10/5', 'Редакция 4.9: измерение мультиметром зачтено из Beetroot М1; ручные навыки пайки/обжима сохранены, лабораторная часть сокращена на зачтённые live-опыты.', 'Revision 4.9: multimeter measurement credited from Beetroot module 1; manual soldering/crimping retained, lab part reduced by credited live experiments.'),
         ('8/13/5', 'RC, логические уровни и защита нагрузки изучаются с физическими опытами.', 'Learn RC circuits, logic levels and load protection through physical experiments.'),
         ('12/10/4', 'Сигналы новые; Python используется как инструмент без повторного обучения языку.', 'Signals are new. Use familiar Python as a tool.'),
+        ('3/7/2', 'Ранний физический гейт на ESP32 после Beetroot М1–М3: шасси, ультразвук, e-stop, лог в Python.', 'Early physical gate on ESP32 after Beetroot modules 1–3: chassis, ultrasonic, e-stop, Python log.'),
     ],
     'M05': [
         ('16/15/3', 'Новый CAD: ограничения эскиза, параметризация и самостоятельное воспроизведение.', 'CAD is new. Cover sketch constraints, parametrisation and independent reproduction.'),
@@ -47,13 +50,16 @@ REVIEW = {
         ('13/14/6', 'Посадки и элементы конструкций новые; образцы и повторная сборка обязательны.', 'Fits and structural features are new. Test samples and repeat the assembly.'),
         ('20/9/4', 'Механика новая: ручная статика, прочность, прогиб и ограничения материала.', 'Mechanics is new. Work out statics, strength, deflection and material limits by hand.'),
         ('2/8/7', 'Профиль имеющегося принтера используется повторно; измерения образцов сохранены.', 'Reuse the existing printer profile and retain sample measurements.'),
+        ('10/8/2', 'Редакция 4.9: материалы, производство и GD&T добавлены по бакалаврскому слою; выбор алюминий/пластик — только после расчёта D1.', 'Revision 4.9: materials, manufacturing and GD&T added from the bachelor layer; aluminium-vs-plastic decided only after the D1 calculation.'),
     ],
     'M06': [
-        ('9/8/2', 'Новые MCU и электрические пределы; обычная организация кода уже знакома.', 'Microcontrollers and electrical limits are new. Code organisation is familiar.'),
-        ('12/13/5', 'Освоение периферии и одной реальной шины по измеренным сигналам.', 'Learn peripherals and one physical bus using measured signals.'),
+        ('5/8/2', 'Редакция 4.9: IDE/toolchain и границы ESP32-S3 зачтены из Beetroot М1; электрические ограничения стенда сохранены.', 'Revision 4.9: IDE/toolchain and ESP32-S3 limits credited from Beetroot module 1; rig electrical limits retained.'),
+        ('6/8/5', 'Редакция 4.9: GPIO/PWM/ADC и их лабораторные работы зачтены из Beetroot М1–М3; одна реальная шина по измеренным сигналам сохранена, CAN — отдельной задачей U6.', 'Revision 4.9: GPIO/PWM/ADC and their labs credited from Beetroot modules 1–3; one physical bus on measured signals retained, CAN is separate task U6.'),
         ('3/10/4', 'Формат пакета и владение данными используют опыт разработки; ограничения MCU изучаются отдельно.', 'Apply prior development experience to packet format and data ownership. Study MCU constraints separately.'),
-        ('9/10/6', 'Новые RTOS/ISR, измерение джиттера и аппаратный watchdog.', 'RTOS and ISRs are new, along with jitter measurement and the hardware watchdog.'),
+        ('7/7/6', 'Редакция 4.9: прерывания/таймеры и их live-опыты зачтены из Beetroot М2; RTOS, измерение джиттера и аппаратный watchdog сохранены.', 'Revision 4.9: interrupts/timers and their live experiments credited from Beetroot module 2; RTOS, jitter measurement and the hardware watchdog retained.'),
         ('5/14/10', 'Физические F1–F10 и независимая остановка сохранены полностью.', 'Preserve all physical F1–F10 tests and the independent stop.'),
+        ('4/3/1', 'Редакция 4.9: CAN/TWAI — новая шина сверх UART/I2C/SPI из Beetroot М4; терминация и ошибки на двух узлах.', 'Revision 4.9: CAN/TWAI is a new bus beyond Beetroot module 4 UART/I2C/SPI; termination and errors on two nodes.'),
+        ('6/18/6', 'Редакция 4.9: собственная плата по образцу Beetroot М5 (KiCad/Gerber), уроки модуля зачтены частично; плата — под стенд M07, изготовление на стороне.', 'Revision 4.9: own board following Beetroot module 5 (KiCad/Gerber), module lessons partly credited; designed for the M07 rig, fabrication outsourced.'),
     ],
     'M07': [
         ('12/10/4', 'Новые приводы/редукторы: требования, передаточное отношение, потери и люфт.', 'Actuators and gearboxes are new. Cover requirements, gear ratio, losses and backlash.'),
@@ -117,6 +123,7 @@ REVIEW = {
         ('8/8/6', 'HIL и согласование времени новые; выделено 22 ч на одну замкнутую связку.', 'HIL and synchronisation are new. Allow 22 hours for one closed-loop setup.'),
         ('4/5/5', 'Готовый физический сценарий L1 сопоставляется с моделью, без второй серии разработки.', 'Compare the existing physical L1 case with the model.'),
         ('4/7/5', 'Вводный контактный опыт на существующей стопе и движке; эталоны и dt/dt2 сохранены.', 'Run an introductory contact experiment with the existing foot and engine. Preserve the references and the dt and dt/2 checks.'),
+        ('6/8/2', 'Редакция 4.9: PyBullet/MuJoCo — короткий сравнительный контактный стенд на том же URDF; Isaac/Webots только таблицей.', 'Revision 4.9: PyBullet/MuJoCo short contact comparison on the same URDF; Isaac/Webots table only.'),
     ],
     'A1': [
         ('15/16/6', 'Новая шестикоординатная конструкция, плечевые нагрузки и выбор приводов.', 'The six-axis design, arm loads and actuator selection are new.'),
@@ -173,12 +180,16 @@ REVIEW = {
         ('2/3/2', 'Один обычный автомат состояний; поведение хватания новое, программная техника знакома.', 'Use a conventional state machine. Grasping behaviour is new and the programming technique is familiar.'),
         ('2/2/2', 'Согласовать уже существующие интерфейсы, не реализовывать второй ROS-слой.', 'Align existing interfaces within the shared ROS layer.'),
         ('1/1/1', 'Минимальное разрешение/отмена в существующем интерфейсе, без отдельного UI-проекта.', 'Add minimal authorisation and cancellation controls to the existing interface.'),
+        ('8/16/6', 'Редакция 4.9: полный vision grasp pipeline в симуляции поверх M14/DL и M16; таксономия отказов обязательна.', 'Revision 4.9: full vision grasp pipeline in simulation over M14/DL and M16; failure taxonomy required.'),
+        ('2/1/1', 'Редакция 4.9: 25+ повторных попыток и явная граница применимости вместо единичного успеха.', 'Revision 4.9: 25+ repeated trials and an explicit applicability boundary instead of a single success.'),
     ],
     'M14': [
         ('8/8/5', 'Новая геометрическая калибровка камеры и независимые позы сохраняются.', 'Retain the new geometric camera calibration and independent test poses.'),
         ('3/5/3', 'Один простой цветовой/геометрический метод в фиксированной рабочей области.', 'Use one simple colour or geometry method in a fixed workspace.'),
         ('3/4/3', 'Новая связь камера–манипулятор; готовые преобразования и границы используются повторно.', 'The camera-to-arm relationship is new. Reuse the existing transforms and limits.'),
         ('2/3/3', 'Один ROS-узел на готовом каркасе S2, со всеми отрицательными сценариями.', 'Build one ROS node on the S2 scaffold and retain all failure cases.'),
+        ('14/18/8', 'Редакция 4.9: DL-восприятие на pretrained моделях против классики M14.2, метрики на CPU и негативные сценарии.', 'Revision 4.9: DL perception with pretrained models against the M14.2 classic baseline, CPU metrics and negative scenes.'),
+        ('3/4/1', 'Редакция 4.9: RGB-D/point cloud лаб и ball-tracking гейт (Roadmap 4.8–4.9) поверх классической калибровки.', 'Revision 4.9: RGB-D/point-cloud lab and ball-tracking gate (Roadmap 4.8–4.9) over the classic calibration.'),
     ],
     'M18': [
         ('6/7/5', 'Новые разбиения по сеансам; сбор и ROI используются из M14.', 'Session-based splits are new. Reuse data collection and ROI from M14.'),
@@ -201,8 +212,33 @@ REVIEW = {
         ('1/1:30/1:30', 'Упаковать существующие CI/окружение/CAD по единому шаблону; снят 1 ч повторной организации. Изучение сохранено.', 'Package existing CI, environment and CAD assets using one template. Cut one hour of reorganisation and retain the learning time.'),
         ('0/0:30/2:30', 'Воспроизвести те же три готовых сценария общим запуском; снят 1 ч подготовки и оформления. Физическая приёмка не повторяется.', 'Reproduce the same three existing scenarios through a shared launch. Cut one hour of setup and presentation and reuse the physical acceptance evidence.'),
         ('1/0:30/1:10', 'Портфолио из готовых материалов по короткому шаблону; сняты 1 ч 20 мин подготовки/редактирования. Час изучения и объяснение решений сохранены.', 'Build the portfolio from existing materials using a short template. Cut one hour and 20 minutes of setup and editing and retain one hour of study and the design explanation.'),
+        ('2/12/6', 'Редакция 4.9: страница проекта и демо-видео 30–90 с на каждое устройство по формату Roadmap 9.3, а не один пакет в конце.', 'Revision 4.9: a project page and 30–90 s demo video per device in Roadmap 9.3 format, not one end-of-programme package.'),
+        ('2/1/1', 'Редакция 4.9: резюме/интервью на своих артефактах и чеклист безопасности/этики (Roadmap 9.5–9.7).', 'Revision 4.9: resume/interview answers from own artefacts and a safety/ethics checklist (Roadmap 9.5–9.7).'),
     ],
     'G4': [('0/1/3', 'Итоговое решение по собранным доказательствам всех проектов, без второго выпуска.', 'Make the final decision using the evidence already collected across all projects.')],
+    'M20': [
+        ('8/10/4', 'Редакция 4.9: EKF поверх M11 на записанном отказе; полный D_STATE остаётся elective.', 'Revision 4.9: EKF over M11 on a recorded failure; full D_STATE remains elective.'),
+        ('6/8/4', 'Редакция 4.9: LQR против PID на одном суставе/стенде из M10.', 'Revision 4.9: LQR vs PID on one M10 joint/rig.'),
+        ('2/1/1', 'Редакция 4.9: малый MPC и QP-постановка для двух опор; полные D_FORCE/D_MPC — elective.', 'Revision 4.9: small MPC and QP formulation for two supports; full D_FORCE/D_MPC elective.'),
+    ],
+    'M15': [
+        ('10/7/3', 'Редакция 4.9: свои A* и potential fields на гриде; локальный минимум воспроизведён.', 'Revision 4.9: own A* and potential fields on a grid; local minimum reproduced.'),
+        ('8/14/6', 'Редакция 4.9: slam_toolbox + AMCL в симуляции с таблицей ошибок траектории.', 'Revision 4.9: slam_toolbox + AMCL in simulation with a trajectory-error table.'),
+        ('1/4/2', 'Редакция 4.9: Nav2 delivery-демо с динамическим препятствием и recovery.', 'Revision 4.9: Nav2 delivery demo with a dynamic obstacle and recovery.'),
+    ],
+    'M21': [
+        ('10/14/6', 'Редакция 4.9: PPO Pendulum→Reacher, reward и held-out оценка на 20–50 трайалах.', 'Revision 4.9: PPO Pendulum→Reacher, reward design and held-out evaluation over 20–50 trials.'),
+        ('6/12/4', 'Редакция 4.9: BC и одна DAgger-итерация в симуляции против классического контроллера.', 'Revision 4.9: BC and one DAgger iteration in simulation against the classic controller.'),
+        ('6/2/0', 'Редакция 4.9: VLA/VLM только обзор и инференс готовой модели; обучения VLA нет.', 'Revision 4.9: VLA/VLM overview and ready-model inference only; no VLA training.'),
+    ],
+    'D1S': [
+        ('10/20/6', 'Редакция 4.9: два колёсно-шагающих модуля и стыковка в симуляции по образцу DDT D1.', 'Revision 4.9: two wheel-legged modules and docking in simulation modelled on DDT D1.'),
+        ('6/14/4', 'Редакция 4.9: слияние с BOX-модулем и совместная координация в симуляции.', 'Revision 4.9: merging with a BOX module and joint coordination in simulation.'),
+    ],
+    'D1P': [
+        ('8/34/8', 'Редакция 4.9: один физический бипед-модуль на приводах M07, баланс в страховочной раме.', 'Revision 4.9: one physical biped module on M07 actuators, balance in a safety frame.'),
+        ('6/24/10', 'Редакция 4.9: стенд стыковки второго модуля/BOX: питание, шина, совместная поза.', 'Revision 4.9: docking stand for a second module/BOX: power, bus, joint pose.'),
+    ],
 }
 
 
@@ -242,7 +278,7 @@ def main():
             previous = next((r for r in prior['tasks'] if r['key'] == key), None) if prior else None
             old = previous['before'] if previous else {c: task[c] for c in hours}
             floor = previous['pre_compression_learn'] if previous else baseline['items'][stage]['tasks'][index]['learn']
-            assert stage == 'M01' or hours['learn'] >= floor, f'New learning cut: {key}'
+            assert stage == 'M01' or key in BEETROOT_CREDITED or hours['learn'] >= floor, f'New learning cut: {key}'
             task.update(hours, hours=as_hours(sum(minutes.values())))
             reviewed.append({'key': key, 'stage': stage, 'title': task['title'],
                              'before': old, 'pre_compression_learn': floor,

@@ -3,9 +3,9 @@
   "reviewed_on": "2026-11-18",
   "source": "estimate.json",
   "verified_calendar": "schedule.json",
-  "source_version": "4.8",
+  "source_version": "4.9",
   "start": "2027-01-04",
-  "deadline": "2028-03-31",
+  "deadline": "2028-09-30",
   "weekly_hours": 40.0,
   "workdays": [
     "Monday",
@@ -15,9 +15,48 @@
     "Friday",
     "Saturday"
   ],
-  "excluded_dates": [],
+  "excluded_dates": [
+    "2027-03-08",
+    "2027-06-28",
+    "2027-08-16",
+    "2027-08-17",
+    "2027-08-18",
+    "2027-08-19",
+    "2027-08-20",
+    "2027-08-21",
+    "2027-08-22",
+    "2027-08-23",
+    "2027-08-24",
+    "2027-08-25",
+    "2027-08-26",
+    "2027-08-27",
+    "2027-08-28",
+    "2027-08-29",
+    "2027-08-30",
+    "2027-08-31",
+    "2027-09-01",
+    "2027-09-02",
+    "2027-09-03",
+    "2027-10-14",
+    "2027-12-27",
+    "2027-12-28",
+    "2027-12-29",
+    "2027-12-30",
+    "2027-12-31",
+    "2028-01-01",
+    "2028-01-02",
+    "2028-01-03",
+    "2028-01-04",
+    "2028-01-05",
+    "2028-01-06",
+    "2028-01-07",
+    "2028-03-08",
+    "2028-05-01",
+    "2028-06-28",
+    "2028-08-24"
+  ],
   "daily_minutes": 400,
-  "workday_count": 389,
+  "workday_count": 511,
   "orientation": {
     "date": "2027-01-02",
     "title": {
@@ -26,22 +65,22 @@
     },
     "counts_toward_core_hours": false
   },
-  "capacity_minutes": 155600,
-  "base_hours": 2591.6666666666665,
+  "capacity_minutes": 204400,
+  "base_hours": 3049.6666666666665,
   "category_minutes": {
-    "learn": 42060,
-    "build": 73860,
-    "verify": 39580
+    "learn": 49080,
+    "build": 88680,
+    "verify": 45220
   },
-  "work_finish": "2028-03-31",
-  "buffer_minutes": 100,
+  "work_finish": "2028-07-29",
+  "buffer_minutes": 21420,
   "assumptions": [
-    "2 January is orientation only; study starts Monday 4 January. Mon–Sat at 6 h 40 min, Sundays off. No vacation, parallel work or outside workdays are assumed. Total: 40 h/week.",
-    "All 127 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.",
+    "2 January is orientation only; study starts Monday 4 January. Mon-Sat at 6 h 40 min = 40 h/week in work weeks; Sundays, vacations (summer 2027, winter 2027/28) and holiday dates in excluded_dates are off. Beetroot sessions (Jan-Apr 2027) sit inside these 40 h: their topics are credited in M04/M06/U7, the remainder draws on the CAP buffer. Calendar runs through 30 September 2028.",
+    "All 151 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.",
     "Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.",
     "Selected reading and course study are already included in learning hours.",
     "Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.",
-    "Retain all 701 learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed."
+    "Retain all 818 learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed."
   ],
   "months": [
     {
@@ -58,8 +97,8 @@
     },
     {
       "month": "2027-03",
-      "capacity_minutes": 10800,
-      "allocated_minutes": 10800,
+      "capacity_minutes": 10400,
+      "allocated_minutes": 10400,
       "buffer_minutes": 0
     },
     {
@@ -76,8 +115,8 @@
     },
     {
       "month": "2027-06",
-      "capacity_minutes": 10400,
-      "allocated_minutes": 10400,
+      "capacity_minutes": 10000,
+      "allocated_minutes": 10000,
       "buffer_minutes": 0
     },
     {
@@ -88,20 +127,20 @@
     },
     {
       "month": "2027-08",
-      "capacity_minutes": 10400,
-      "allocated_minutes": 10400,
+      "capacity_minutes": 4800,
+      "allocated_minutes": 4800,
       "buffer_minutes": 0
     },
     {
       "month": "2027-09",
-      "capacity_minutes": 10400,
-      "allocated_minutes": 10400,
+      "capacity_minutes": 9200,
+      "allocated_minutes": 9200,
       "buffer_minutes": 0
     },
     {
       "month": "2027-10",
-      "capacity_minutes": 10400,
-      "allocated_minutes": 10400,
+      "capacity_minutes": 10000,
+      "allocated_minutes": 10000,
       "buffer_minutes": 0
     },
     {
@@ -112,14 +151,14 @@
     },
     {
       "month": "2027-12",
-      "capacity_minutes": 10800,
-      "allocated_minutes": 10800,
+      "capacity_minutes": 8800,
+      "allocated_minutes": 8800,
       "buffer_minutes": 0
     },
     {
       "month": "2028-01",
-      "capacity_minutes": 10400,
-      "allocated_minutes": 10400,
+      "capacity_minutes": 8000,
+      "allocated_minutes": 8000,
       "buffer_minutes": 0
     },
     {
@@ -130,14 +169,50 @@
     },
     {
       "month": "2028-03",
-      "capacity_minutes": 10800,
-      "allocated_minutes": 10700,
-      "buffer_minutes": 100
+      "capacity_minutes": 10400,
+      "allocated_minutes": 10400,
+      "buffer_minutes": 0
+    },
+    {
+      "month": "2028-04",
+      "capacity_minutes": 10000,
+      "allocated_minutes": 10000,
+      "buffer_minutes": 0
+    },
+    {
+      "month": "2028-05",
+      "capacity_minutes": 10400,
+      "allocated_minutes": 10400,
+      "buffer_minutes": 0
+    },
+    {
+      "month": "2028-06",
+      "capacity_minutes": 10000,
+      "allocated_minutes": 10000,
+      "buffer_minutes": 0
+    },
+    {
+      "month": "2028-07",
+      "capacity_minutes": 10400,
+      "allocated_minutes": 9780,
+      "buffer_minutes": 620
+    },
+    {
+      "month": "2028-08",
+      "capacity_minutes": 10400,
+      "allocated_minutes": 0,
+      "buffer_minutes": 10400
+    },
+    {
+      "month": "2028-09",
+      "capacity_minutes": 10400,
+      "allocated_minutes": 0,
+      "buffer_minutes": 10400
     }
   ],
   "core": {
-    "total_minutes": 155500,
-    "finish": "2028-03-31",
+    "total_minutes": 182980,
+    "finish": "2028-07-29",
     "stages": [
       {
         "id": "M01",
@@ -179,9 +254,9 @@
           "en": "Electronics, measurement and signals"
         },
         "track": "core",
-        "hours": 120,
+        "hours": 109,
         "start": "2027-01-22",
-        "end": "2027-02-12"
+        "end": "2027-02-11"
       },
       {
         "id": "M05",
@@ -190,9 +265,9 @@
           "en": "CAD, structures, FDM and a passive leg"
         },
         "track": "core",
-        "hours": 160,
-        "start": "2027-02-12",
-        "end": "2027-03-12"
+        "hours": 180,
+        "start": "2027-02-11",
+        "end": "2027-03-16"
       },
       {
         "id": "M06",
@@ -201,9 +276,9 @@
           "en": "Embedded controller and physical interfaces"
         },
         "track": "core",
-        "hours": 120,
-        "start": "2027-03-12",
-        "end": "2027-04-02"
+        "hours": 138,
+        "start": "2027-03-16",
+        "end": "2027-04-08"
       },
       {
         "id": "M07",
@@ -213,8 +288,8 @@
         },
         "track": "core",
         "hours": 104,
-        "start": "2027-04-02",
-        "end": "2027-04-21"
+        "start": "2027-04-08",
+        "end": "2027-04-27"
       },
       {
         "id": "M08",
@@ -224,8 +299,8 @@
         },
         "track": "core",
         "hours": 99,
-        "start": "2027-04-21",
-        "end": "2027-05-08"
+        "start": "2027-04-27",
+        "end": "2027-05-14"
       },
       {
         "id": "D1",
@@ -235,8 +310,8 @@
         },
         "track": "core",
         "hours": 42,
-        "start": "2027-05-08",
-        "end": "2027-05-15"
+        "start": "2027-05-14",
+        "end": "2027-05-21"
       },
       {
         "id": "L1",
@@ -246,8 +321,8 @@
         },
         "track": "hexapod",
         "hours": 76,
-        "start": "2027-05-15",
-        "end": "2027-05-28"
+        "start": "2027-05-21",
+        "end": "2027-06-03"
       },
       {
         "id": "G1",
@@ -257,8 +332,8 @@
         },
         "track": "gate",
         "hours": 4,
-        "start": "2027-05-28",
-        "end": "2027-05-29"
+        "start": "2027-06-04",
+        "end": "2027-06-04"
       },
       {
         "id": "M03",
@@ -268,8 +343,8 @@
         },
         "track": "core",
         "hours": 48,
-        "start": "2027-05-29",
-        "end": "2027-06-07"
+        "start": "2027-06-04",
+        "end": "2027-06-12"
       },
       {
         "id": "S2",
@@ -279,8 +354,8 @@
         },
         "track": "core",
         "hours": 54,
-        "start": "2027-06-07",
-        "end": "2027-06-16"
+        "start": "2027-06-12",
+        "end": "2027-06-22"
       },
       {
         "id": "D2",
@@ -290,8 +365,8 @@
         },
         "track": "core",
         "hours": 54,
-        "start": "2027-06-16",
-        "end": "2027-06-25"
+        "start": "2027-06-22",
+        "end": "2027-07-02"
       },
       {
         "id": "M11",
@@ -301,8 +376,8 @@
         },
         "track": "core",
         "hours": 60,
-        "start": "2027-06-25",
-        "end": "2027-07-06"
+        "start": "2027-07-03",
+        "end": "2027-07-13"
       },
       {
         "id": "M10",
@@ -312,8 +387,19 @@
         },
         "track": "core",
         "hours": 94,
-        "start": "2027-07-06",
-        "end": "2027-07-23"
+        "start": "2027-07-14",
+        "end": "2027-07-30"
+      },
+      {
+        "id": "M20",
+        "title": {
+          "ru": "QP, MPC и продвинутое управление (минимум ядра)",
+          "en": "QP, MPC and advanced control (core minimum)"
+        },
+        "track": "core",
+        "hours": 44,
+        "start": "2027-07-30",
+        "end": "2027-08-06"
       },
       {
         "id": "M13",
@@ -322,9 +408,20 @@
           "en": "One leg: model, MCU HIL and physical measurements"
         },
         "track": "core",
-        "hours": 84,
-        "start": "2027-07-23",
-        "end": "2027-08-06"
+        "hours": 100,
+        "start": "2027-08-06",
+        "end": "2027-09-13"
+      },
+      {
+        "id": "M15",
+        "title": {
+          "ru": "SLAM и навигация (минимум ядра)",
+          "en": "SLAM and navigation (core minimum)"
+        },
+        "track": "core",
+        "hours": 55,
+        "start": "2027-09-13",
+        "end": "2027-09-22"
       },
       {
         "id": "A1",
@@ -334,8 +431,8 @@
         },
         "track": "arm",
         "hours": 180,
-        "start": "2027-08-06",
-        "end": "2027-09-07"
+        "start": "2027-09-22",
+        "end": "2027-10-25"
       },
       {
         "id": "T1",
@@ -345,8 +442,8 @@
         },
         "track": "tail",
         "hours": 140,
-        "start": "2027-09-07",
-        "end": "2027-10-01"
+        "start": "2027-10-25",
+        "end": "2027-11-18"
       },
       {
         "id": "M19",
@@ -356,8 +453,8 @@
         },
         "track": "hexapod",
         "hours": 136,
-        "start": "2027-10-01",
-        "end": "2027-10-26"
+        "start": "2027-11-18",
+        "end": "2027-12-13"
       },
       {
         "id": "M22",
@@ -367,8 +464,8 @@
         },
         "track": "hexapod",
         "hours": 145,
-        "start": "2027-10-26",
-        "end": "2027-11-19"
+        "start": "2027-12-13",
+        "end": "2028-01-20"
       },
       {
         "id": "G2",
@@ -378,8 +475,8 @@
         },
         "track": "gate",
         "hours": 4,
-        "start": "2027-11-19",
-        "end": "2027-11-20"
+        "start": "2028-01-20",
+        "end": "2028-01-20"
       },
       {
         "id": "T2",
@@ -389,8 +486,8 @@
         },
         "track": "tail",
         "hours": 150,
-        "start": "2027-11-20",
-        "end": "2027-12-16"
+        "start": "2028-01-20",
+        "end": "2028-02-16"
       },
       {
         "id": "M23",
@@ -400,8 +497,30 @@
         },
         "track": "hexapod",
         "hours": 140,
-        "start": "2027-12-16",
-        "end": "2028-01-10"
+        "start": "2028-02-16",
+        "end": "2028-03-13"
+      },
+      {
+        "id": "D1S",
+        "title": {
+          "ru": "Модульный колёсно-шагающий дуэт в симуляции (D1-inspired)",
+          "en": "Modular wheel-legged duo in simulation (D1-inspired)"
+        },
+        "track": "d1",
+        "hours": 60,
+        "start": "2028-03-13",
+        "end": "2028-03-23"
+      },
+      {
+        "id": "D1P",
+        "title": {
+          "ru": "Один физический колёсно-шагающий бипед-модуль и стенд стыковки",
+          "en": "One physical wheel-legged biped module and docking stand"
+        },
+        "track": "d1",
+        "hours": 90,
+        "start": "2028-03-23",
+        "end": "2028-04-07"
       },
       {
         "id": "M16",
@@ -411,8 +530,8 @@
         },
         "track": "core",
         "hours": 40,
-        "start": "2028-01-10",
-        "end": "2028-01-17"
+        "start": "2028-04-07",
+        "end": "2028-04-14"
       },
       {
         "id": "A2",
@@ -422,8 +541,8 @@
         },
         "track": "arm",
         "hours": 130,
-        "start": "2028-01-17",
-        "end": "2028-02-09"
+        "start": "2028-04-14",
+        "end": "2028-05-09"
       },
       {
         "id": "M17",
@@ -432,9 +551,9 @@
           "en": "Manipulation contract and operator control"
         },
         "track": "core",
-        "hours": 16,
-        "start": "2028-02-09",
-        "end": "2028-02-11"
+        "hours": 50,
+        "start": "2028-05-09",
+        "end": "2028-05-17"
       },
       {
         "id": "M14",
@@ -443,9 +562,9 @@
           "en": "Arm vision: measurable geometry and a classical baseline"
         },
         "track": "core",
-        "hours": 50,
-        "start": "2028-02-11",
-        "end": "2028-02-21"
+        "hours": 98,
+        "start": "2028-05-17",
+        "end": "2028-06-03"
       },
       {
         "id": "M18",
@@ -455,8 +574,19 @@
         },
         "track": "core",
         "hours": 64,
-        "start": "2028-02-21",
-        "end": "2028-03-02"
+        "start": "2028-06-03",
+        "end": "2028-06-14"
+      },
+      {
+        "id": "M21",
+        "title": {
+          "ru": "Обучение по демонстрациям и RL (минимум ядра)",
+          "en": "Imitation learning and RL (core minimum)"
+        },
+        "track": "core",
+        "hours": 60,
+        "start": "2028-06-15",
+        "end": "2028-06-24"
       },
       {
         "id": "A3",
@@ -466,8 +596,8 @@
         },
         "track": "arm",
         "hours": 96,
-        "start": "2028-03-02",
-        "end": "2028-03-20"
+        "start": "2028-06-26",
+        "end": "2028-07-13"
       },
       {
         "id": "G3",
@@ -477,8 +607,8 @@
         },
         "track": "gate",
         "hours": 4,
-        "start": "2028-03-20",
-        "end": "2028-03-20"
+        "start": "2028-07-13",
+        "end": "2028-07-13"
       },
       {
         "id": "T3",
@@ -488,8 +618,8 @@
         },
         "track": "tail",
         "hours": 50,
-        "start": "2028-03-20",
-        "end": "2028-03-29"
+        "start": "2028-07-14",
+        "end": "2028-07-22"
       },
       {
         "id": "M24",
@@ -498,9 +628,9 @@
           "en": "One release and evidence package for three projects"
         },
         "track": "core",
-        "hours": 11.666666666666666,
-        "start": "2028-03-29",
-        "end": "2028-03-31"
+        "hours": 35.666666666666664,
+        "start": "2028-07-22",
+        "end": "2028-07-28"
       },
       {
         "id": "G4",
@@ -510,8 +640,8 @@
         },
         "track": "gate",
         "hours": 4,
-        "start": "2028-03-31",
-        "end": "2028-03-31"
+        "start": "2028-07-28",
+        "end": "2028-07-29"
       }
     ],
     "segments": [
@@ -743,55 +873,62 @@
         "date": "2027-01-27",
         "stage": "M04",
         "task_index": 0,
-        "minutes": 400,
+        "minutes": 160,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-01-27",
+        "stage": "M04",
+        "task_index": 1,
+        "minutes": 240,
+        "day_offset_minutes": 160
       },
       {
         "date": "2027-01-28",
         "stage": "M04",
-        "task_index": 0,
+        "task_index": 1,
         "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-01-29",
-        "stage": "M04",
-        "task_index": 0,
-        "minutes": 320,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-01-29",
         "stage": "M04",
         "task_index": 1,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-01-30",
         "stage": "M04",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 220,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-01-30",
+        "stage": "M04",
+        "task_index": 2,
+        "minutes": 180,
+        "day_offset_minutes": 220
       },
       {
         "date": "2027-02-01",
         "stage": "M04",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-02",
         "stage": "M04",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-03",
         "stage": "M04",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
@@ -799,71 +936,78 @@
         "date": "2027-02-04",
         "stage": "M04",
         "task_index": 2,
-        "minutes": 400,
+        "minutes": 180,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-02-04",
+        "stage": "M04",
+        "task_index": 3,
+        "minutes": 220,
+        "day_offset_minutes": 180
       },
       {
         "date": "2027-02-05",
         "stage": "M04",
-        "task_index": 2,
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-06",
         "stage": "M04",
-        "task_index": 2,
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-08",
         "stage": "M04",
-        "task_index": 2,
-        "minutes": 360,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-02-08",
-        "stage": "M04",
         "task_index": 3,
-        "minutes": 40,
-        "day_offset_minutes": 360
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-02-09",
         "stage": "M04",
         "task_index": 3,
-        "minutes": 400,
+        "minutes": 140,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-02-09",
+        "stage": "M04",
+        "task_index": 4,
+        "minutes": 260,
+        "day_offset_minutes": 140
       },
       {
         "date": "2027-02-10",
         "stage": "M04",
-        "task_index": 3,
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-11",
         "stage": "M04",
-        "task_index": 3,
-        "minutes": 400,
+        "task_index": 4,
+        "minutes": 60,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-02-12",
-        "stage": "M04",
-        "task_index": 3,
-        "minutes": 320,
-        "day_offset_minutes": 0
+        "date": "2027-02-11",
+        "stage": "M05",
+        "task_index": 0,
+        "minutes": 340,
+        "day_offset_minutes": 60
       },
       {
         "date": "2027-02-12",
         "stage": "M05",
         "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-02-13",
@@ -890,22 +1034,22 @@
         "date": "2027-02-17",
         "stage": "M05",
         "task_index": 0,
-        "minutes": 400,
+        "minutes": 100,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-02-18",
+        "date": "2027-02-17",
         "stage": "M05",
-        "task_index": 0,
-        "minutes": 360,
-        "day_offset_minutes": 0
+        "task_index": 1,
+        "minutes": 300,
+        "day_offset_minutes": 100
       },
       {
         "date": "2027-02-18",
         "stage": "M05",
         "task_index": 1,
-        "minutes": 40,
-        "day_offset_minutes": 360
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-02-19",
@@ -939,29 +1083,29 @@
         "date": "2027-02-24",
         "stage": "M05",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 280,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-02-24",
+        "stage": "M05",
+        "task_index": 2,
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-02-25",
         "stage": "M05",
-        "task_index": 1,
+        "task_index": 2,
         "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-02-26",
-        "stage": "M05",
-        "task_index": 1,
-        "minutes": 140,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-02-26",
         "stage": "M05",
         "task_index": 2,
-        "minutes": 260,
-        "day_offset_minutes": 140
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-02-27",
@@ -981,29 +1125,29 @@
         "date": "2027-03-02",
         "stage": "M05",
         "task_index": 2,
-        "minutes": 400,
+        "minutes": 260,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-03-02",
+        "stage": "M05",
+        "task_index": 3,
+        "minutes": 140,
+        "day_offset_minutes": 260
       },
       {
         "date": "2027-03-03",
         "stage": "M05",
-        "task_index": 2,
+        "task_index": 3,
         "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-03-04",
-        "stage": "M05",
-        "task_index": 2,
-        "minutes": 120,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-04",
         "stage": "M05",
         "task_index": 3,
-        "minutes": 280,
-        "day_offset_minutes": 120
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-03-05",
@@ -1020,32 +1164,25 @@
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-03-08",
+        "date": "2027-03-09",
         "stage": "M05",
         "task_index": 3,
-        "minutes": 400,
+        "minutes": 240,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-09",
         "stage": "M05",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-03-10",
-        "stage": "M05",
-        "task_index": 3,
-        "minutes": 100,
-        "day_offset_minutes": 0
+        "task_index": 4,
+        "minutes": 160,
+        "day_offset_minutes": 240
       },
       {
         "date": "2027-03-10",
         "stage": "M05",
         "task_index": 4,
-        "minutes": 300,
-        "day_offset_minutes": 100
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-03-11",
@@ -1058,57 +1195,64 @@
         "date": "2027-03-12",
         "stage": "M05",
         "task_index": 4,
-        "minutes": 320,
+        "minutes": 60,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-12",
-        "stage": "M06",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "stage": "M05",
+        "task_index": 5,
+        "minutes": 340,
+        "day_offset_minutes": 60
       },
       {
         "date": "2027-03-13",
-        "stage": "M06",
-        "task_index": 0,
+        "stage": "M05",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-15",
-        "stage": "M06",
-        "task_index": 0,
+        "stage": "M05",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-16",
-        "stage": "M06",
-        "task_index": 0,
-        "minutes": 260,
+        "stage": "M05",
+        "task_index": 5,
+        "minutes": 60,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-16",
         "stage": "M06",
-        "task_index": 1,
-        "minutes": 140,
-        "day_offset_minutes": 260
+        "task_index": 0,
+        "minutes": 340,
+        "day_offset_minutes": 60
       },
       {
         "date": "2027-03-17",
         "stage": "M06",
-        "task_index": 1,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-18",
         "stage": "M06",
-        "task_index": 1,
-        "minutes": 400,
+        "task_index": 0,
+        "minutes": 160,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-03-18",
+        "stage": "M06",
+        "task_index": 1,
+        "minutes": 240,
+        "day_offset_minutes": 160
       },
       {
         "date": "2027-03-19",
@@ -1128,15 +1272,15 @@
         "date": "2027-03-22",
         "stage": "M06",
         "task_index": 1,
-        "minutes": 60,
+        "minutes": 100,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-22",
         "stage": "M06",
         "task_index": 2,
-        "minutes": 340,
-        "day_offset_minutes": 60
+        "minutes": 300,
+        "day_offset_minutes": 100
       },
       {
         "date": "2027-03-23",
@@ -1149,15 +1293,15 @@
         "date": "2027-03-24",
         "stage": "M06",
         "task_index": 2,
-        "minutes": 280,
+        "minutes": 320,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-03-24",
         "stage": "M06",
         "task_index": 3,
-        "minutes": 120,
-        "day_offset_minutes": 280
+        "minutes": 80,
+        "day_offset_minutes": 320
       },
       {
         "date": "2027-03-25",
@@ -1177,22 +1321,22 @@
         "date": "2027-03-27",
         "stage": "M06",
         "task_index": 3,
-        "minutes": 400,
+        "minutes": 320,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-03-29",
+        "date": "2027-03-27",
         "stage": "M06",
-        "task_index": 3,
-        "minutes": 180,
-        "day_offset_minutes": 0
+        "task_index": 4,
+        "minutes": 80,
+        "day_offset_minutes": 320
       },
       {
         "date": "2027-03-29",
         "stage": "M06",
         "task_index": 4,
-        "minutes": 220,
-        "day_offset_minutes": 180
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-03-30",
@@ -1219,768 +1363,747 @@
         "date": "2027-04-02",
         "stage": "M06",
         "task_index": 4,
-        "minutes": 320,
+        "minutes": 60,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-02",
-        "stage": "M07",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "stage": "M06",
+        "task_index": 5,
+        "minutes": 340,
+        "day_offset_minutes": 60
       },
       {
         "date": "2027-04-03",
-        "stage": "M07",
-        "task_index": 0,
-        "minutes": 400,
+        "stage": "M06",
+        "task_index": 5,
+        "minutes": 140,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-04-03",
+        "stage": "M06",
+        "task_index": 6,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
         "date": "2027-04-05",
-        "stage": "M07",
-        "task_index": 0,
+        "stage": "M06",
+        "task_index": 6,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-06",
-        "stage": "M07",
-        "task_index": 0,
+        "stage": "M06",
+        "task_index": 6,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-07",
-        "stage": "M07",
-        "task_index": 0,
-        "minutes": 280,
+        "stage": "M06",
+        "task_index": 6,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-04-07",
-        "stage": "M07",
-        "task_index": 1,
-        "minutes": 120,
-        "day_offset_minutes": 280
+        "date": "2027-04-08",
+        "stage": "M06",
+        "task_index": 6,
+        "minutes": 340,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-04-08",
         "stage": "M07",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
+        "task_index": 0,
+        "minutes": 60,
+        "day_offset_minutes": 340
       },
       {
         "date": "2027-04-09",
         "stage": "M07",
-        "task_index": 1,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-10",
         "stage": "M07",
-        "task_index": 1,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-12",
         "stage": "M07",
-        "task_index": 1,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-13",
         "stage": "M07",
-        "task_index": 1,
-        "minutes": 140,
+        "task_index": 0,
+        "minutes": 300,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-13",
         "stage": "M07",
-        "task_index": 2,
-        "minutes": 260,
-        "day_offset_minutes": 140
+        "task_index": 1,
+        "minutes": 100,
+        "day_offset_minutes": 300
       },
       {
         "date": "2027-04-14",
         "stage": "M07",
-        "task_index": 2,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-15",
         "stage": "M07",
-        "task_index": 2,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-16",
         "stage": "M07",
-        "task_index": 2,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-17",
         "stage": "M07",
-        "task_index": 2,
-        "minutes": 40,
+        "task_index": 1,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-04-17",
-        "stage": "M07",
-        "task_index": 3,
-        "minutes": 360,
-        "day_offset_minutes": 40
       },
       {
         "date": "2027-04-19",
         "stage": "M07",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-04-20",
-        "stage": "M07",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-04-21",
-        "stage": "M07",
-        "task_index": 3,
+        "task_index": 1,
         "minutes": 160,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-04-21",
-        "stage": "M08",
-        "task_index": 0,
+        "date": "2027-04-19",
+        "stage": "M07",
+        "task_index": 2,
         "minutes": 240,
         "day_offset_minutes": 160
       },
       {
+        "date": "2027-04-20",
+        "stage": "M07",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-04-21",
+        "stage": "M07",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
         "date": "2027-04-22",
-        "stage": "M08",
-        "task_index": 0,
+        "stage": "M07",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-23",
-        "stage": "M08",
-        "task_index": 0,
-        "minutes": 320,
+        "stage": "M07",
+        "task_index": 2,
+        "minutes": 60,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-23",
-        "stage": "M08",
-        "task_index": 1,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "stage": "M07",
+        "task_index": 3,
+        "minutes": 340,
+        "day_offset_minutes": 60
       },
       {
         "date": "2027-04-24",
-        "stage": "M08",
-        "task_index": 1,
+        "stage": "M07",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-26",
-        "stage": "M08",
-        "task_index": 1,
+        "stage": "M07",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-27",
-        "stage": "M08",
-        "task_index": 1,
-        "minutes": 200,
+        "stage": "M07",
+        "task_index": 3,
+        "minutes": 180,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-27",
         "stage": "M08",
-        "task_index": 2,
-        "minutes": 200,
-        "day_offset_minutes": 200
+        "task_index": 0,
+        "minutes": 220,
+        "day_offset_minutes": 180
       },
       {
         "date": "2027-04-28",
         "stage": "M08",
-        "task_index": 2,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-04-29",
         "stage": "M08",
-        "task_index": 2,
+        "task_index": 0,
+        "minutes": 340,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-04-29",
+        "stage": "M08",
+        "task_index": 1,
+        "minutes": 60,
+        "day_offset_minutes": 340
+      },
+      {
+        "date": "2027-04-30",
+        "stage": "M08",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-04-30",
-        "stage": "M08",
-        "task_index": 2,
-        "minutes": 260,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-04-30",
-        "stage": "M08",
-        "task_index": 3,
-        "minutes": 140,
-        "day_offset_minutes": 260
-      },
-      {
         "date": "2027-05-01",
         "stage": "M08",
-        "task_index": 3,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-03",
         "stage": "M08",
-        "task_index": 3,
+        "task_index": 1,
+        "minutes": 220,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-03",
+        "stage": "M08",
+        "task_index": 2,
+        "minutes": 180,
+        "day_offset_minutes": 220
+      },
+      {
+        "date": "2027-05-04",
+        "stage": "M08",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-04",
-        "stage": "M08",
-        "task_index": 3,
-        "minutes": 200,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-04",
-        "stage": "M08",
-        "task_index": 4,
-        "minutes": 200,
-        "day_offset_minutes": 200
       },
       {
         "date": "2027-05-05",
         "stage": "M08",
-        "task_index": 4,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-06",
         "stage": "M08",
-        "task_index": 4,
-        "minutes": 180,
+        "task_index": 2,
+        "minutes": 280,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-06",
         "stage": "M08",
-        "task_index": 5,
-        "minutes": 220,
-        "day_offset_minutes": 180
+        "task_index": 3,
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-05-07",
         "stage": "M08",
-        "task_index": 5,
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-08",
         "stage": "M08",
-        "task_index": 5,
-        "minutes": 100,
+        "task_index": 3,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-08",
-        "stage": "D1",
-        "task_index": 0,
-        "minutes": 300,
-        "day_offset_minutes": 100
       },
       {
         "date": "2027-05-10",
-        "stage": "D1",
-        "task_index": 0,
-        "minutes": 400,
+        "stage": "M08",
+        "task_index": 3,
+        "minutes": 220,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-10",
+        "stage": "M08",
+        "task_index": 4,
+        "minutes": 180,
+        "day_offset_minutes": 220
       },
       {
         "date": "2027-05-11",
-        "stage": "D1",
-        "task_index": 0,
+        "stage": "M08",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-12",
-        "stage": "D1",
-        "task_index": 0,
-        "minutes": 160,
+        "stage": "M08",
+        "task_index": 4,
+        "minutes": 200,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-12",
-        "stage": "D1",
-        "task_index": 1,
-        "minutes": 240,
-        "day_offset_minutes": 160
+        "stage": "M08",
+        "task_index": 5,
+        "minutes": 200,
+        "day_offset_minutes": 200
       },
       {
         "date": "2027-05-13",
-        "stage": "D1",
-        "task_index": 1,
+        "stage": "M08",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-05-14",
-        "stage": "D1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-15",
-        "stage": "D1",
-        "task_index": 1,
-        "minutes": 220,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-15",
-        "stage": "L1",
-        "task_index": 0,
-        "minutes": 180,
-        "day_offset_minutes": 220
-      },
-      {
-        "date": "2027-05-17",
-        "stage": "L1",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-18",
-        "stage": "L1",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-18",
-        "stage": "L1",
-        "task_index": 1,
-        "minutes": 320,
-        "day_offset_minutes": 80
-      },
-      {
-        "date": "2027-05-19",
-        "stage": "L1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-20",
-        "stage": "L1",
-        "task_index": 1,
+        "stage": "M08",
+        "task_index": 5,
         "minutes": 120,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-05-20",
-        "stage": "L1",
-        "task_index": 2,
+        "date": "2027-05-14",
+        "stage": "D1",
+        "task_index": 0,
         "minutes": 280,
         "day_offset_minutes": 120
       },
       {
-        "date": "2027-05-21",
-        "stage": "L1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-22",
-        "stage": "L1",
-        "task_index": 2,
-        "minutes": 100,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-22",
-        "stage": "L1",
-        "task_index": 3,
-        "minutes": 300,
-        "day_offset_minutes": 100
-      },
-      {
-        "date": "2027-05-24",
-        "stage": "L1",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-25",
-        "stage": "L1",
-        "task_index": 3,
-        "minutes": 200,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-25",
-        "stage": "L1",
-        "task_index": 4,
-        "minutes": 200,
-        "day_offset_minutes": 200
-      },
-      {
-        "date": "2027-05-26",
-        "stage": "L1",
-        "task_index": 4,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-27",
-        "stage": "L1",
-        "task_index": 4,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-28",
-        "stage": "L1",
-        "task_index": 4,
-        "minutes": 380,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-05-28",
-        "stage": "G1",
+        "date": "2027-05-15",
+        "stage": "D1",
         "task_index": 0,
-        "minutes": 20,
-        "day_offset_minutes": 380
-      },
-      {
-        "date": "2027-05-29",
-        "stage": "G1",
-        "task_index": 0,
-        "minutes": 220,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-05-29",
-        "stage": "M03",
+        "date": "2027-05-17",
+        "stage": "D1",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-18",
+        "stage": "D1",
         "task_index": 0,
         "minutes": 180,
-        "day_offset_minutes": 220
-      },
-      {
-        "date": "2027-05-31",
-        "stage": "M03",
-        "task_index": 0,
-        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-06-01",
-        "stage": "M03",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-01",
-        "stage": "M03",
+        "date": "2027-05-18",
+        "stage": "D1",
         "task_index": 1,
-        "minutes": 320,
-        "day_offset_minutes": 80
-      },
-      {
-        "date": "2027-06-02",
-        "stage": "M03",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-03",
-        "stage": "M03",
-        "task_index": 1,
-        "minutes": 180,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-03",
-        "stage": "M03",
-        "task_index": 2,
         "minutes": 220,
         "day_offset_minutes": 180
       },
       {
-        "date": "2027-06-04",
-        "stage": "M03",
+        "date": "2027-05-19",
+        "stage": "D1",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-20",
+        "stage": "D1",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-21",
+        "stage": "D1",
+        "task_index": 1,
+        "minutes": 240,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-21",
+        "stage": "L1",
+        "task_index": 0,
+        "minutes": 160,
+        "day_offset_minutes": 240
+      },
+      {
+        "date": "2027-05-22",
+        "stage": "L1",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-24",
+        "stage": "L1",
+        "task_index": 0,
+        "minutes": 100,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-24",
+        "stage": "L1",
+        "task_index": 1,
+        "minutes": 300,
+        "day_offset_minutes": 100
+      },
+      {
+        "date": "2027-05-25",
+        "stage": "L1",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-26",
+        "stage": "L1",
+        "task_index": 1,
+        "minutes": 140,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-26",
+        "stage": "L1",
+        "task_index": 2,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
+        "date": "2027-05-27",
+        "stage": "L1",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-06-05",
-        "stage": "M03",
+        "date": "2027-05-28",
+        "stage": "L1",
         "task_index": 2,
-        "minutes": 40,
+        "minutes": 120,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-28",
+        "stage": "L1",
+        "task_index": 3,
+        "minutes": 280,
+        "day_offset_minutes": 120
+      },
+      {
+        "date": "2027-05-29",
+        "stage": "L1",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-31",
+        "stage": "L1",
+        "task_index": 3,
+        "minutes": 220,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-05-31",
+        "stage": "L1",
+        "task_index": 4,
+        "minutes": 180,
+        "day_offset_minutes": 220
+      },
+      {
+        "date": "2027-06-01",
+        "stage": "L1",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-02",
+        "stage": "L1",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-03",
+        "stage": "L1",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-04",
+        "stage": "G1",
+        "task_index": 0,
+        "minutes": 240,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-04",
+        "stage": "M03",
+        "task_index": 0,
+        "minutes": 160,
+        "day_offset_minutes": 240
       },
       {
         "date": "2027-06-05",
         "stage": "M03",
-        "task_index": 3,
-        "minutes": 360,
-        "day_offset_minutes": 40
-      },
-      {
-        "date": "2027-06-07",
-        "stage": "M03",
-        "task_index": 3,
-        "minutes": 300,
+        "task_index": 0,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-06-07",
-        "stage": "S2",
+        "stage": "M03",
         "task_index": 0,
         "minutes": 100,
-        "day_offset_minutes": 300
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-07",
+        "stage": "M03",
+        "task_index": 1,
+        "minutes": 300,
+        "day_offset_minutes": 100
       },
       {
         "date": "2027-06-08",
-        "stage": "S2",
-        "task_index": 0,
+        "stage": "M03",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-06-09",
-        "stage": "S2",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-10",
-        "stage": "S2",
-        "task_index": 0,
-        "minutes": 120,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-10",
-        "stage": "S2",
-        "task_index": 1,
-        "minutes": 280,
-        "day_offset_minutes": 120
-      },
-      {
-        "date": "2027-06-11",
-        "stage": "S2",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-12",
-        "stage": "S2",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-14",
-        "stage": "S2",
-        "task_index": 1,
-        "minutes": 300,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-14",
-        "stage": "S2",
-        "task_index": 2,
-        "minutes": 100,
-        "day_offset_minutes": 300
-      },
-      {
-        "date": "2027-06-15",
-        "stage": "S2",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-16",
-        "stage": "S2",
-        "task_index": 2,
-        "minutes": 340,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-16",
-        "stage": "D2",
-        "task_index": 0,
-        "minutes": 60,
-        "day_offset_minutes": 340
-      },
-      {
-        "date": "2027-06-17",
-        "stage": "D2",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-18",
-        "stage": "D2",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-19",
-        "stage": "D2",
-        "task_index": 0,
-        "minutes": 220,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-19",
-        "stage": "D2",
-        "task_index": 1,
-        "minutes": 180,
-        "day_offset_minutes": 220
-      },
-      {
-        "date": "2027-06-21",
-        "stage": "D2",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-22",
-        "stage": "D2",
+        "stage": "M03",
         "task_index": 1,
         "minutes": 200,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-06-22",
-        "stage": "D2",
+        "date": "2027-06-09",
+        "stage": "M03",
         "task_index": 2,
         "minutes": 200,
         "day_offset_minutes": 200
       },
       {
+        "date": "2027-06-10",
+        "stage": "M03",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-11",
+        "stage": "M03",
+        "task_index": 2,
+        "minutes": 60,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-11",
+        "stage": "M03",
+        "task_index": 3,
+        "minutes": 340,
+        "day_offset_minutes": 60
+      },
+      {
+        "date": "2027-06-12",
+        "stage": "M03",
+        "task_index": 3,
+        "minutes": 320,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-12",
+        "stage": "S2",
+        "task_index": 0,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2027-06-14",
+        "stage": "S2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-15",
+        "stage": "S2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-16",
+        "stage": "S2",
+        "task_index": 0,
+        "minutes": 140,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-16",
+        "stage": "S2",
+        "task_index": 1,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
+        "date": "2027-06-17",
+        "stage": "S2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-18",
+        "stage": "S2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-19",
+        "stage": "S2",
+        "task_index": 1,
+        "minutes": 320,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-19",
+        "stage": "S2",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2027-06-21",
+        "stage": "S2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-22",
+        "stage": "S2",
+        "task_index": 2,
+        "minutes": 360,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-22",
+        "stage": "D2",
+        "task_index": 0,
+        "minutes": 40,
+        "day_offset_minutes": 360
+      },
+      {
         "date": "2027-06-23",
         "stage": "D2",
-        "task_index": 2,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-06-24",
         "stage": "D2",
-        "task_index": 2,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-06-25",
         "stage": "D2",
-        "task_index": 2,
-        "minutes": 380,
+        "task_index": 0,
+        "minutes": 240,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-06-25",
-        "stage": "M11",
-        "task_index": 0,
-        "minutes": 20,
-        "day_offset_minutes": 380
+        "stage": "D2",
+        "task_index": 1,
+        "minutes": 160,
+        "day_offset_minutes": 240
       },
       {
         "date": "2027-06-26",
-        "stage": "M11",
-        "task_index": 0,
+        "stage": "D2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-28",
-        "stage": "M11",
-        "task_index": 0,
-        "minutes": 180,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-06-28",
-        "stage": "M11",
-        "task_index": 1,
-        "minutes": 220,
-        "day_offset_minutes": 180
       },
       {
         "date": "2027-06-29",
-        "stage": "M11",
+        "stage": "D2",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 220,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-06-29",
+        "stage": "D2",
+        "task_index": 2,
+        "minutes": 180,
+        "day_offset_minutes": 220
       },
       {
         "date": "2027-06-30",
-        "stage": "M11",
-        "task_index": 1,
+        "stage": "D2",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-01",
-        "stage": "M11",
-        "task_index": 1,
-        "minutes": 300,
+        "stage": "D2",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-07-01",
-        "stage": "M11",
-        "task_index": 2,
-        "minutes": 100,
-        "day_offset_minutes": 300
-      },
-      {
         "date": "2027-07-02",
-        "stage": "M11",
+        "stage": "D2",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
@@ -1988,2109 +2111,2732 @@
       {
         "date": "2027-07-03",
         "stage": "M11",
-        "task_index": 2,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-05",
         "stage": "M11",
-        "task_index": 2,
-        "minutes": 240,
+        "task_index": 0,
+        "minutes": 200,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-05",
         "stage": "M11",
-        "task_index": 3,
-        "minutes": 160,
-        "day_offset_minutes": 240
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 200
       },
       {
         "date": "2027-07-06",
         "stage": "M11",
-        "task_index": 3,
-        "minutes": 380,
+        "task_index": 1,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-07-06",
-        "stage": "M10",
-        "task_index": 0,
-        "minutes": 20,
-        "day_offset_minutes": 380
-      },
-      {
         "date": "2027-07-07",
-        "stage": "M10",
-        "task_index": 0,
+        "stage": "M11",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-08",
-        "stage": "M10",
-        "task_index": 0,
+        "stage": "M11",
+        "task_index": 1,
+        "minutes": 320,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-08",
+        "stage": "M11",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2027-07-09",
+        "stage": "M11",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-07-09",
-        "stage": "M10",
-        "task_index": 0,
+        "date": "2027-07-10",
+        "stage": "M11",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-12",
+        "stage": "M11",
+        "task_index": 2,
         "minutes": 260,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-07-09",
-        "stage": "M10",
-        "task_index": 1,
+        "date": "2027-07-12",
+        "stage": "M11",
+        "task_index": 3,
         "minutes": 140,
         "day_offset_minutes": 260
       },
       {
-        "date": "2027-07-10",
-        "stage": "M10",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-07-12",
-        "stage": "M10",
-        "task_index": 1,
-        "minutes": 360,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-07-12",
-        "stage": "M10",
-        "task_index": 2,
-        "minutes": 40,
-        "day_offset_minutes": 360
-      },
-      {
         "date": "2027-07-13",
-        "stage": "M10",
-        "task_index": 2,
+        "stage": "M11",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-14",
         "stage": "M10",
-        "task_index": 2,
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-15",
         "stage": "M10",
-        "task_index": 2,
-        "minutes": 180,
+        "task_index": 0,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-07-15",
-        "stage": "M10",
-        "task_index": 3,
-        "minutes": 220,
-        "day_offset_minutes": 180
       },
       {
         "date": "2027-07-16",
         "stage": "M10",
-        "task_index": 3,
-        "minutes": 400,
+        "task_index": 0,
+        "minutes": 280,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-16",
+        "stage": "M10",
+        "task_index": 1,
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-07-17",
         "stage": "M10",
-        "task_index": 3,
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-19",
         "stage": "M10",
-        "task_index": 3,
-        "minutes": 60,
+        "task_index": 1,
+        "minutes": 380,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-19",
         "stage": "M10",
-        "task_index": 4,
-        "minutes": 340,
-        "day_offset_minutes": 60
-      },
-      {
-        "date": "2027-07-20",
-        "stage": "M10",
-        "task_index": 4,
+        "task_index": 2,
         "minutes": 20,
-        "day_offset_minutes": 0
+        "day_offset_minutes": 380
       },
       {
         "date": "2027-07-20",
         "stage": "M10",
-        "task_index": 5,
-        "minutes": 380,
-        "day_offset_minutes": 20
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-07-21",
         "stage": "M10",
-        "task_index": 5,
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-22",
         "stage": "M10",
-        "task_index": 5,
-        "minutes": 400,
+        "task_index": 2,
+        "minutes": 200,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-22",
+        "stage": "M10",
+        "task_index": 3,
+        "minutes": 200,
+        "day_offset_minutes": 200
       },
       {
         "date": "2027-07-23",
         "stage": "M10",
-        "task_index": 5,
-        "minutes": 20,
+        "task_index": 3,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-07-23",
-        "stage": "M13",
-        "task_index": 0,
-        "minutes": 380,
-        "day_offset_minutes": 20
       },
       {
         "date": "2027-07-24",
-        "stage": "M13",
-        "task_index": 0,
+        "stage": "M10",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-26",
-        "stage": "M13",
-        "task_index": 0,
-        "minutes": 300,
+        "stage": "M10",
+        "task_index": 3,
+        "minutes": 80,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-26",
-        "stage": "M13",
-        "task_index": 1,
-        "minutes": 100,
-        "day_offset_minutes": 300
+        "stage": "M10",
+        "task_index": 4,
+        "minutes": 320,
+        "day_offset_minutes": 80
       },
       {
         "date": "2027-07-27",
-        "stage": "M13",
-        "task_index": 1,
+        "stage": "M10",
+        "task_index": 4,
+        "minutes": 40,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-27",
+        "stage": "M10",
+        "task_index": 5,
+        "minutes": 360,
+        "day_offset_minutes": 40
+      },
+      {
+        "date": "2027-07-28",
+        "stage": "M10",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-07-28",
-        "stage": "M13",
-        "task_index": 1,
-        "minutes": 340,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-07-28",
-        "stage": "M13",
-        "task_index": 2,
-        "minutes": 60,
-        "day_offset_minutes": 340
-      },
-      {
         "date": "2027-07-29",
-        "stage": "M13",
-        "task_index": 2,
+        "stage": "M10",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-07-30",
-        "stage": "M13",
-        "task_index": 2,
-        "minutes": 400,
+        "stage": "M10",
+        "task_index": 5,
+        "minutes": 40,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-07-30",
+        "stage": "M20",
+        "task_index": 0,
+        "minutes": 360,
+        "day_offset_minutes": 40
       },
       {
         "date": "2027-07-31",
-        "stage": "M13",
-        "task_index": 2,
+        "stage": "M20",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-02",
-        "stage": "M13",
-        "task_index": 2,
-        "minutes": 60,
+        "stage": "M20",
+        "task_index": 0,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-02",
-        "stage": "M13",
-        "task_index": 3,
-        "minutes": 340,
-        "day_offset_minutes": 60
       },
       {
         "date": "2027-08-03",
-        "stage": "M13",
-        "task_index": 3,
+        "stage": "M20",
+        "task_index": 0,
+        "minutes": 160,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-08-03",
+        "stage": "M20",
+        "task_index": 1,
+        "minutes": 240,
+        "day_offset_minutes": 160
+      },
+      {
+        "date": "2027-08-04",
+        "stage": "M20",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-04",
-        "stage": "M13",
-        "task_index": 3,
-        "minutes": 100,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-04",
-        "stage": "M13",
-        "task_index": 4,
-        "minutes": 300,
-        "day_offset_minutes": 100
       },
       {
         "date": "2027-08-05",
-        "stage": "M13",
-        "task_index": 4,
+        "stage": "M20",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-06",
-        "stage": "M13",
-        "task_index": 4,
-        "minutes": 260,
+        "stage": "M20",
+        "task_index": 1,
+        "minutes": 40,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-06",
-        "stage": "A1",
+        "stage": "M20",
+        "task_index": 2,
+        "minutes": 240,
+        "day_offset_minutes": 40
+      },
+      {
+        "date": "2027-08-06",
+        "stage": "M13",
         "task_index": 0,
-        "minutes": 140,
-        "day_offset_minutes": 260
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-08-07",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-09",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-10",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 0,
-        "minutes": 400,
+        "minutes": 160,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-08-10",
+        "stage": "M13",
+        "task_index": 1,
+        "minutes": 240,
+        "day_offset_minutes": 160
+      },
+      {
         "date": "2027-08-11",
-        "stage": "A1",
-        "task_index": 0,
+        "stage": "M13",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-08-12",
-        "stage": "A1",
-        "task_index": 0,
+        "stage": "M13",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-08-12",
+        "stage": "M13",
+        "task_index": 2,
+        "minutes": 200,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2027-08-13",
+        "stage": "M13",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-13",
-        "stage": "A1",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-13",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 320,
-        "day_offset_minutes": 80
       },
       {
         "date": "2027-08-14",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-16",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-17",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-18",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-19",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-20",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-21",
-        "stage": "A1",
-        "task_index": 1,
-        "minutes": 160,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-21",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 240,
-        "day_offset_minutes": 160
-      },
-      {
-        "date": "2027-08-23",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-24",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-25",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-26",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-27",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-28",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-30",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-08-31",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-09-01",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-09-02",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-09-03",
-        "stage": "A1",
-        "task_index": 2,
-        "minutes": 20,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-09-03",
-        "stage": "A1",
-        "task_index": 3,
-        "minutes": 380,
-        "day_offset_minutes": 20
       },
       {
         "date": "2027-09-04",
-        "stage": "A1",
-        "task_index": 3,
-        "minutes": 400,
+        "stage": "M13",
+        "task_index": 2,
+        "minutes": 320,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-09-04",
+        "stage": "M13",
+        "task_index": 3,
+        "minutes": 80,
+        "day_offset_minutes": 320
       },
       {
         "date": "2027-09-06",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-07",
-        "stage": "A1",
+        "stage": "M13",
         "task_index": 3,
-        "minutes": 260,
+        "minutes": 360,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-07",
-        "stage": "T1",
-        "task_index": 0,
-        "minutes": 140,
-        "day_offset_minutes": 260
+        "stage": "M13",
+        "task_index": 4,
+        "minutes": 40,
+        "day_offset_minutes": 360
       },
       {
         "date": "2027-09-08",
-        "stage": "T1",
-        "task_index": 0,
+        "stage": "M13",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-09",
-        "stage": "T1",
-        "task_index": 0,
+        "stage": "M13",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-10",
-        "stage": "T1",
-        "task_index": 0,
-        "minutes": 400,
+        "stage": "M13",
+        "task_index": 4,
+        "minutes": 120,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-09-10",
+        "stage": "M13",
+        "task_index": 5,
+        "minutes": 280,
+        "day_offset_minutes": 120
       },
       {
         "date": "2027-09-11",
-        "stage": "T1",
-        "task_index": 0,
+        "stage": "M13",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-13",
-        "stage": "T1",
-        "task_index": 0,
-        "minutes": 300,
+        "stage": "M13",
+        "task_index": 5,
+        "minutes": 280,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-13",
-        "stage": "T1",
-        "task_index": 1,
-        "minutes": 100,
-        "day_offset_minutes": 300
+        "stage": "M15",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-09-14",
-        "stage": "T1",
-        "task_index": 1,
+        "stage": "M15",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-15",
-        "stage": "T1",
-        "task_index": 1,
+        "stage": "M15",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-16",
-        "stage": "T1",
-        "task_index": 1,
-        "minutes": 400,
+        "stage": "M15",
+        "task_index": 0,
+        "minutes": 280,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-09-16",
+        "stage": "M15",
+        "task_index": 1,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
         "date": "2027-09-17",
-        "stage": "T1",
+        "stage": "M15",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-18",
-        "stage": "T1",
+        "stage": "M15",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-20",
-        "stage": "T1",
+        "stage": "M15",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-21",
-        "stage": "T1",
+        "stage": "M15",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 360,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-09-21",
+        "stage": "M15",
+        "task_index": 2,
+        "minutes": 40,
+        "day_offset_minutes": 360
+      },
+      {
+        "date": "2027-09-22",
+        "stage": "M15",
+        "task_index": 2,
+        "minutes": 380,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-22",
-        "stage": "T1",
-        "task_index": 1,
+        "stage": "A1",
+        "task_index": 0,
+        "minutes": 20,
+        "day_offset_minutes": 380
+      },
+      {
+        "date": "2027-09-23",
+        "stage": "A1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-09-23",
-        "stage": "T1",
-        "task_index": 1,
-        "minutes": 60,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-09-23",
-        "stage": "T1",
-        "task_index": 2,
-        "minutes": 340,
-        "day_offset_minutes": 60
-      },
-      {
         "date": "2027-09-24",
-        "stage": "T1",
-        "task_index": 2,
+        "stage": "A1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-25",
-        "stage": "T1",
-        "task_index": 2,
+        "stage": "A1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-27",
-        "stage": "T1",
-        "task_index": 2,
+        "stage": "A1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-28",
-        "stage": "T1",
-        "task_index": 2,
+        "stage": "A1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-09-29",
-        "stage": "T1",
-        "task_index": 2,
-        "minutes": 400,
+        "stage": "A1",
+        "task_index": 0,
+        "minutes": 200,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-09-29",
+        "stage": "A1",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 200
       },
       {
         "date": "2027-09-30",
-        "stage": "T1",
-        "task_index": 2,
+        "stage": "A1",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-01",
-        "stage": "T1",
-        "task_index": 2,
-        "minutes": 260,
+        "stage": "A1",
+        "task_index": 1,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-01",
-        "stage": "M19",
-        "task_index": 0,
-        "minutes": 140,
-        "day_offset_minutes": 260
       },
       {
         "date": "2027-10-02",
-        "stage": "M19",
-        "task_index": 0,
+        "stage": "A1",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-04",
-        "stage": "M19",
-        "task_index": 0,
-        "minutes": 240,
+        "stage": "A1",
+        "task_index": 1,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-10-04",
-        "stage": "M19",
-        "task_index": 1,
-        "minutes": 160,
-        "day_offset_minutes": 240
-      },
-      {
         "date": "2027-10-05",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-06",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-07",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 1,
-        "minutes": 240,
+        "minutes": 280,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-07",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 2,
-        "minutes": 160,
-        "day_offset_minutes": 240
+        "minutes": 120,
+        "day_offset_minutes": 280
       },
       {
         "date": "2027-10-08",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-09",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-11",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-12",
-        "stage": "M19",
+        "stage": "A1",
         "task_index": 2,
-        "minutes": 80,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-12",
-        "stage": "M19",
-        "task_index": 3,
-        "minutes": 320,
-        "day_offset_minutes": 80
       },
       {
         "date": "2027-10-13",
-        "stage": "M19",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-14",
-        "stage": "M19",
-        "task_index": 3,
+        "stage": "A1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-15",
-        "stage": "M19",
-        "task_index": 3,
-        "minutes": 20,
+        "stage": "A1",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-15",
-        "stage": "M19",
-        "task_index": 4,
-        "minutes": 380,
-        "day_offset_minutes": 20
       },
       {
         "date": "2027-10-16",
-        "stage": "M19",
-        "task_index": 4,
+        "stage": "A1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-18",
-        "stage": "M19",
-        "task_index": 4,
+        "stage": "A1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-19",
-        "stage": "M19",
-        "task_index": 4,
-        "minutes": 200,
+        "stage": "A1",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-10-19",
-        "stage": "M19",
-        "task_index": 5,
-        "minutes": 200,
-        "day_offset_minutes": 200
-      },
-      {
         "date": "2027-10-20",
-        "stage": "M19",
-        "task_index": 5,
+        "stage": "A1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-21",
-        "stage": "M19",
-        "task_index": 5,
+        "stage": "A1",
+        "task_index": 2,
+        "minutes": 140,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-10-21",
+        "stage": "A1",
+        "task_index": 3,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
+        "date": "2027-10-22",
+        "stage": "A1",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-10-22",
-        "stage": "M19",
-        "task_index": 5,
-        "minutes": 20,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-22",
-        "stage": "M19",
-        "task_index": 6,
-        "minutes": 380,
-        "day_offset_minutes": 20
-      },
-      {
         "date": "2027-10-23",
-        "stage": "M19",
-        "task_index": 6,
+        "stage": "A1",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-25",
-        "stage": "M19",
-        "task_index": 6,
+        "stage": "A1",
+        "task_index": 3,
+        "minutes": 380,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-10-25",
+        "stage": "T1",
+        "task_index": 0,
+        "minutes": 20,
+        "day_offset_minutes": 380
+      },
+      {
+        "date": "2027-10-26",
+        "stage": "T1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-26",
-        "stage": "M19",
-        "task_index": 6,
-        "minutes": 20,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-10-26",
-        "stage": "M22",
-        "task_index": 0,
-        "minutes": 380,
-        "day_offset_minutes": 20
       },
       {
         "date": "2027-10-27",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-28",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 0,
-        "minutes": 300,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-10-28",
-        "stage": "M22",
-        "task_index": 1,
-        "minutes": 100,
-        "day_offset_minutes": 300
-      },
-      {
         "date": "2027-10-29",
-        "stage": "M22",
-        "task_index": 1,
+        "stage": "T1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-10-30",
-        "stage": "M22",
-        "task_index": 1,
+        "stage": "T1",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-01",
-        "stage": "M22",
-        "task_index": 1,
-        "minutes": 400,
+        "stage": "T1",
+        "task_index": 0,
+        "minutes": 20,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-11-01",
+        "stage": "T1",
+        "task_index": 1,
+        "minutes": 380,
+        "day_offset_minutes": 20
+      },
+      {
         "date": "2027-11-02",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-03",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-04",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-05",
-        "stage": "M22",
+        "stage": "T1",
         "task_index": 1,
-        "minutes": 200,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-11-05",
-        "stage": "M22",
-        "task_index": 2,
-        "minutes": 200,
-        "day_offset_minutes": 200
-      },
-      {
         "date": "2027-11-06",
-        "stage": "M22",
-        "task_index": 2,
+        "stage": "T1",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-08",
-        "stage": "M22",
-        "task_index": 2,
+        "stage": "T1",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-09",
-        "stage": "M22",
-        "task_index": 2,
+        "stage": "T1",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-10",
-        "stage": "M22",
-        "task_index": 2,
-        "minutes": 340,
+        "stage": "T1",
+        "task_index": 1,
+        "minutes": 180,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-10",
-        "stage": "M22",
-        "task_index": 3,
-        "minutes": 60,
-        "day_offset_minutes": 340
+        "stage": "T1",
+        "task_index": 2,
+        "minutes": 220,
+        "day_offset_minutes": 180
       },
       {
         "date": "2027-11-11",
-        "stage": "M22",
-        "task_index": 3,
+        "stage": "T1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-12",
-        "stage": "M22",
-        "task_index": 3,
+        "stage": "T1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-13",
-        "stage": "M22",
-        "task_index": 3,
+        "stage": "T1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-15",
-        "stage": "M22",
-        "task_index": 3,
-        "minutes": 360,
+        "stage": "T1",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-11-15",
-        "stage": "M22",
-        "task_index": 4,
-        "minutes": 40,
-        "day_offset_minutes": 360
-      },
-      {
         "date": "2027-11-16",
-        "stage": "M22",
-        "task_index": 4,
+        "stage": "T1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-17",
-        "stage": "M22",
-        "task_index": 4,
+        "stage": "T1",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-18",
-        "stage": "M22",
-        "task_index": 4,
+        "stage": "T1",
+        "task_index": 2,
+        "minutes": 380,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-11-18",
+        "stage": "M19",
+        "task_index": 0,
+        "minutes": 20,
+        "day_offset_minutes": 380
+      },
+      {
+        "date": "2027-11-19",
+        "stage": "M19",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2027-11-19",
-        "stage": "M22",
-        "task_index": 4,
-        "minutes": 320,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-11-19",
-        "stage": "G2",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 320
-      },
-      {
         "date": "2027-11-20",
-        "stage": "G2",
+        "stage": "M19",
         "task_index": 0,
-        "minutes": 160,
+        "minutes": 360,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-20",
-        "stage": "T2",
-        "task_index": 0,
-        "minutes": 240,
-        "day_offset_minutes": 160
+        "stage": "M19",
+        "task_index": 1,
+        "minutes": 40,
+        "day_offset_minutes": 360
       },
       {
         "date": "2027-11-22",
-        "stage": "T2",
-        "task_index": 0,
+        "stage": "M19",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-23",
-        "stage": "T2",
-        "task_index": 0,
+        "stage": "M19",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-24",
-        "stage": "T2",
-        "task_index": 0,
-        "minutes": 400,
+        "stage": "M19",
+        "task_index": 1,
+        "minutes": 360,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-11-24",
+        "stage": "M19",
+        "task_index": 2,
+        "minutes": 40,
+        "day_offset_minutes": 360
+      },
+      {
         "date": "2027-11-25",
-        "stage": "T2",
-        "task_index": 0,
+        "stage": "M19",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-26",
-        "stage": "T2",
-        "task_index": 0,
+        "stage": "M19",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-27",
-        "stage": "T2",
-        "task_index": 0,
+        "stage": "M19",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-29",
-        "stage": "T2",
-        "task_index": 0,
-        "minutes": 180,
+        "stage": "M19",
+        "task_index": 2,
+        "minutes": 200,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-11-29",
-        "stage": "T2",
-        "task_index": 1,
-        "minutes": 220,
-        "day_offset_minutes": 180
+        "stage": "M19",
+        "task_index": 3,
+        "minutes": 200,
+        "day_offset_minutes": 200
       },
       {
         "date": "2027-11-30",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-01",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-02",
-        "stage": "T2",
-        "task_index": 1,
-        "minutes": 400,
+        "stage": "M19",
+        "task_index": 3,
+        "minutes": 140,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-12-02",
+        "stage": "M19",
+        "task_index": 4,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
         "date": "2027-12-03",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-04",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-06",
-        "stage": "T2",
-        "task_index": 1,
-        "minutes": 400,
+        "stage": "M19",
+        "task_index": 4,
+        "minutes": 320,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-12-06",
+        "stage": "M19",
+        "task_index": 5,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
         "date": "2027-12-07",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-08",
-        "stage": "T2",
-        "task_index": 1,
+        "stage": "M19",
+        "task_index": 5,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-09",
-        "stage": "T2",
-        "task_index": 2,
-        "minutes": 400,
+        "stage": "M19",
+        "task_index": 5,
+        "minutes": 140,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-12-09",
+        "stage": "M19",
+        "task_index": 6,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
         "date": "2027-12-10",
-        "stage": "T2",
-        "task_index": 2,
+        "stage": "M19",
+        "task_index": 6,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-11",
-        "stage": "T2",
-        "task_index": 2,
+        "stage": "M19",
+        "task_index": 6,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-13",
-        "stage": "T2",
-        "task_index": 2,
-        "minutes": 400,
+        "stage": "M19",
+        "task_index": 6,
+        "minutes": 140,
         "day_offset_minutes": 0
       },
       {
+        "date": "2027-12-13",
+        "stage": "M22",
+        "task_index": 0,
+        "minutes": 260,
+        "day_offset_minutes": 140
+      },
+      {
         "date": "2027-12-14",
-        "stage": "T2",
-        "task_index": 2,
+        "stage": "M22",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-15",
-        "stage": "T2",
-        "task_index": 2,
+        "stage": "M22",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-16",
-        "stage": "T2",
-        "task_index": 2,
-        "minutes": 360,
+        "stage": "M22",
+        "task_index": 0,
+        "minutes": 20,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-16",
-        "stage": "M23",
-        "task_index": 0,
-        "minutes": 40,
-        "day_offset_minutes": 360
+        "stage": "M22",
+        "task_index": 1,
+        "minutes": 380,
+        "day_offset_minutes": 20
       },
       {
         "date": "2027-12-17",
-        "stage": "M23",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-18",
-        "stage": "M23",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-20",
-        "stage": "M23",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-21",
-        "stage": "M23",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-22",
-        "stage": "M23",
-        "task_index": 0,
-        "minutes": 280,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-22",
-        "stage": "M23",
+        "stage": "M22",
         "task_index": 1,
-        "minutes": 120,
-        "day_offset_minutes": 280
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2027-12-23",
-        "stage": "M23",
+        "stage": "M22",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 320,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2027-12-23",
+        "stage": "M22",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 320
       },
       {
         "date": "2027-12-24",
-        "stage": "M23",
-        "task_index": 1,
+        "stage": "M22",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2027-12-25",
-        "stage": "M23",
-        "task_index": 1,
-        "minutes": 100,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-25",
-        "stage": "M23",
+        "stage": "M22",
         "task_index": 2,
-        "minutes": 300,
-        "day_offset_minutes": 100
-      },
-      {
-        "date": "2027-12-27",
-        "stage": "M23",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-28",
-        "stage": "M23",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-29",
-        "stage": "M23",
-        "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-30",
-        "stage": "M23",
-        "task_index": 2,
-        "minutes": 240,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2027-12-30",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 160,
-        "day_offset_minutes": 240
-      },
-      {
-        "date": "2027-12-31",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-01",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-03",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-04",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-05",
-        "stage": "M23",
-        "task_index": 3,
-        "minutes": 40,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-05",
-        "stage": "M23",
-        "task_index": 4,
-        "minutes": 360,
-        "day_offset_minutes": 40
-      },
-      {
-        "date": "2028-01-06",
-        "stage": "M23",
-        "task_index": 4,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-07",
-        "stage": "M23",
-        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-08",
-        "stage": "M23",
-        "task_index": 4,
+        "stage": "M22",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-10",
-        "stage": "M23",
-        "task_index": 4,
-        "minutes": 360,
+        "stage": "M22",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-10",
-        "stage": "M16",
-        "task_index": 0,
-        "minutes": 40,
-        "day_offset_minutes": 360
       },
       {
         "date": "2028-01-11",
-        "stage": "M16",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 2,
+        "minutes": 60,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-01-11",
+        "stage": "M22",
+        "task_index": 3,
+        "minutes": 340,
+        "day_offset_minutes": 60
+      },
+      {
+        "date": "2028-01-12",
+        "stage": "M22",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-01-12",
-        "stage": "M16",
-        "task_index": 0,
-        "minutes": 160,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-12",
-        "stage": "M16",
-        "task_index": 1,
-        "minutes": 240,
-        "day_offset_minutes": 160
-      },
-      {
         "date": "2028-01-13",
-        "stage": "M16",
-        "task_index": 1,
-        "minutes": 360,
+        "stage": "M22",
+        "task_index": 3,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-01-13",
-        "stage": "M16",
-        "task_index": 2,
-        "minutes": 40,
-        "day_offset_minutes": 360
       },
       {
         "date": "2028-01-14",
-        "stage": "M16",
-        "task_index": 2,
+        "stage": "M22",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-15",
-        "stage": "M16",
-        "task_index": 2,
-        "minutes": 160,
+        "stage": "M22",
+        "task_index": 3,
+        "minutes": 80,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-15",
-        "stage": "M16",
-        "task_index": 3,
-        "minutes": 240,
-        "day_offset_minutes": 160
+        "stage": "M22",
+        "task_index": 4,
+        "minutes": 320,
+        "day_offset_minutes": 80
       },
       {
         "date": "2028-01-17",
-        "stage": "M16",
-        "task_index": 3,
-        "minutes": 360,
+        "stage": "M22",
+        "task_index": 4,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-01-17",
-        "stage": "A2",
-        "task_index": 0,
-        "minutes": 40,
-        "day_offset_minutes": 360
-      },
-      {
         "date": "2028-01-18",
-        "stage": "A2",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-19",
-        "stage": "A2",
-        "task_index": 0,
+        "stage": "M22",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-20",
-        "stage": "A2",
-        "task_index": 0,
-        "minutes": 400,
+        "stage": "M22",
+        "task_index": 4,
+        "minutes": 40,
         "day_offset_minutes": 0
       },
       {
+        "date": "2028-01-20",
+        "stage": "G2",
+        "task_index": 0,
+        "minutes": 240,
+        "day_offset_minutes": 40
+      },
+      {
+        "date": "2028-01-20",
+        "stage": "T2",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
         "date": "2028-01-21",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-22",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-24",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-25",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-26",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 0,
-        "minutes": 100,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-01-26",
-        "stage": "A2",
-        "task_index": 1,
-        "minutes": 300,
-        "day_offset_minutes": 100
-      },
-      {
         "date": "2028-01-27",
-        "stage": "A2",
-        "task_index": 1,
+        "stage": "T2",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-28",
-        "stage": "A2",
-        "task_index": 1,
-        "minutes": 400,
+        "stage": "T2",
+        "task_index": 0,
+        "minutes": 300,
         "day_offset_minutes": 0
       },
       {
+        "date": "2028-01-28",
+        "stage": "T2",
+        "task_index": 1,
+        "minutes": 100,
+        "day_offset_minutes": 300
+      },
+      {
         "date": "2028-01-29",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-01-31",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-01",
-        "stage": "A2",
+        "stage": "T2",
         "task_index": 1,
-        "minutes": 140,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-02-01",
-        "stage": "A2",
-        "task_index": 2,
-        "minutes": 260,
-        "day_offset_minutes": 140
-      },
-      {
         "date": "2028-02-02",
-        "stage": "A2",
-        "task_index": 2,
+        "stage": "T2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-03",
-        "stage": "A2",
-        "task_index": 2,
+        "stage": "T2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-04",
-        "stage": "A2",
-        "task_index": 2,
+        "stage": "T2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-05",
-        "stage": "A2",
-        "task_index": 2,
+        "stage": "T2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-07",
-        "stage": "A2",
-        "task_index": 2,
+        "stage": "T2",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-08",
-        "stage": "A2",
+        "stage": "T2",
+        "task_index": 1,
+        "minutes": 120,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-02-08",
+        "stage": "T2",
+        "task_index": 2,
+        "minutes": 280,
+        "day_offset_minutes": 120
+      },
+      {
+        "date": "2028-02-09",
+        "stage": "T2",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-02-09",
-        "stage": "A2",
-        "task_index": 2,
-        "minutes": 160,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-09",
-        "stage": "M17",
-        "task_index": 0,
-        "minutes": 240,
-        "day_offset_minutes": 160
-      },
-      {
         "date": "2028-02-10",
-        "stage": "M17",
-        "task_index": 0,
-        "minutes": 180,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-10",
-        "stage": "M17",
-        "task_index": 1,
-        "minutes": 220,
-        "day_offset_minutes": 180
-      },
-      {
-        "date": "2028-02-11",
-        "stage": "M17",
-        "task_index": 1,
-        "minutes": 140,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-11",
-        "stage": "M17",
+        "stage": "T2",
         "task_index": 2,
-        "minutes": 180,
-        "day_offset_minutes": 140
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2028-02-11",
-        "stage": "M14",
-        "task_index": 0,
-        "minutes": 80,
-        "day_offset_minutes": 320
+        "stage": "T2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2028-02-12",
-        "stage": "M14",
-        "task_index": 0,
+        "stage": "T2",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-14",
-        "stage": "M14",
-        "task_index": 0,
+        "stage": "T2",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-15",
-        "stage": "M14",
-        "task_index": 0,
-        "minutes": 380,
+        "stage": "T2",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-15",
-        "stage": "M14",
-        "task_index": 1,
-        "minutes": 20,
-        "day_offset_minutes": 380
       },
       {
         "date": "2028-02-16",
-        "stage": "M14",
-        "task_index": 1,
+        "stage": "T2",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-02-16",
+        "stage": "M23",
+        "task_index": 0,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-02-17",
+        "stage": "M23",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-17",
-        "stage": "M14",
-        "task_index": 1,
-        "minutes": 240,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-17",
-        "stage": "M14",
-        "task_index": 2,
-        "minutes": 160,
-        "day_offset_minutes": 240
       },
       {
         "date": "2028-02-18",
-        "stage": "M14",
-        "task_index": 2,
+        "stage": "M23",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-19",
-        "stage": "M14",
-        "task_index": 2,
-        "minutes": 40,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-19",
-        "stage": "M14",
-        "task_index": 3,
-        "minutes": 360,
-        "day_offset_minutes": 40
-      },
-      {
-        "date": "2028-02-21",
-        "stage": "M14",
-        "task_index": 3,
-        "minutes": 120,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-02-21",
-        "stage": "M18",
+        "stage": "M23",
         "task_index": 0,
-        "minutes": 280,
-        "day_offset_minutes": 120
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-02-21",
+        "stage": "M23",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
       },
       {
         "date": "2028-02-22",
-        "stage": "M18",
-        "task_index": 0,
+        "stage": "M23",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-23",
-        "stage": "M18",
-        "task_index": 0,
+        "stage": "M23",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-24",
-        "stage": "M18",
+        "stage": "M23",
         "task_index": 1,
-        "minutes": 400,
+        "minutes": 220,
         "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-02-24",
+        "stage": "M23",
+        "task_index": 2,
+        "minutes": 180,
+        "day_offset_minutes": 220
       },
       {
         "date": "2028-02-25",
-        "stage": "M18",
-        "task_index": 1,
+        "stage": "M23",
+        "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-26",
-        "stage": "M18",
-        "task_index": 1,
-        "minutes": 280,
+        "stage": "M23",
+        "task_index": 2,
+        "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-02-26",
-        "stage": "M18",
-        "task_index": 2,
-        "minutes": 120,
-        "day_offset_minutes": 280
-      },
-      {
         "date": "2028-02-28",
-        "stage": "M18",
+        "stage": "M23",
         "task_index": 2,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-02-29",
-        "stage": "M18",
+        "stage": "M23",
         "task_index": 2,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-01",
-        "stage": "M18",
-        "task_index": 2,
-        "minutes": 160,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-01",
-        "stage": "M18",
-        "task_index": 3,
-        "minutes": 240,
-        "day_offset_minutes": 160
-      },
-      {
-        "date": "2028-03-02",
-        "stage": "M18",
-        "task_index": 3,
         "minutes": 360,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-02",
-        "stage": "A3",
-        "task_index": 0,
+        "date": "2028-02-29",
+        "stage": "M23",
+        "task_index": 3,
         "minutes": 40,
         "day_offset_minutes": 360
       },
       {
+        "date": "2028-03-01",
+        "stage": "M23",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-02",
+        "stage": "M23",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
         "date": "2028-03-03",
-        "stage": "A3",
-        "task_index": 0,
+        "stage": "M23",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-04",
-        "stage": "A3",
-        "task_index": 0,
+        "stage": "M23",
+        "task_index": 3,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-06",
-        "stage": "A3",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-07",
-        "stage": "A3",
-        "task_index": 0,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-08",
-        "stage": "A3",
-        "task_index": 0,
+        "stage": "M23",
+        "task_index": 3,
         "minutes": 160,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-08",
-        "stage": "A3",
-        "task_index": 1,
+        "date": "2028-03-06",
+        "stage": "M23",
+        "task_index": 4,
         "minutes": 240,
         "day_offset_minutes": 160
       },
       {
+        "date": "2028-03-07",
+        "stage": "M23",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
         "date": "2028-03-09",
-        "stage": "A3",
-        "task_index": 1,
+        "stage": "M23",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-10",
-        "stage": "A3",
-        "task_index": 1,
+        "stage": "M23",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-11",
-        "stage": "A3",
-        "task_index": 1,
+        "stage": "M23",
+        "task_index": 4,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-13",
-        "stage": "A3",
-        "task_index": 1,
-        "minutes": 400,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-14",
-        "stage": "A3",
-        "task_index": 1,
+        "stage": "M23",
+        "task_index": 4,
         "minutes": 80,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-14",
-        "stage": "A3",
-        "task_index": 2,
+        "date": "2028-03-13",
+        "stage": "D1S",
+        "task_index": 0,
         "minutes": 320,
         "day_offset_minutes": 80
       },
       {
+        "date": "2028-03-14",
+        "stage": "D1S",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
         "date": "2028-03-15",
-        "stage": "A3",
-        "task_index": 2,
+        "stage": "D1S",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-16",
-        "stage": "A3",
-        "task_index": 2,
+        "stage": "D1S",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-17",
-        "stage": "A3",
-        "task_index": 2,
+        "stage": "D1S",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-18",
-        "stage": "A3",
-        "task_index": 2,
+        "stage": "D1S",
+        "task_index": 0,
+        "minutes": 240,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-18",
+        "stage": "D1S",
+        "task_index": 1,
+        "minutes": 160,
+        "day_offset_minutes": 240
+      },
+      {
+        "date": "2028-03-20",
+        "stage": "D1S",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-20",
-        "stage": "A3",
-        "task_index": 2,
-        "minutes": 120,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-20",
-        "stage": "G3",
-        "task_index": 0,
-        "minutes": 240,
-        "day_offset_minutes": 120
-      },
-      {
-        "date": "2028-03-20",
-        "stage": "T3",
-        "task_index": 0,
-        "minutes": 40,
-        "day_offset_minutes": 360
-      },
-      {
         "date": "2028-03-21",
-        "stage": "T3",
-        "task_index": 0,
+        "stage": "D1S",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-22",
-        "stage": "T3",
-        "task_index": 0,
+        "stage": "D1S",
+        "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-23",
-        "stage": "T3",
+        "stage": "D1S",
+        "task_index": 1,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-23",
+        "stage": "D1P",
+        "task_index": 0,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-03-24",
+        "stage": "D1P",
         "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-24",
-        "stage": "T3",
-        "task_index": 0,
-        "minutes": 380,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-24",
-        "stage": "T3",
-        "task_index": 1,
-        "minutes": 20,
-        "day_offset_minutes": 380
-      },
-      {
         "date": "2028-03-25",
-        "stage": "T3",
-        "task_index": 1,
+        "stage": "D1P",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-27",
-        "stage": "T3",
-        "task_index": 1,
+        "stage": "D1P",
+        "task_index": 0,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
         "date": "2028-03-28",
+        "stage": "D1P",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-29",
+        "stage": "D1P",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-30",
+        "stage": "D1P",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-31",
+        "stage": "D1P",
+        "task_index": 0,
+        "minutes": 280,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-03-31",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
+        "date": "2028-04-01",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-03",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-04",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-05",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-06",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-07",
+        "stage": "D1P",
+        "task_index": 1,
+        "minutes": 280,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-07",
+        "stage": "M16",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
+        "date": "2028-04-08",
+        "stage": "M16",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-10",
+        "stage": "M16",
+        "task_index": 0,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-10",
+        "stage": "M16",
+        "task_index": 1,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-04-11",
+        "stage": "M16",
+        "task_index": 1,
+        "minutes": 280,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-11",
+        "stage": "M16",
+        "task_index": 2,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
+        "date": "2028-04-12",
+        "stage": "M16",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-13",
+        "stage": "M16",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-13",
+        "stage": "M16",
+        "task_index": 3,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-04-14",
+        "stage": "M16",
+        "task_index": 3,
+        "minutes": 280,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-14",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
+        "date": "2028-04-15",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-17",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-18",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-19",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-20",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-21",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-22",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-24",
+        "stage": "A2",
+        "task_index": 0,
+        "minutes": 20,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-24",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 380,
+        "day_offset_minutes": 20
+      },
+      {
+        "date": "2028-04-25",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-26",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-27",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-28",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-29",
+        "stage": "A2",
+        "task_index": 1,
+        "minutes": 60,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-04-29",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 340,
+        "day_offset_minutes": 60
+      },
+      {
+        "date": "2028-05-02",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-03",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-04",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-05",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-06",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-08",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-09",
+        "stage": "A2",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-09",
+        "stage": "M17",
+        "task_index": 0,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-05-10",
+        "stage": "M17",
+        "task_index": 0,
+        "minutes": 100,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-10",
+        "stage": "M17",
+        "task_index": 1,
+        "minutes": 300,
+        "day_offset_minutes": 100
+      },
+      {
+        "date": "2028-05-11",
+        "stage": "M17",
+        "task_index": 1,
+        "minutes": 60,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-11",
+        "stage": "M17",
+        "task_index": 2,
+        "minutes": 180,
+        "day_offset_minutes": 60
+      },
+      {
+        "date": "2028-05-11",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 160,
+        "day_offset_minutes": 240
+      },
+      {
+        "date": "2028-05-12",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-13",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-15",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-16",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-17",
+        "stage": "M17",
+        "task_index": 3,
+        "minutes": 40,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-17",
+        "stage": "M17",
+        "task_index": 4,
+        "minutes": 240,
+        "day_offset_minutes": 40
+      },
+      {
+        "date": "2028-05-17",
+        "stage": "M14",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 280
+      },
+      {
+        "date": "2028-05-18",
+        "stage": "M14",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-19",
+        "stage": "M14",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-20",
+        "stage": "M14",
+        "task_index": 0,
+        "minutes": 340,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-20",
+        "stage": "M14",
+        "task_index": 1,
+        "minutes": 60,
+        "day_offset_minutes": 340
+      },
+      {
+        "date": "2028-05-22",
+        "stage": "M14",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-23",
+        "stage": "M14",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-23",
+        "stage": "M14",
+        "task_index": 2,
+        "minutes": 200,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2028-05-24",
+        "stage": "M14",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-25",
+        "stage": "M14",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-26",
+        "stage": "M14",
+        "task_index": 3,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-26",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-05-27",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-29",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-30",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-05-31",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-01",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-02",
+        "stage": "M14",
+        "task_index": 4,
+        "minutes": 80,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-02",
+        "stage": "M14",
+        "task_index": 5,
+        "minutes": 320,
+        "day_offset_minutes": 80
+      },
+      {
+        "date": "2028-06-03",
+        "stage": "M14",
+        "task_index": 5,
+        "minutes": 160,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-03",
+        "stage": "M18",
+        "task_index": 0,
+        "minutes": 240,
+        "day_offset_minutes": 160
+      },
+      {
+        "date": "2028-06-05",
+        "stage": "M18",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-06",
+        "stage": "M18",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-07",
+        "stage": "M18",
+        "task_index": 0,
+        "minutes": 40,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-07",
+        "stage": "M18",
+        "task_index": 1,
+        "minutes": 360,
+        "day_offset_minutes": 40
+      },
+      {
+        "date": "2028-06-08",
+        "stage": "M18",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-09",
+        "stage": "M18",
+        "task_index": 1,
+        "minutes": 320,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-09",
+        "stage": "M18",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2028-06-10",
+        "stage": "M18",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-12",
+        "stage": "M18",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-13",
+        "stage": "M18",
+        "task_index": 2,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-13",
+        "stage": "M18",
+        "task_index": 3,
+        "minutes": 200,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2028-06-14",
+        "stage": "M18",
+        "task_index": 3,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-15",
+        "stage": "M21",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-16",
+        "stage": "M21",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-17",
+        "stage": "M21",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-19",
+        "stage": "M21",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-20",
+        "stage": "M21",
+        "task_index": 0,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-20",
+        "stage": "M21",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2028-06-21",
+        "stage": "M21",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-22",
+        "stage": "M21",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-23",
+        "stage": "M21",
+        "task_index": 1,
+        "minutes": 320,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-23",
+        "stage": "M21",
+        "task_index": 2,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2028-06-24",
+        "stage": "M21",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-26",
+        "stage": "A3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-27",
+        "stage": "A3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-29",
+        "stage": "A3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-06-30",
+        "stage": "A3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-01",
+        "stage": "A3",
+        "task_index": 0,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-01",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2028-07-03",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-04",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-05",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-06",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-07",
+        "stage": "A3",
+        "task_index": 1,
+        "minutes": 120,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-07",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 280,
+        "day_offset_minutes": 120
+      },
+      {
+        "date": "2028-07-08",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-10",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-11",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-12",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-13",
+        "stage": "A3",
+        "task_index": 2,
+        "minutes": 160,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-13",
+        "stage": "G3",
+        "task_index": 0,
+        "minutes": 240,
+        "day_offset_minutes": 160
+      },
+      {
+        "date": "2028-07-14",
+        "stage": "T3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-15",
+        "stage": "T3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-17",
+        "stage": "T3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-18",
+        "stage": "T3",
+        "task_index": 0,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-19",
+        "stage": "T3",
+        "task_index": 0,
+        "minutes": 20,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-19",
+        "stage": "T3",
+        "task_index": 1,
+        "minutes": 380,
+        "day_offset_minutes": 20
+      },
+      {
+        "date": "2028-07-20",
         "stage": "T3",
         "task_index": 1,
         "minutes": 400,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-29",
+        "date": "2028-07-21",
         "stage": "T3",
+        "task_index": 1,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-22",
+        "stage": "T3",
+        "task_index": 1,
+        "minutes": 200,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-22",
+        "stage": "M24",
+        "task_index": 0,
+        "minutes": 120,
+        "day_offset_minutes": 200
+      },
+      {
+        "date": "2028-07-22",
+        "stage": "M24",
+        "task_index": 1,
+        "minutes": 80,
+        "day_offset_minutes": 320
+      },
+      {
+        "date": "2028-07-24",
+        "stage": "M24",
         "task_index": 1,
         "minutes": 160,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-29",
-        "stage": "M24",
-        "task_index": 0,
-        "minutes": 120,
-        "day_offset_minutes": 160
-      },
-      {
-        "date": "2028-03-29",
-        "stage": "M24",
-        "task_index": 1,
-        "minutes": 120,
-        "day_offset_minutes": 280
-      },
-      {
-        "date": "2028-03-30",
-        "stage": "M24",
-        "task_index": 1,
-        "minutes": 120,
-        "day_offset_minutes": 0
-      },
-      {
-        "date": "2028-03-30",
+        "date": "2028-07-24",
         "stage": "M24",
         "task_index": 2,
         "minutes": 180,
-        "day_offset_minutes": 120
+        "day_offset_minutes": 160
       },
       {
-        "date": "2028-03-30",
-        "stage": "M24",
-        "task_index": 3,
-        "minutes": 100,
-        "day_offset_minutes": 300
-      },
-      {
-        "date": "2028-03-31",
+        "date": "2028-07-24",
         "stage": "M24",
         "task_index": 3,
         "minutes": 60,
+        "day_offset_minutes": 340
+      },
+      {
+        "date": "2028-07-25",
+        "stage": "M24",
+        "task_index": 3,
+        "minutes": 100,
         "day_offset_minutes": 0
       },
       {
-        "date": "2028-03-31",
+        "date": "2028-07-25",
+        "stage": "M24",
+        "task_index": 4,
+        "minutes": 300,
+        "day_offset_minutes": 100
+      },
+      {
+        "date": "2028-07-26",
+        "stage": "M24",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-27",
+        "stage": "M24",
+        "task_index": 4,
+        "minutes": 400,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-28",
+        "stage": "M24",
+        "task_index": 4,
+        "minutes": 100,
+        "day_offset_minutes": 0
+      },
+      {
+        "date": "2028-07-28",
+        "stage": "M24",
+        "task_index": 5,
+        "minutes": 240,
+        "day_offset_minutes": 100
+      },
+      {
+        "date": "2028-07-28",
         "stage": "G4",
         "task_index": 0,
-        "minutes": 240,
-        "day_offset_minutes": 60
+        "minutes": 60,
+        "day_offset_minutes": 340
+      },
+      {
+        "date": "2028-07-29",
+        "stage": "G4",
+        "task_index": 0,
+        "minutes": 180,
+        "day_offset_minutes": 0
       }
     ]
   }

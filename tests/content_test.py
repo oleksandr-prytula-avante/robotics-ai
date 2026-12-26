@@ -216,7 +216,7 @@ class ContentTests(unittest.TestCase):
             day += timedelta(days=1)
         self.assertEqual(sum(capacities.values()), schedule['calendar_capacity_minutes'])
         self.assertEqual(schedule['calendar_finish'], max(part['date'] for part in schedule['segments']))
-        self.assertEqual(schedule['excluded_dates'], [])
+        self.assertEqual(schedule['excluded_dates'], read_json('calendar-config.json')['excluded_dates'])
         self.assertEqual(schedule['work_finish'], max(
             part['date'] for part in schedule['segments'] if part['item'] != 'CAP'))
         self.assertEqual(schedule['weeks'], (end - date.fromisoformat(schedule['week_start'])).days // 7 + 1)
@@ -232,14 +232,14 @@ class ContentTests(unittest.TestCase):
     def test_completion_and_buffer_are_separate(self):
         schedule = self.schedule
         self.assertEqual(schedule['start'], '2027-01-04')
-        self.assertEqual(schedule['work_finish'], '2027-12-31')
-        self.assertEqual(schedule['deadline'], '2028-03-31')
-        self.assertEqual(schedule['buffer_minutes'], 39000)
-        self.assertEqual(schedule['allocated_minutes'], 155500)
+        self.assertEqual(schedule['work_finish'], '2028-07-29')
+        self.assertEqual(schedule['deadline'], '2028-09-30')
+        self.assertEqual(schedule['buffer_minutes'], 21420)
+        self.assertEqual(schedule['allocated_minutes'], 182980)
         self.assertEqual(schedule['orientation']['date'],'2027-01-02')
         self.assertFalse(schedule['orientation']['counts_toward_core_hours'])
         self.assertEqual(date.fromisoformat(schedule['start']).weekday(),0)
-        self.assertEqual(schedule['weekly_hours'],50)
+        self.assertEqual(schedule['weekly_hours'],40)
         self.assertGreaterEqual(schedule['first_partial_week_minutes'],0)
         self.assertGreaterEqual(schedule['final_partial_week_minutes'],0)
         self.assertTrue(all(p['date'] >= '2027-01-04' for p in schedule['segments']))
@@ -262,7 +262,7 @@ class ContentTests(unittest.TestCase):
             task = self.items[stage]['tasks'][int(index)-1]
             self.assertEqual(row['after_minutes'],{c:round(task[c]*60) for c in CATEGORIES})
             self.assertEqual(row['before_minutes']['learn'],row['after_minutes']['learn'])
-        self.assertEqual(sum(round(t['learn']*60) for i in self.items.values() for t in i['tasks']),701*60)
+        self.assertEqual(sum(round(t['learn']*60) for i in self.items.values() for t in i['tasks']),818*60)
         january = (ROOT / 'months/2027-01.html').read_text()
         self.assertIn('id="orientation"',january)
         self.assertIn('2 января — ознакомление с планом',january)
@@ -281,7 +281,8 @@ class ContentTests(unittest.TestCase):
             with self.subTest(task=key):
                 self.assertEqual(row['after'], {c: task[c] for c in CATEGORIES})
                 self.assertTrue(row['reason'].strip())
-                if row['stage'] != 'M01':
+                # Редакция 4.9: эти пять задач зачтены пройденными модулями 0–2 Beetroot, а не урезаны.
+                if row['stage'] != 'M01' and key not in {'M04.1', 'M04.2', 'M06.1', 'M06.2', 'M06.4', 'M06.7'}:
                     self.assertGreaterEqual(task['learn'], row['pre_compression_learn'])
         self.assertNotIn('timeline_compression', self.estimate)
         self.assertEqual(report['base_hours'], self.schedule['base_hours'])
@@ -436,7 +437,7 @@ class ContentTests(unittest.TestCase):
         expected = {f'{stage}.{index}' for stage,item in self.items.items()
                     for index,t in enumerate(item['tasks'],1) if t['learn']}
         self.assertEqual(set(units),expected)
-        self.assertEqual(sum(u['hours'] for u in units.values()),701)
+        self.assertEqual(sum(u['hours'] for u in units.values()),818)
         required = {
             'M11.2': {'SW13'}, 'M14.1': {'SW05','SW14'},
             'M10.6': {'math-feedback'}, 'M13.5': {'math-contact'},

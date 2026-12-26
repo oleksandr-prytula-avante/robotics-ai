@@ -1,17 +1,17 @@
 {
-  "version": "4.8",
-  "updated_on": "2026-11-11",
+  "version": "4.9",
+  "updated_on": "2026-12-26",
   "scope": {
     "ru": "Связная прикладная база обязательных проектов с самостоятельными проверками переноса знаний.",
     "en": "Connected applied foundations for the required projects, with independent knowledge-transfer checks."
   },
   "hours_policy": {
-    "ru": "701 ч изучения входят в 2 591 ч 40 мин; линии ниже связывают существующие темы, не добавляя часы. Они пересекаются по времени; фактический порядок работ задаётся календарём.",
-    "en": "701 learning hours are inside 2,591 h 40 min; the strands below connect existing topics without adding hours. They overlap in time; follow the calendar for actual work order."
+    "ru": "820 ч изучения входят в 3 072 ч 40 мин; линии ниже связывают существующие темы, не добавляя часы. Они пересекаются по времени; фактический порядок работ задаётся календарём (40 ч/неделю, редакция 4.9).",
+    "en": "820 learning hours are inside 3,072 h 40 min; the strands below connect existing topics without adding hours. They overlap in time; follow the calendar for actual work order (40 h/week, revision 4.9)."
   },
   "limits": {
-    "ru": "Полные курсы EKF/LQR, SLAM, динамической ходьбы, MPC/RL и нелинейной континуальной механики остаются отдельным развитием. Прохождение маршрута не объявляется освоением всей робототехники.",
-    "en": "Full EKF/LQR, SLAM, dynamic walking, MPC/RL and nonlinear continuum mechanics remain further development. Completion is not described as mastery of all robotics."
+    "ru": "Полные курсы EKF/LQR, SLAM, динамической ходьбы, MPC/RL и нелинейной континуальной механики в полной глубине остаются отдельным развитием; в ядре — минимальные обязательные версии M15/M20/M21 (редакция 4.9). Прохождение маршрута не объявляется освоением всей робототехники.",
+    "en": "Full-depth EKF/LQR, SLAM, dynamic walking, MPC/RL and nonlinear continuum mechanics remain further development; the core contains minimum required versions M15/M20/M21 (revision 4.9). Completion is not described as mastery of all robotics."
   },
   "steps": [
     {
@@ -96,7 +96,8 @@
     {
       "id": "control",
       "stages": [
-        "M10"
+        "M10",
+        "M20"
       ],
       "sources": [
         "math-feedback"
@@ -133,6 +134,7 @@
     {
       "id": "planning",
       "stages": [
+        "M15",
         "M16",
         "M17"
       ],
@@ -154,7 +156,8 @@
       "id": "perception",
       "stages": [
         "M14",
-        "M18"
+        "M18",
+        "M21"
       ],
       "sources": [
         "SW05",

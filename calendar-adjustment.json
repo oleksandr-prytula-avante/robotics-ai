@@ -1,14 +1,14 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "baseline_commit": "eaa16b0",
   "orientation": "2027-01-02",
   "study_start": "2027-01-04",
-  "finish": "2027-12-31",
-  "weekly_hours": 50,
-  "before_minutes": 156000,
-  "after_minutes": 155500,
+  "finish": "2028-07-29",
+  "weekly_hours": 40,
+  "before_minutes": 183480,
+  "after_minutes": 182980,
   "removed_minutes": 500,
-  "learning_minutes": 42060,
+  "learning_minutes": 49080,
   "physical_task_hours_unchanged": true,
   "changes": [
     {
