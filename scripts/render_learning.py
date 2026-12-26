@@ -16,9 +16,10 @@ def source_link(ref, prefix=''):
 def reference_card(ref):
     out = [f'<details class="anchor" id="ref-{ref["id"]}"><summary>'+bi(ref['title'])+'</summary><div>',
            '<p class="small">'+html.escape(ref['authors'])+'</p>',
-           '<p class="small">'+bi(ref['edition'])+'</p>',
-           '<p><a href="'+html.escape(ref['url'],quote=True)+'">'+bi('Открыть первичный источник','Open primary source')+'</a></p>',
-           '<p>'+bi(ref['access'])+'</p><p>'+bi(ref['selection'])+'</p>']
+           '<p class="small">'+bi(ref['edition'])+'</p>']
+    if ref.get('url') and ref['url'] != f'library.html#ref-{ref["id"]}':
+        out.append('<p><a href="'+html.escape(ref['url'],quote=True)+'">'+bi('Открыть первичный источник','Open primary source')+'</a></p>')
+    out += ['<p>'+bi(ref['access'])+'</p><p>'+bi(ref['selection'])+'</p>']
     if ref.get('limitations'):
         out.append('<p class="small">'+bi(ref['limitations'])+'</p>')
     if ref.get('status'):
@@ -39,8 +40,10 @@ def reading_route(stage, item, literature, prefix=''):
     out.append('<ul>')
     for reading in route['readings']:
         ref = refs[reading['ref']]
-        _url = reading.get("url", ref["url"])
-        if not _url.startswith(("http://", "https://", "/")):
+        _url = reading.get("url", ref.get("url"))
+        if not _url:
+            _url = prefix + f'library.html#ref-{ref["id"]}'
+        elif not _url.startswith(("http://", "https://", "/")):
             _url = prefix + _url
         out.append(f'<li data-reading-ref="{ref["id"]}"><a href="{html.escape(_url,quote=True)}">'+bi(ref['title'])+'</a><p>'+bi(reading['selection'])+'</p>')
         links = {link['url']: link.get('title','') for link in ref.get('links',[]) if link.get('title')}

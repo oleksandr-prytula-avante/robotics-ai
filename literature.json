@@ -2126,14 +2126,14 @@
       },
       "authors": "codingwithmee_18",
       "edition": {
-        "ru": "112 формул, 13 разделов (2026); локальный файл originals/formula-handbook.pdf",
-        "en": "112 formulas, 13 sections (2026); local file originals/formula-handbook.pdf"
+        "ru": "112 формул, 13 разделов (2026); PDF-файл не включён в сайт",
+        "en": "112 formulas, 13 sections (2026); PDF not included in the website"
       },
       "access": {
-        "ru": "Локальная копия пользователя в репозитории; распространение по условиям правообладателя.",
-        "en": "User-provided local copy in the repository; distribution per rightsholder terms."
+        "ru": "Локальный PDF не опубликован на сайте; см. библиографическую запись и учебные заметки ниже.",
+        "en": "The local PDF is not published on the site; see the catalog entry and study notes below."
       },
-      "url": "originals/formula-handbook.pdf",
+      "url": "",
       "selection": {
         "ru": "Ревизионный чеклист по разделам: M02 (преобразования, DH), M08 (кинематика, Якобиан, статика), M10 (PID, state-space), M11 (Kalman), M14 (pinhole, stereo depth). Отдельных часов не добавляет: формула считается освоенной, когда применена в задаче этапа.",
         "en": "Revision checklist by section: M02 (transforms, DH), M08 (kinematics, Jacobian, statics), M10 (PID, state-space), M11 (Kalman), M14 (pinhole, stereo depth). Adds no hours: a formula counts as mastered when applied in the stage task."
