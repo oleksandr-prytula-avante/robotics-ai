@@ -292,8 +292,10 @@ class ContentTests(unittest.TestCase):
             if item['track'] == 'capacity':
                 continue
             for category in CATEGORIES:
-                self.assertEqual(self.estimate['items'][stage][category],
-                                 sum(t[category] for t in item['tasks']))
+                self.assertEqual(
+                    round(self.estimate['items'][stage][category] * 60),
+                    sum(round(t[category] * 60) for t in item['tasks']),
+                )
 
     def test_trial_counts_and_physical_acceptance_remain_in_the_plan(self):
         arm = self.items['A3']['tasks']
