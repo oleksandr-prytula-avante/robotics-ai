@@ -1,5 +1,5 @@
 {
-  "version": "4.3",
+  "version": "4.4",
   "observed_on": "2026-09-19",
   "currency_default": "UAH",
   "owned": [
@@ -1740,8 +1740,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
-        "en": "Seller page shows stock. Recheck before ordering."
+        "ru": "Карточка продавца: цена подтверждена 27.12.2026; указано наличие во Львове. Перепроверить перед оплатой.",
+        "en": "Seller page checked 2026-12-27: price confirmed; listed in stock in Lviv. Recheck before payment."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -1762,10 +1762,10 @@
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-12-03",
+      "observed_on": "2026-12-27",
       "price_evidence": {
         "method": "direct_product_page",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-27",
         "url": "https://masteram.com.ua/uk/digital-multimeter-uni-t-ut136cplus/",
         "availability": "InStock",
         "quantity_tier": 1
@@ -1788,8 +1788,8 @@
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
-        "en": "Seller page shows stock. Recheck before ordering."
+        "ru": "Карточка продавца: цена подтверждена 27.12.2026; указано наличие во Львове. Перепроверить перед оплатой.",
+        "en": "Seller page checked 2026-12-27: price confirmed; listed in stock in Lviv. Recheck before payment."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -1808,10 +1808,10 @@
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-12-03",
+      "observed_on": "2026-12-27",
       "price_evidence": {
         "method": "direct_product_page",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-27",
         "url": "https://masteram.com.ua/uk/mini-switching-dc-power-supply-masteram-hps305d/",
         "availability": "InStock",
         "quantity_tier": 1
@@ -1820,45 +1820,45 @@
     {
       "id": "wb-solder",
       "title": {
-        "ru": "Паяльная станция KSGER T12 V2.1S FX9501",
-        "en": "KSGER T12 V2.1S FX9501 soldering station"
+        "ru": "Паяльная станция Mechanic T12 Pro, 75 Вт",
+        "en": "Mechanic T12 Pro soldering station, 75 W"
       },
       "group": "bench",
       "stage": "M04",
-      "price": 2750,
+      "price": 1798,
       "currency": "UAH",
-      "url": "https://www.radiomir.com.ua/soldering_equipment/soldering_stations/uKSGER-T12-V2%2C1S",
-      "seller": "Radiomir",
+      "url": "https://arduino.ua/ru/prod8488-payalna-stanciya-mechanic-t12-pro-40-500s220v75vt",
+      "seller": "arduino.ua",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице продавца указано наличие. Проверить перед заказом.",
-        "en": "Seller page shows stock. Recheck before ordering."
+        "ru": "Карточка Arduino.ua: 1 798 грн, в наличии при проверке 27.12.2026; наличие перепроверить перед оплатой.",
+        "en": "Arduino.ua listing: UAH 1,798, in stock when checked 2026-12-27; recheck before payment."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
         "en": "Shared tool / component"
       },
       "compatibility": {
-        "ru": "Сетевое питание 220–240 В, встроенный БП. В комплекте станция, ручка, жало T12 и сетевой шнур. Подставка, коврик и вытяжка учтены отдельными строками.",
-        "en": "220–240 V mains supply with built-in power unit. Includes station, handle, T12 tip and power cord. Stand, mat and extraction are separate rows."
+        "ru": "75 Вт, питание 100–240 В, жала серии T12; в комплекте ручка и жало. Станина, коврик и вытяжка учтены отдельно.",
+        "en": "75 W, 100–240 V input, T12-series tips; handle and tip included. Stand, mat and fume extraction are listed separately."
       },
       "notes": {
-        "ru": "Замена Handskit T12 MINI, который у Arduino.ua отмечен как ожидаемый.",
-        "en": "Replaces the Handskit T12 MINI, listed as pending at Arduino.ua."
+        "ru": "Выбрана вместо KSGER T12 V2.1S FX9501: карточка Radiomir показывает 2 750 грн, но предлагает уведомление о поступлении; прямой запрос карточки вернул 503. Новая позиция проверена отдельно.",
+        "en": "Selected instead of the KSGER T12 V2.1S FX9501: Radiomir shows UAH 2,750 but offers an availability notification; direct page request returned 503. The replacement listing was checked separately."
       },
       "sources": [],
       "timing": {
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-12-03",
+      "observed_on": "2026-12-27",
       "price_evidence": {
         "method": "direct_product_page",
-        "checked_on": "2026-12-03",
-        "url": "https://www.radiomir.com.ua/soldering_equipment/soldering_stations/uKSGER-T12-V2%2C1S",
+        "checked_on": "2026-12-27",
+        "url": "https://arduino.ua/ru/prod8488-payalna-stanciya-mechanic-t12-pro-40-500s220v75vt",
         "availability": "InStock",
         "quantity_tier": 1
       }
@@ -1956,17 +1956,17 @@
       },
       "group": "bench",
       "stage": "M04",
-      "price": 69,
+      "price": 80,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod361-maketnaya-plata-mb-102-830-otverstii",
-      "seller": "arduino.ua",
+      "url": "https://www.mini-tech.com.ua/ua/bespayechnaya-maketnaya-plata-830-tochek",
+      "seller": "Mini-Tech",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице товара указано наличие; в более ранней поисковой копии — ожидание поставки.",
-        "en": "Direct page in stock; older search expected."
+        "ru": "Mini-Tech: MB-102 на 830 точек, 80 грн, в наличии при проверке 27.12.2026. Старая карточка Arduino.ua (69 грн) отмечает ожидание поставки.",
+        "en": "Mini-Tech: MB-102, 830 points, UAH 80, listed in stock when checked 2026-12-27. The previous Arduino.ua listing (UAH 69) is awaiting stock."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
@@ -1977,54 +1977,68 @@
         "en": "Signals and low current; motor current uses separate wires. Add second board only if ESP32 obstructs access."
       },
       "notes": {
-        "ru": "",
-        "en": ""
+        "ru": "Выбрана доступная карточка Mini-Tech; перед заказом подтвердить остаток и доставку.",
+        "en": "Switched to the available Mini-Tech listing; confirm stock and delivery before ordering."
       },
       "sources": [],
       "timing": {
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-27",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-27",
+        "url": "https://www.mini-tech.com.ua/ua/bespayechnaya-maketnaya-plata-830-tochek",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-jumpers",
       "title": {
-        "ru": "Перемычки MM/MF/FF, 120 шт.",
-        "en": "MM/MF/FF jumpers, 120 pack"
+        "ru": "Перемычки MM/MF/FF, 120 шт., 10 см",
+        "en": "MM/MF/FF jumpers, 120 pack, 10 cm"
       },
       "group": "bench",
       "stage": "M04",
-      "price": 119,
+      "price": 129,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod1596-komplekt-peremichek-arduino-120sht",
+      "url": "https://arduino.ua/prod1943-komplekt-peremichek-mama-mama-papa-papa-mama-papa-120sht-10sm",
       "seller": "arduino.ua",
       "quantity_text": {
         "ru": "1 шт. или набор; используется во всей программе.",
         "en": "1 unit(s)/pack(s), shared across the plan."
       },
       "status_label": {
-        "ru": "На странице: в наличии.",
-        "en": "Page: in stock."
+        "ru": "Arduino.ua: набор из 120 перемычек 10 см, 129 грн, в наличии при проверке 27.12.2026. Набор 20 см за 119 грн ожидается.",
+        "en": "Arduino.ua: 120-piece, 10 cm set, UAH 129, listed in stock when checked 2026-12-27. The 20 cm / UAH 119 set is awaiting stock."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
         "en": "Shared tool / component"
       },
       "compatibility": {
-        "ru": "20 см, только сигнальные цепи, не моторное питание.",
-        "en": "20 cm, signal circuits only, not motor power."
+        "ru": "10 см, сигнальные цепи на макетной плате; не использовать для моторного питания. Короткая версия заменяет ожидаемый набор 20 см.",
+        "en": "10 cm leads for breadboard signal circuits; not for motor power. This shorter set replaces the backordered 20 cm set."
       },
       "notes": {
-        "ru": "",
-        "en": ""
+        "ru": "Проверить целостность проводов при получении.",
+        "en": "Check wire continuity on receipt."
       },
       "sources": [],
       "timing": {
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-19"
+      "observed_on": "2026-12-27",
+      "price_evidence": {
+        "method": "direct_product_page",
+        "checked_on": "2026-12-27",
+        "url": "https://arduino.ua/prod1943-komplekt-peremichek-mama-mama-papa-papa-mama-papa-120sht-10sm",
+        "availability": "InStock",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-components",
@@ -2034,29 +2048,29 @@
       },
       "group": "bench",
       "stage": "M04",
-      "price": 349,
+      "price": 322,
       "currency": "UAH",
-      "url": "https://arduino.ua/prod409-nabor-rezistorov-0-25w-600-sht",
+      "url": "https://arduino.ua/prod6150-nabir-rezistoriv-0-25w-600sht-v-2",
       "seller": "arduino.ua",
       "quantity_text": {
         "ru": "3 набора: 600 резисторов + 300 керамических и 120 электролитических конденсаторов.",
         "en": "3 assortments: 600 resistors + 300 ceramic and 120 electrolytic capacitors."
       },
       "status_label": {
-        "ru": "Набор резисторов: ожидается поступление; оба набора конденсаторов: в наличии на 25.09.2026.",
-        "en": "Resistor assortment: awaiting stock; both capacitor assortments: in stock on 2026-09-25."
+        "ru": "Резисторы V.2 (129 грн, 1%) и керамические конденсаторы (98 грн) указаны в наличии; набор электролитических (95 грн) ожидается. Проверено 27.12.2026.",
+        "en": "Resistor V.2 set (UAH 129, 1%) and ceramic capacitors (UAH 98) listed in stock; electrolytic set (UAH 95) is awaiting stock. Checked 2026-12-27."
       },
       "classification_label": {
         "ru": "Общий инструмент / компонент",
         "en": "Shared tool / component"
       },
       "compatibility": {
-        "ru": "Три набора: 600 резисторов, 300 керамических и 120 электролитических конденсаторов. Проверить номиналы, мощность резисторов, полярность и рабочее напряжение конденсаторов. Светодиоды, кнопки, диоды и транзисторы добавлены отдельной строкой.",
-        "en": "Three assortments: 600 resistors, 300 ceramic capacitors and 120 electrolytics. Check values, resistor power rating, polarity and capacitor voltage rating. LEDs, buttons, diodes and transistors are listed separately."
+        "ru": "Три набора: 500 резисторов 0,25 Вт, 1% (включая 4,7 кОм); 300 керамических и 120 электролитических конденсаторов. Проверить номиналы, маркировку, полярность и рабочее напряжение. Светодиоды, кнопки, диоды и транзисторы добавлены отдельно.",
+        "en": "Three assortments: 500 resistors, 0.25 W, 1% (including 4.7 kΩ); 300 ceramic and 120 electrolytic capacitors. Check values, markings, polarity and voltage ratings. LEDs, buttons, diodes and transistors are listed separately."
       },
       "notes": {
-        "ru": " Показана сумма отдельных товаров: 156 + 98 + 95 UAH. Все ссылки приведены ниже. В этом наборе нет 4,7 кОм; допуск 1% не заявлен. Точные резисторы для хвоста закупаются отдельно в строках согласования энкодеров и АЦП.",
-        "en": " Shown price totals separate items: 156 + 98 + 95 UAH. All links are below. This assortment has no 4.7 kΩ value and does not specify 1% tolerance. Precision tail resistors are purchased separately in the encoder and ADC interface rows."
+        "ru": "Сумма отдельных товаров: 129 + 98 + 95 = 322 грн. Резисторный набор V.2 заменяет ожидаемый набор на 600 шт.; точные резисторы для узлов хвоста по-прежнему закупаются отдельно.",
+        "en": "Sum of separate products: UAH 129 + 98 + 95 = 322. Resistor set V.2 replaces the backordered 600-piece set; precision resistors for the tail interfaces remain separately listed."
       },
       "sources": [
         "https://arduino.ua/prod267-nabor-keramicheskih-kondensatorov-300-sht",
@@ -2066,7 +2080,18 @@
         "ru": "Первое использование: M04. Дата — в календаре закупок выше.",
         "en": "First use: M04. See the purchasing calendar above."
       },
-      "observed_on": "2026-09-25"
+      "observed_on": "2026-12-27",
+      "price_evidence": {
+        "method": "direct_product_pages",
+        "checked_on": "2026-12-27",
+        "urls": [
+          "https://arduino.ua/prod6150-nabir-rezistoriv-0-25w-600sht-v-2",
+          "https://arduino.ua/prod267-nabor-keramicheskih-kondensatorov-300-sht",
+          "https://arduino.ua/prod268-nabor-elektroliticheskih-kondensatorov-120sht"
+        ],
+        "availability": "Resistor assortment and ceramic capacitors listed in stock; electrolytic assortment awaiting stock.",
+        "quantity_tier": 1
+      }
     },
     {
       "id": "wb-fuseholder",
@@ -9099,14 +9124,14 @@
     }
   ],
   "baseline_hours_unchanged": 3335.6666666666665,
-  "first_basket_subtotal_uah": 15891.5,
+  "first_basket_subtotal_uah": 14933.5,
   "updated_on": "2026-10-04",
   "first_basket_unpriced_rows": 0,
   "budget_note": {
     "ru": "Для всех 38 ранее неоценённых строк подобраны товары с опубликованными ценами либо указан повторный расход уже учтённых материалов. Сумма каждой карточки относится только к её перечисленному составу и этапу; альтернативы не складываются. Валюты сохранены отдельно. Доставка, импортные платежи, работа и дополнительные детали после CAD не включены. Комплект образца не означает готовую спецификацию всего робота. Минимальная сумма заказа отдельных магазинов раскрыта в карточках; недостающая до неё сумма не добавлена как неуказанный товар. Для некоторых комплектов поэтому потребуется объединённый заказ. Цены ST3215 в таблице относятся к недоступной карточке EVONET. Сценарий при 2 595–2 755 грн за привод: 7 785–8 265 грн за 3, 31 140–33 060 грн за 12 и 46 710–49 590 грн за 18. Альтернативные предложения и сроки требуют подтверждения.",
     "en": "All 38 previously unpriced rows now have products with published prices or explicitly reuse already budgeted materials. Each card totals only its listed components and stage; alternatives are excluded. Currencies remain separate. Shipping, import charges, labour and extra parts defined after CAD are excluded. A prototype kit is not the final bill of materials for a complete robot. Seller order minima are disclosed in the cards; any shortfall is not added as unspecified goods. Some kits therefore require a combined order. The ST3215 figures in the table use an out-of-stock EVONET listing. At UAH 2,595–2,755 each, budget UAH 7,785–8,265 for 3, 31,140–33,060 for 12 and 46,710–49,590 for 18. Confirm alternative quotes and lead times."
   },
-  "first_basket_without_workplace_uah": 14392.5,
+  "first_basket_without_workplace_uah": 13434.5,
   "market_checked_on": "2026-09-25",
   "market_price_updates": [
     {
@@ -9310,5 +9335,6 @@
     "procurement-link-verification.json",
     "procurement-verification.json"
   ],
-  "calendar_updated_on": "2026-12-27"
+  "calendar_updated_on": "2026-12-27",
+  "market_snapshot_updated_on": "2026-12-27"
 }

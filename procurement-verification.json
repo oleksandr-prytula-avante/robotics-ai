@@ -1,7 +1,7 @@
 {
   "status": "market_research_recorded",
-  "scope": "101 purchase rows: the 100-row supplier-source audit remains dated 2026-09-25; the optional PCB allowance is an unquoted planning estimate. On 2026-10-04, local arithmetic, rendered cards, first-use task links, material reuse and purchasing-calendar consistency were rechecked. No new supplier-price or physical qualification is claimed. On 2026-12-03, targeted seller checks refreshed eight product rows for M04–M07; the active basket was recalculated. On 2026-12-04, all previously restricted, inconclusive or replaced URLs were retried. HTTP reachability was checked, while 403 responses remain unverified for product content, price and stock. Untouched offers retain their own observation dates. The deeper 2026-12-03 pass adds a priced conditional T12 insert tool, replaces the PETG candidate and refreshes the availability notes for the ST3215 and its adapter.",
-  "version": "4.3",
+  "scope": "The comprehensive 2026-09-25 supplier-source audit and 2026-12-03 targeted checks remain historical. On 2026-12-27, six M04 basket offers were directly rechecked and four unavailable/outdated selections were replaced: the T12 station, 830-point breadboard, 120-piece jumper set and resistor assortment. For the M04 component bundle, ceramic capacitors are listed in stock while the electrolytic assortment is awaiting stock. Only rows explicitly checked on 2026-12-27 have current seller-page observations; all other prices retain their own dates. No full-catalog refresh, checkout, shipping quote or order was performed.",
+  "version": "4.4",
   "observed_on": "2026-09-25",
   "product_rows": 102,
   "priced_product_rows": 99,
@@ -11,8 +11,8 @@
   "priced_component_offers": 115,
   "unique_product_urls": 165,
   "first_basket_rows": 21,
-  "first_basket_subtotal_uah": 15891.5,
-  "first_basket_without_workplace_uah": 14392.5,
+  "first_basket_subtotal_uah": 14933.5,
+  "first_basket_without_workplace_uah": 13434.5,
   "first_basket_unpriced_rows": 0,
   "calendar_unchanged": true,
   "printer_excluded": true,
@@ -36,26 +36,68 @@
   ],
   "optional_planning_rows": 1,
   "unpriced_optional_rows": 1,
-  "local_content_updated_on": "2026-12-03",
+  "local_content_updated_on": "2026-12-27",
   "local_consistency_checked_on": "2026-12-27",
   "first_use_task_references_checked": 28,
   "targeted_market_recheck": {
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-27",
+    "method": "Direct public seller-page review; no login, checkout or order. Search-index evidence is noted separately where applicable.",
     "rows": [
       "wb-meter",
       "wb-psu",
       "wb-solder",
-      "wb-imu",
-      "wb-logic",
-      "wb-motor",
-      "wb-driver",
-      "shared_petg",
-      "HEX-ST3215",
-      "HEX-TTL-USB",
-      "mech-t12-insert-tip"
+      "wb-breadboard",
+      "wb-jumpers",
+      "wb-components"
     ],
-    "backup_offer_rows": [
-      "tail-esp32-s3"
+    "component_offers": [
+      {
+        "id": "wb-components-resistors-v2",
+        "checked_on": "2026-12-27",
+        "price_uah": 129,
+        "availability": "in stock",
+        "url": "https://arduino.ua/prod6150-nabir-rezistoriv-0-25w-600sht-v-2"
+      },
+      {
+        "id": "wb-components-ceramic",
+        "checked_on": "2026-12-27",
+        "price_uah": 98,
+        "availability": "in stock",
+        "url": "https://arduino.ua/prod267-nabor-keramicheskih-kondensatorov-300-sht"
+      },
+      {
+        "id": "wb-components-electrolytic",
+        "checked_on": "2026-12-27",
+        "price_uah": 95,
+        "availability": "awaiting stock",
+        "url": "https://arduino.ua/prod268-nabor-elektroliticheskih-kondensatorov-120sht"
+      }
+    ],
+    "limitations": [
+      "Seller stock and price can change after the check; confirm before payment.",
+      "The first-basket total is the sum of listed price snapshots, not a checkout quote; shipping is excluded.",
+      "Other basket rows and the wider catalogue retain older observation dates."
     ]
-  }
+  },
+  "prior_targeted_market_rechecks": [
+    {
+      "checked_on": "2026-12-03",
+      "rows": [
+        "wb-meter",
+        "wb-psu",
+        "wb-solder",
+        "wb-imu",
+        "wb-logic",
+        "wb-motor",
+        "wb-driver",
+        "shared_petg",
+        "HEX-ST3215",
+        "HEX-TTL-USB",
+        "mech-t12-insert-tip"
+      ],
+      "backup_offer_rows": [
+        "tail-esp32-s3"
+      ]
+    }
+  ]
 }
