@@ -1,5 +1,6 @@
 """Static site integrity checks. Run: python3 tests/site_test.py"""
 import json
+import re
 import unittest
 from datetime import date
 from decimal import Decimal
@@ -115,6 +116,36 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(round((schedule['base_hours'] + schedule['contingency_hours'])*60),schedule['allocated_minutes'])
         self.assertEqual(round(schedule['allocated_hours']*60),schedule['allocated_minutes'])
         self.assertGreaterEqual(schedule['calendar_capacity_minutes'],schedule['allocated_minutes'])
+
+    def test_all_month_navigation_lists_cover_the_calendar(self):
+        schedule = json.loads((ROOT / 'schedule.json').read_text())
+        paths = [
+            path for path in ROOT.rglob('*.html')
+            if '<div class="month-links">' in path.read_text()
+        ]
+        self.assertTrue(paths, 'Expected app pages with monthly navigation')
+        for path in paths:
+            with self.subTest(page=str(path.relative_to(ROOT))):
+                source = path.read_text()
+                month_links = source.split('<div class="month-links">', 1)[1].split('</div>', 1)[0]
+                hrefs = re.findall(r'<a class="" href="([^"]+)">', month_links)
+                expected = [
+                    ('../' if path.parent.name == 'months' else '') + month['page']
+                    for month in schedule['months']
+                ]
+                self.assertEqual(hrefs, expected)
+
+    def test_homepage_calendar_table_covers_all_calendar_months(self):
+        source = (ROOT / 'index.html').read_text()
+        tables = re.findall(r'<table\b.*?</table>', source, flags=re.S)
+        calendar_tables = [
+            table for table in tables
+            if 'Capacity' in table and re.search(r'href="months/\d{4}-\d{2}\.html"', table)
+        ]
+        self.assertEqual(len(calendar_tables), 1)
+        hrefs = re.findall(r'href="(months/\d{4}-\d{2}\.html)"', calendar_tables[0])
+        schedule = json.loads((ROOT / 'schedule.json').read_text())
+        self.assertEqual(hrefs, [month['page'] for month in schedule['months']])
 
     def test_first_purchase_uses_the_active_m04_date(self):
         schedule = json.loads((ROOT / 'schedule.json').read_text())

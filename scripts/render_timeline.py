@@ -56,6 +56,14 @@ def label(key):
     return bi(f'{RU_MONTHS[month-1]} {year}', f'{EN_MONTHS[month-1]} {year}')
 
 
+def month_navigation(months, prefix=''):
+    return ''.join(
+        f'<a class="" href="{prefix}{month["page"]}">{label(month["page"][7:14])}'
+        f'<small>{duration(month["allocated_minutes"])}</small></a>'
+        for month in months
+    )
+
+
 def stage_learning_hours(item):
     return sum(task.get('learn', 0) for task in item.get('tasks', []))
 
@@ -332,9 +340,37 @@ def main():
                 guides[attrs['id'][6:]] = text[a:b]
     by_id = {x['id']: x for x in items}
     for path, text in pages.items():
+        nav_prefix = '../' if path.parent.name == 'months' else ''
+        nav = month_navigation(months, nav_prefix)
+        text = replace_elements(
+            text, lambda t, a: t == 'div' and a.get('class') == 'month-links',
+            lambda _s, _a: f'<div class="month-links">{nav}</div>'
+        )
         if path.parent.name == 'months':
+            pages[path] = text
             continue
         if path.name == 'index.html':
+            def index_table(block, attrs):
+                if not re.search(r'<a href="months/\d{4}-\d{2}\.html">', block) or 'Capacity' not in block:
+                    return block
+                rows = []
+                for month in months:
+                    key = month['page'][7:14]
+                    stage_ids = list(dict.fromkeys(part['item'] for part in month_parts[key]))
+                    links = ', '.join(f'<a href="curriculum.html#{stage}">{stage}</a>' for stage in stage_ids)
+                    rows.append(
+                        f'<tr><td><a href="{month["page"]}">{label(key)}</a></td><td>{links}</td>'
+                        f'<td>{duration(month["allocated_minutes"])}</td>'
+                        f'<td>{duration(month["buffer_minutes"])}</td>'
+                        f'<td>{duration(month["capacity_minutes"])}</td></tr>'
+                    )
+                return (
+                    '<table><thead><tr><th>' + bi('Месяц', 'Month') + '</th><th>'
+                    + bi('Этапы', 'Stages') + '</th><th>' + bi('Работа', 'Work') + '</th><th>'
+                    + bi('Запас', 'Buffer') + '</th><th>' + bi('Доступно', 'Capacity')
+                    + '</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>'
+                )
+            text = replace_elements(text, lambda t, a: t == 'table', index_table)
             pages[path] = update_homepage(text, schedule, bi, duration, POLICY)
             continue
         # Refresh all shared navigation and stage date spans, preserving source archives.
@@ -378,8 +414,6 @@ def main():
         if path.name == 'changes.html':
             text = text.replace('Календарь и 2 960 ч сохранены.', f'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — {duration_text(core_minutes)} до {DEADLINE:%d.%m.%Y}.')
             text = text.replace('The calendar and 2,960 h are unchanged.', f'The archived 2,960 h estimate remains for audit; the active calendar is {duration_text(core_minutes, "en")} through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}.')
-        nav = ''.join(f'<a class="" href="{m["page"]}">{label(m["page"][7:14])}<small>{duration(m["allocated_minutes"])}</small></a>' for m in months)
-        text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'month-links', lambda _s, _a: f'<div class="month-links">{nav}</div>')
         if path.name == 'curriculum.html':
             def curriculum_section(block, attrs):
                 key = attrs.get('id')
