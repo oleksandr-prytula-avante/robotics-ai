@@ -3,6 +3,8 @@ import html
 import re
 from datetime import date, timedelta
 
+MONTHS_RU = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
+MONTHS_EN = 'January February March April May June July August September October November December'.split()
 
 def forecast_dates(schedule, weekly_hours, extra_percent, vacation):
     """Apply the selected forecast scenario to cumulative effort."""
@@ -208,22 +210,42 @@ def update_homepage(source, schedule, bi, duration, policy):
     # The old homepage repeated the same calendar assumptions in three places.
     source = source.replace('<div class="note">' + policy + '</div>', '')
     source = source.replace('<p>' + policy + '</p>', '')
+    deadline = date.fromisoformat(schedule['deadline'])
     for before, after in {
-        'Основная программа до конца 2027': 'Основная программа до 30.09.2028',
-        'Core programme through 2027': 'Core programme through 30 September 2028',
-        'до конца 2027 года': 'до 30 сентября 2028 года',
-        'through the end of 2027': 'through 30 September 2028',
-        'до конца 2027': 'до 30.09.2028',
-        'before the end of 2027': 'before 30 September 2028',
+        'Основная программа до конца 2027': f'Основная программа до {deadline:%d.%m.%Y}',
+        'Core programme through 2027': f'Core programme through {deadline.day} {MONTHS_EN[deadline.month-1]} {deadline.year}',
+        'до конца 2027 года': f'до {deadline.day} {MONTHS_RU[deadline.month-1]} {deadline.year} года',
+        'through the end of 2027': f'through {deadline.day} {MONTHS_EN[deadline.month-1]} {deadline.year}',
+        'до конца 2027': f'до {deadline:%d.%m.%Y}',
+        'before the end of 2027': f'before {deadline.day} {MONTHS_EN[deadline.month-1]} {deadline.year}',
     }.items():
         source = source.replace(before, after)
+    source = source.replace('30.09.2028', deadline.strftime('%d.%m.%Y'))
+    source = source.replace('30 September 2028', f'{deadline.day} {MONTHS_EN[deadline.month-1]} {deadline.year}')
+    source = source.replace('30 сентября 2028 года', f'{deadline.day} {MONTHS_RU[deadline.month-1]} {deadline.year} года')
+    source = source.replace('в 2027 году', f'до {schedule["work_finish"][8:10]}.{schedule["work_finish"][5:7]}.{schedule["work_finish"][:4]}')
+    source = source.replace('in 2027', f'through {schedule["work_finish"][8:10]}.{schedule["work_finish"][5:7]}.{schedule["work_finish"][:4]}')
     source = re.sub(r'<strong>50</strong>(<span lang="ru">часов в полной неделе</span><span lang="en">hours per full week</span>)',
                      r'<strong>40</strong>\1', source)
+    project_count = len(re.findall(r'<article class="project-card\b', source))
+    if any(item['id'] == 'D1P' for item in schedule['items']):
+        project_count += 1
+    allocated = schedule['allocated_minutes']
+    facts = (
+        '<div class="facts">'
+        f'<div class="fact"><strong>{allocated // 60}:{allocated % 60:02}</strong><span lang="ru">часов обязательной работы</span><span lang="en">hours of required work</span></div>'
+        '<div class="fact"><strong>40</strong><span lang="ru">часов в полной неделе</span><span lang="en">hours per full week</span></div>'
+        f'<div class="fact"><strong>{len(schedule["months"])}</strong><span lang="ru">календарных месяцев</span><span lang="en">calendar months</span></div>'
+        f'<div class="fact"><strong>{project_count}</strong><span lang="ru">физических устройств</span><span lang="en">physical devices</span></div>'
+        '</div>'
+    )
+    source = re.sub(r'<div class="facts">.*?</div>(?=<div class="project-grid">)',
+                    facts, source, count=1, flags=re.S)
     chart = render_infographic(schedule, bi, duration)
     foundation = render_foundation_infographic_v2(bi, schedule)
     chart = '<div class="timeline-tabs" role="tablist"><button type="button" class="button" id="timeline-tab-projects" role="tab" aria-selected="true" aria-controls="timeline">'+bi(f'Четыре проекта · {schedule["work_finish"][5:7]}/{schedule["work_finish"][:4]}',f'Four projects · {schedule["work_finish"][5:7]}/{schedule["work_finish"][:4]}')+'</button><button type="button" class="button secondary" id="timeline-tab-foundation" role="tab" aria-selected="false" aria-controls="foundation-timeline">'+bi('Сводная таблица · ядро + расширение','Summary table · core + extension')+'</button></div>'+chart+foundation
     _wf = schedule['work_finish']
-    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi(f'Базовая программа (40 ч/нед) — завершение {_wf[8:10]}.{_wf[5:7]}.{_wf[:4]}; сводный маршрут со встроенными проектно-полезными темами закрывает G4 08.06.2028, а выбранные специализированные ветки с резервом 15% — 21.10.2028.', f'The baseline programme (40 h/week) finishes {_wf[8:10]}.{_wf[5:7]}.{_wf[:4]}; the summary route with project-enabling topics reaches G4 on 8 June 2028, and the selected specialist branches with 15% contingency finish on 21 October 2028.')+'</p></div>', source, count=1, flags=re.S)
+    source = re.sub(r'<div class="note audit-forecast">.*?</div>', '<div class="note audit-forecast"><p>'+bi(f'Базовая программа (40 ч/нед) завершается {_wf[8:10]}.{_wf[5:7]}.{_wf[:4]}. Любые дополнительные темы и специализированные ветки требуют отдельного выбора и пересчёта после фактической приёмки G4.', f'The baseline programme (40 h/week) finishes {_wf[8:10]}.{_wf[5:7]}.{_wf[:4]}. Any additional topics and specialist branches require a separate selection and reforecast after actual G4 acceptance.')+'</p></div>', source, count=1, flags=re.S)
     assumptions = ('<!-- timeline-summary --><details class="roadmap-assumptions" id="timeline-summary"><summary>'
                    + bi('Условия календаря и запас времени', 'Calendar assumptions and buffer')
                    + '</summary><div><p>' + policy + '</p></div></details><!-- /timeline-summary -->')
@@ -235,7 +257,7 @@ def render_foundation_infographic_v2(bi, schedule):
     """Render an integrated 40 h/week route, not a disconnected topic dump.
 
     The original core stays visible in the first tab.  This mode inserts only the
-    Further development blocks that materially strengthen the three builds at
+    Further development blocks that materially strengthen the four physical devices at
     their dependency points; the research-heavy branches remain after G4.
     """
     daily_minutes = 400

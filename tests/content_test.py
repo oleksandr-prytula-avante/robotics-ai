@@ -246,6 +246,61 @@ class ContentTests(unittest.TestCase):
         self.assertFalse(any(item['track'] == 'reserve' for item in schedule['items']))
         self.assertTrue(all(part['item'] == 'CAP' for part in self.schedule['segments'] if part['item'] == 'CAP'))
 
+    def test_active_summary_matches_calendar_and_device_count(self):
+        page = (ROOT / 'index.html').read_text()
+        self.assertIn(f'<strong>{self.schedule["allocated_minutes"] // 60}:{self.schedule["allocated_minutes"] % 60:02}</strong>', page)
+        self.assertIn(f'<strong>{len(self.schedule["months"])}</strong><span lang="ru">календарных месяцев</span>', page)
+        self.assertIn('<strong>4</strong><span lang="ru">физических устройств</span>', page)
+        cap = self.items['CAP']
+        self.assertEqual(cap['title']['en'], 'Buffer for delays and rework through 31 October 2028')
+        self.assertIn('31.10.2028', cap['title']['ru'])
+        method = (ROOT / 'method.html').read_text()
+        self.assertIn('Общий резерв CAP', method)
+        self.assertIn('291', method)
+        self.assertIn('не свободная ёмкость для новых проектов', method)
+        self.assertNotIn('Свободная ёмкость</span><span lang="en">Unallocated capacity</span></td><td>0', method)
+
+    def test_current_course_route_and_verification_scope(self):
+        courses = read_json('courses.json')
+        page = (ROOT / 'courses.html').read_text()
+        self.assertEqual(courses['core_routes']['G4']['title']['en'], 'Four devices: final acceptance')
+        self.assertIn('Четыре устройства: итоговая приёмка', page)
+        self.assertIn('Four devices: final acceptance', page)
+        self.assertIn('фрагменты видео не привязаны к длительности уроков', page)
+        self.assertIn('Recommended video sections are not mapped to lesson durations', page)
+        self.assertNotIn('доказательства по трём проектам', page)
+        procurement = read_json('procurement.json')
+        report = read_json('procurement-verification.json')
+        self.assertEqual(report['first_basket_rows'], len(procurement['first_basket']))
+        literature_report = read_json('literature-verification.json')
+        self.assertNotEqual(literature_report['status'], 'PASS')
+        self.assertIn('does not verify the current version 4.9 catalogue', literature_report['scope'])
+        library = (ROOT / 'library.html').read_text()
+        self.assertIn('КАТАЛОГ 4.9 · 26.12.2026', library)
+        self.assertIn('не подтверждает текущий каталог', library)
+
+    def test_inspection_extension_follows_current_g4_calendar(self):
+        plan = read_json('inspection-plan.json')
+        schedule = self.schedule
+        g4 = date.fromisoformat(schedule['work_finish'])
+        self.assertEqual(plan['base_programme']['version'], '4.9')
+        self.assertEqual(plan['base_programme']['planned_finish'], schedule['work_finish'])
+        self.assertEqual(plan['base_programme']['allocated_minutes'], schedule['allocated_minutes'])
+        self.assertEqual(plan['base_programme']['buffer_minutes'], schedule['buffer_minutes'])
+        self.assertEqual(plan['forecast']['weekly_hours'], 40)
+        self.assertGreater(date.fromisoformat(plan['start']), g4)
+        self.assertEqual(sum(stage['hours'] for stage in plan['stages']), plan['forecast']['nominal_hours'])
+        previous_end = None
+        for stage in plan['stages']:
+            calendar = stage['planned_calendar']
+            start, end = date.fromisoformat(calendar['start']), date.fromisoformat(calendar['end'])
+            self.assertLessEqual(start, end)
+            self.assertGreaterEqual(start, date.fromisoformat(plan['start']))
+            if previous_end:
+                self.assertGreaterEqual(start, previous_end)
+            previous_end = end
+        self.assertGreaterEqual(date.fromisoformat(plan['forecast']['work_finish']), previous_end)
+
     def test_2027_adjustment_changes_only_familiar_work(self):
         adjustment = read_json('calendar-adjustment.json')
         config = read_json('calendar-config.json')
@@ -318,6 +373,14 @@ class ContentTests(unittest.TestCase):
             h,m = divmod(round(item['hours']*60),60)
             value = str(h) if not m else f'{h}:{m:02}'
             self.assertIn(f'{value} h · {date.fromisoformat(item["start"]):%d.%m.%Y}', block[0])
+            month = ROOT / 'months' / f'{item["start"][:7]}.html'
+            guide = re.search(r'<details\b[^>]*id="guide-'+re.escape(stage)+r'".*?</details>',
+                              month.read_text(), re.S)
+            self.assertIsNotNone(guide, stage)
+            self.assertIn(
+                f'Весь этап: {date.fromisoformat(item["start"]):%d.%m.%Y} — '
+                f'{date.fromisoformat(item["end"]):%d.%m.%Y}; {value} ч',
+                month.read_text(), stage)
         for path in [ROOT / 'method.html', ROOT / 'index.html', *ROOT.glob('months/2027-*.html')]:
             text = path.read_text()
             self.assertNotIn('120 ч чтения и целевого изучения сняты', text, path.name)

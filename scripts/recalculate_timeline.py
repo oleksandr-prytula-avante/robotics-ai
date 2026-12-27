@@ -92,7 +92,7 @@ def main():
         assert used[part['date']] <= DAILY_MINUTES
 
     report = {
-        'status': 'verified_active_calendar', 'reviewed_on': '2026-11-18',
+        'status': 'verified_active_calendar', 'reviewed_on': '2026-12-27',
         'source': 'estimate.json', 'verified_calendar': 'schedule.json',
         'source_version': source['version'],
         'start': str(START), 'deadline': str(DEADLINE), 'weekly_hours': DAILY_MINUTES * 6 / 60,
@@ -107,7 +107,7 @@ def main():
             CONFIG['notes']['en'],
             f'All {task_count} tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.',
             'Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.',
-            'Selected reading and course study are already included in learning hours.',
+            'Reading has task-linked learning allocations. Selected Udemy course lessons have not been mapped to lesson-level durations or monthly tasks; use them within learning allocations and track actual time, but coverage of every recommendation is not guaranteed.',
             'Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.',
             f'Retain all {as_hours(categories["learn"])} learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed.',
         ],
@@ -120,22 +120,23 @@ def main():
     (ROOT / 'timeline-review.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     lines = [
         f'# Пересчёт программы: учёба с {START:%d.%m.%Y}', '',
-        f'Расчёт проверен 26.12.2026. Отчёт соответствует текущему календарю schedule.json и индивидуальной проверке всех {task_count} заданий.', '',
+        f'Расчёт проверен 27.12.2026. Отчёт соответствует текущему календарю schedule.json и индивидуальной проверке всех {task_count} заданий.', '',
         '**2 января 2027 — ознакомление с планом, без учебных заданий. Учёба с понедельника, 4 января.**', '',
         '**40 часов в неделю:** понедельник–суббота по 6 часов 40 минут; воскресенье — выходной. '
         'Отпусков и параллельной работы нет. До дедлайна включительно — '
         f'{report["workday_count"]} рабочих дней, {duration(report["capacity_minutes"])} доступного времени.', '',
         f'Обязательная программа: **{duration(core["total_minutes"])}** — изучение '
         f'{duration(categories["learn"])}, практика {duration(categories["build"])}, '
-        f'проверка {duration(categories["verify"])}. Чтение и выбранные уроки курсов входят '
-        'в эти часы. Новые темы не сокращаются пропорционально дедлайну. Оценка учитывает повторное использование знакомой программной работы, инструментов и готовых доказательств. '
+        f'проверка {duration(categories["verify"])}. Чтение связано с учебными заданиями. '
+        'Уроки Udemy не расписаны по длительности и помесячно: выбранные фрагменты следует проходить внутри учебных часов и записывать фактическое время; покрытие всех рекомендаций не гарантировано. '
+        'Новые темы не сокращаются пропорционально дедлайну. Оценка учитывает повторное использование знакомой программной работы, инструментов и готовых доказательств. '
         'Обычная отладка включена в реализацию; отдельный процент на непредсказуемые переделки не добавлен. Порядок заданий сохранён. '
         'Обоснование каждого задания: [task-hour-review.md](task-hour-review.md).', '',
         f'Все {as_hours(categories["learn"])} ч изучения и физические испытания сохранены; часы не ужаты за счёт сокращения содержания.', '',
         f'**Плановое завершение — {date.fromisoformat(core["finish"]):%d.%m.%Y}.** '
         f'До {DEADLINE:%d.%m.%Y} остаётся **{duration(buffer_minutes)}** общего запаса на задержки и переделки '
         f'({buffer_minutes / core["total_minutes"]:.1%} обязательной работы). '
-        'Запаса нет: любой пропуск или переделка отодвигает плановый финиш. '
+        'CAP — общий резерв на задержки и переделки, не свободное время для elective-проектов; при его исчерпании требуется новый прогноз. '
         'R1–R4 обозначают направления риска без отдельных часов; их нельзя прибавлять к общему запасу.', '',
         'Даты предполагают прохождение приёмок и наличие деталей. Доставка, печать без участия '
         'человека и охлаждение занимают календарное время; их длительность не подтверждена. '

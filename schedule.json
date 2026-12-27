@@ -19663,8 +19663,8 @@
     {
       "id": "CAP",
       "title": {
-        "ru": "Запас на задержки и переделки до конца 2028",
-        "en": "Buffer for delays and rework through 2028"
+        "ru": "Запас на задержки и переделки до 31.10.2028",
+        "en": "Buffer for delays and rework through 31 October 2028"
       },
       "base": 291,
       "track": "capacity",

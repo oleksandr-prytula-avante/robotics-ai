@@ -5731,8 +5731,8 @@
     "CAP": {
       "id": "CAP",
       "title": {
-        "ru": "Запас на задержки и переделки до конца 2028",
-        "en": "Buffer for delays and rework through 2028"
+        "ru": "Запас на задержки и переделки до 31.10.2028",
+        "en": "Buffer for delays and rework through 31 October 2028"
       },
       "base": 0,
       "track": "capacity",
@@ -6517,8 +6517,8 @@
     "math": {
       "version": 4,
       "scope": {
-        "ru": "Обязательное математико-управляющее ядро для трёх физических проектов; содержание архива сохранено, но не все исходные упражнения обязательны.",
-        "en": "Compulsory mathematics/control core for three physical projects; archive content is preserved without making every original exercise compulsory."
+        "ru": "Обязательное математико-управляющее ядро для четырёх физических устройств; содержание архива сохранено, но не все исходные упражнения обязательны.",
+        "en": "Compulsory mathematics/control core for four physical devices; archive content is preserved without making every original exercise compulsory."
       },
       "profile": {
         "ru": "10 лет Python/TS, основы C++/Rust, ранее изученная высшая математика; механика, CAD и электроника новые.",
@@ -11324,8 +11324,8 @@
                 "G-ADV-VISION"
               ],
               "reason": {
-                "ru": "CNN с переносом обучения сохранены в программе, но не обязательны до конца 2028 года.",
-                "en": "CNN/transfer learning is retained but is no longer mandatory before the end of 2028."
+                "ru": "CNN с переносом обучения сохранены в программе, но не входят в обязательное ядро до 11.09.2028.",
+                "en": "CNN/transfer learning is retained but is not part of the required core through 11 September 2028."
               }
             }
           ]
@@ -11875,7 +11875,7 @@
           "original_module": "M24",
           "original_workpackage_index": 1,
           "original_title": {
-            "ru": "Матрица требований трёх проектов, аудит метрик и выборочный добор данных",
+            "ru": "Матрица требований четырёх устройств, аудит метрик и выборочный добор данных",
             "en": "Three-project traceability, metric audit and targeted additional evidence"
           },
           "original_hours": 18,
@@ -12077,8 +12077,8 @@
       "schema_version": 1,
       "status": "independent_hardware_core_audit_v4",
       "profile": {
-        "ru": "10 лет опыта с Python/TypeScript, основы C++/Rust; CAD, электроника и механика — новые области. 40 ч/неделю, обязательная программа до 31.03.2028; отложенные материалы сохранены для дальнейшего изучения.",
-        "en": "Ten years Python/TypeScript, basic C++/Rust; CAD, electronics and mechanics are new.40 h/week, core targeted by 2028-03-31; further development retains deferred material."
+        "ru": "10 лет опыта с Python/TypeScript, основы C++/Rust; CAD, электроника и механика — новые области. 40 ч/неделю, обязательная программа до 11.09.2028; отложенные материалы сохранены для дальнейшего изучения.",
+        "en": "Ten years Python/TypeScript, basic C++/Rust; CAD, electronics and mechanics are new.40 h/week, core targeted by 2028-09-11; further development retains deferred material."
       },
       "summary": {
         "ru": "Аппаратное ядро 1 610 ч: общая физическая база 465 ч и реальные проектные блоки 1 145 ч. Из прежних 1 655 ч ровно 45 ч модельной/теоретической широты переносятся в развитие; сборка и физическая приёмка не сокращаются.",
@@ -16269,8 +16269,8 @@
         ]
       },
       "estimate_limits": {
-        "ru": "Это проверка объёма работ и часов, а не гарантия срока. Для завершения обязательной программы до 31.03.2028 нужны общий календарный расчёт, доступные комплектующие и прохождение контрольных проверок. Если нагруженные узлы или питание не проходят испытания, следует использовать резерв либо пересчитать срок, сохранив все проверки.",
-        "en": "This audits scope and hours, not a guaranteed date. Core by 2028-03-31 requires complete calendar scheduling, component availability and passed gates. Failed loaded assemblies or power systems require central reserve or reforecasting, not shortened tests."
+        "ru": "Это проверка объёма работ и часов, а не гарантия срока. Для завершения обязательной программы до 11.09.2028 нужны общий календарный расчёт, доступные комплектующие и прохождение контрольных проверок. Если нагруженные узлы или питание не проходят испытания, следует использовать резерв либо пересчитать срок, сохранив все проверки.",
+        "en": "This audits scope and hours, not a guaranteed date. Core by 2028-09-11 requires complete calendar scheduling, component availability and passed gates. Failed loaded assemblies or power systems require central reserve or reforecasting, not shortened tests."
       },
       "source_files": [
         "work/reestimate_hardware.json",

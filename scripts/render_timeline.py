@@ -130,8 +130,8 @@ def calendar_messages(estimate, finish, buffer_minutes):
     categories = {c:sum(round(t[c]*60) for t in tasks) for c in ('learn','build','verify')}
     end = date.fromisoformat(finish)
     summary = {'ru':f'{end:%d.%m.%Y} — завершение программы.', 'en':f'{end.day} {EN_MONTHS[end.month-1]} {end.year} — programme completion.'}
-    buffer = {'ru':f'До {DEADLINE:%d.%m.%Y} — свободный запас {duration_text(buffer_minutes)}.',
-              'en':f'Through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}: {duration_text(buffer_minutes,"en")} unallocated.'}
+    buffer = {'ru':f'До {DEADLINE:%d.%m.%Y} — общий CAP-резерв на задержки и переделки: {duration_text(buffer_minutes)}.',
+              'en':f'Through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}: {duration_text(buffer_minutes,"en")} in the shared CAP contingency for delays and rework.'}
     policy = {
         'ru': f'2 января {START.year} — ознакомление с планом; учебные задания с понедельника, {START:%d.%m.%Y}. '
               f'Пн–Сб по 6 ч 40 мин, 40 ч в неделю; воскресенье и отпуска свободны (включая 31 декабря и 1 января). Параллельной работы нет; занятия Beetroot (январь–апрель 2027) идут внутри этих 40 ч и зачтены в M04/M06/U7; календарь рассчитан до {DEADLINE:%d.%m.%Y}. '
@@ -165,8 +165,8 @@ def main():
     assert core_minutes > 0 and buffer_minutes >= 0, 'Required work exceeds calendar capacity'
     if buffer_minutes:
         cap = copy.deepcopy(estimate['items']['CAP'])
-        cap.update(base=hours(buffer_minutes), title={'ru': f'Запас на задержки и переделки до конца {DEADLINE.year}',
-                                                    'en': f'Buffer for delays and rework through {DEADLINE.year}'})
+        cap.update(base=hours(buffer_minutes), title={'ru': f'Запас на задержки и переделки до {DEADLINE:%d.%m.%Y}',
+                                                    'en': f'Buffer for delays and rework through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}'})
         cap['tasks'] = [{'title': {'ru': 'Запас после завершения программы; это не обязательное задание.',
                                    'en': 'Buffer after programme completion; not a required task.'},
                          'hours': hours(buffer_minutes), 'minutes': buffer_minutes,
@@ -281,8 +281,8 @@ def main():
     estimate['items'].update(sources)
     estimate['items']['CAP'].update(
         base=0, hours=0, tasks=[],
-        title={'ru': f'Запас на задержки и переделки до конца {DEADLINE.year}',
-               'en': f'Buffer for delays and rework through {DEADLINE.year}'})
+        title={'ru': f'Запас на задержки и переделки до {DEADLINE:%d.%m.%Y}',
+               'en': f'Buffer for delays and rework through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}'})
     estimate['order'] = list(sources)
     literature = json.loads((ROOT / 'literature.json').read_text())
     for key in estimate['order']:
@@ -339,17 +339,42 @@ def main():
             continue
         # Refresh all shared navigation and stage date spans, preserving source archives.
         for before, after in {
-            'до конца 2027 года': 'до 30 сентября 2028 года',
-            'к концу 2027 года': 'к 30 сентября 2028 года',
-            'through the end of 2027': 'through 30 September 2028',
-            'до конца 2027': 'до 30.09.2028',
-            'до 2027': 'до 30.09.2028',
-            'before the end of 2027': 'before 30 September 2028',
-            'through 2027': 'through 30 September 2028',
-            'Почему этот план укладывается в 2027': 'Почему этот план укладывается до сентября 2028',
-            'Why this plan fits within 2027': 'Why this plan fits through September 2028',
+            'до конца 2027 года': f'до {DEADLINE:%d.%m.%Y}',
+            'к концу 2027 года': f'к {DEADLINE:%d.%m.%Y}',
+            'through the end of 2027': f'through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
+            'до конца 2027': f'до {DEADLINE:%d.%m.%Y}',
+            'до 2027': f'до {DEADLINE:%d.%m.%Y}',
+            'before the end of 2027': f'before {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
+            'through 2027': f'through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
+            'Почему этот план укладывается в 2027': f'Почему этот план укладывается до {DEADLINE:%B %Y}',
+            'Why this plan fits within 2027': f'Why this plan fits through {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
         }.items():
             text = text.replace(before, after)
+        if path.name in {'growth.html', 'curriculum.html', 'procurement.html', 'library.html', 'method.html', 'projects.html', 'courses.html', 'hexapod-review.html'}:
+            for before, after in {
+                '30.09.2028': DEADLINE.strftime('%d.%m.%Y'),
+                '30 September 2028': f'{DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
+                '30 сентября 2028 года': f'{DEADLINE.day} {RU_MONTHS[DEADLINE.month-1]} {DEADLINE.year} года',
+                '2 591 ч 40 мин': duration_text(core_minutes),
+                '2,591 h 40 min': duration_text(core_minutes, 'en'),
+                '3 072 ч 40 мин': duration_text(core_minutes),
+                '3,072 h 40 min': duration_text(core_minutes, 'en'),
+            }.items():
+                text = text.replace(before, after)
+            text = text.replace('в 2027 году', f'до {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
+            text = text.replace('in 2027', f'through {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
+            text = text.replace('The 2,591 h 40 min exclude', f'The {duration_text(core_minutes, "en")} exclude')
+        if path.name == 'growth.html':
+            finish = date.fromisoformat(by_id['G4']['end'])
+            text = text.replace(
+                f'not required to complete the core programme through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
+                f'not required to complete the core programme by {finish.day} {EN_MONTHS[finish.month-1]} {finish.year}')
+        if path.name == 'procurement.html':
+            text = text.replace('Инструменты и комплектующие трёх проектов', 'Инструменты и комплектующие четырёх устройств')
+            text = text.replace('Tools and components for three projects', 'Tools and components for four devices')
+        if path.name == 'hexapod-review.html':
+            text = text.replace('согласовано с новым календарём до 31 марта 2027 года', f'согласовано с плановым календарём до {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
+            text = text.replace('aligned with the new calendar through 31 March 2028', f'aligned with the core calendar through {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
         if path.name == 'changes.html':
             text = text.replace('Календарь и 2 960 ч сохранены.', f'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — {duration_text(core_minutes)} до {DEADLINE:%d.%m.%Y}.')
             text = text.replace('The calendar and 2,960 h are unchanged.', f'The archived 2,960 h estimate remains for audit; the active calendar is {duration_text(core_minutes, "en")} through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}.')
@@ -392,6 +417,8 @@ def main():
             text = replace_elements(text, lambda t, a: t == 'table', index_table)
         if path.name == 'method.html':
             def method_row(block, attrs):
+                if 'Unallocated capacity' in block or 'Свободная ёмкость' in block:
+                    return '<tr><td>'+bi('Общий резерв CAP','Shared CAP buffer')+f'</td><td>{amount(buffer_minutes)}</td><td>'+bi('Зарезервирован на задержки и переделки; не свободная ёмкость для новых проектов','Reserved for delays and rework; not discretionary capacity for new projects')+'</td></tr>'
                 if 'Separate allowance' in block:
                     return '<tr><td>'+bi('Запас до дедлайна','Buffer through deadline')+'</td><td>'+amount(buffer_minutes)+'</td><td>'+bi('Общий CAP-буфер; блоки R1–R4 делят его по рискам','Shared CAP buffer; blocks R1–R4 draw on it by risk')+'</td></tr>'
                 if 'Total planned' in block or ('Required programme' in block and ('<td>2 720</td>' in block or '<td>2 600</td>' in block)):
@@ -440,9 +467,19 @@ def main():
             text = update_homepage(text, schedule, bi, duration, POLICY)
         if path.name == 'library.html':
             learning = literature['learning_hours_total']
-            text = re.sub(r'<strong>(?:525|645|701)</strong>', f'<strong>{learning}</strong>', text)
-            text = re.sub(r'(?:525|645|701) ч изучения', f'{learning} ч изучения', text)
-            text = re.sub(r'(?:525|645|701) learning hours', f'{learning} learning hours', text)
+            text = text.replace('ПРОВЕРЕНО · 19.09.2026', 'КАТАЛОГ 4.9 · 26.12.2026')
+            text = text.replace('CHECKED · 19 SEPTEMBER 2026', 'CATALOG 4.9 · 26 DECEMBER 2026')
+            audit_note = (
+                '<!-- literature-audit-scope --><div class="note">'
+                + bi('Каталог обновлён до v4.9 (68 записей, 26.12.2026). Отчёт проверки относится к v4.3 (41 запись) и не подтверждает текущий каталог. Версии и доступность источников перепроверять перед началом блока.',
+                     'Catalogue updated to v4.9 (68 entries, 26 December 2026). The linked audit covers v4.3 (41 entries) and does not certify the current catalogue. Recheck source versions and availability before starting a module.')
+                + ' <a href="literature-verification.json">'+bi('Область отчёта','Audit scope')+'</a></div><!-- /literature-audit-scope -->'
+            )
+            text = re.sub(r'<!-- literature-audit-scope -->.*?<!-- /literature-audit-scope -->', '', text, flags=re.S)
+            text = text.replace('</section><div class="facts">', '</section>'+audit_note+'<div class="facts">', 1)
+            text = re.sub(r'<strong>(?:525|645|701|820|868|883|906)</strong>(?=<span lang="ru">часов изучения уже в плане</span>)', f'<strong>{learning}</strong>', text)
+            text = re.sub(r'(?:525|645|701|820|868|883) ч изучения', f'{learning} ч изучения', text)
+            text = re.sub(r'(?:525|645|701|820|868|883) learning hours', f'{learning} learning hours', text)
             for key in estimate['order']:
                 if key not in literature.get('routes', {}):
                     continue
@@ -478,7 +515,7 @@ def main():
             if path.name == 'method.html' and any(s in plain for s in ['Аппаратная часть сокращена лишь', 'hardware scope is reduced by only']):
                 return '<p>'+bi('Новые темы получили не меньше времени изучения, чем до прежнего сокращения. Электроника — 120 ч, CAD — 160 ч, MCU — 120 ч, приводной стенд — 104 ч. Время сокращено в знакомой программной работе, повторной обработке данных и оформлении уже выполненных проверок.', 'New topics retain at least their pre-compression learning time. Electronics: 120 h; CAD: 160 h; MCU: 120 h; actuator rig: 104 h. Savings come from familiar coding, shared analysis and reviewing existing evidence.')+'</p>'
             if 'optional tail PCB' in plain.lower() or 'Опциональная плата хвоста не входит' in plain:
-                return '<p>'+bi(f'Опциональная плата хвоста не входит в 340 ч хвоста и {duration_text(core_minutes)} основной программы. Её 40–60 ч требуют отдельного пересчёта. Свободных часов до конца года нет.', f'The optional tail PCB is outside the tail’s 340 h and the {duration_text(core_minutes,"en")} core. Its 40–60 h require a separate reforecast. No unallocated hours remain before year-end.')+'</p>'
+                return '<p>'+bi(f'Опциональная плата хвоста не входит в 340 ч хвоста и {duration_text(core_minutes)} основной программы. Её 40–60 ч требуют отдельного пересчёта: общий CAP-резерв {duration_text(buffer_minutes)} предназначен для задержек и переделок, а не для необязательных задач.', f'The optional tail PCB is outside the tail’s 340 h and the {duration_text(core_minutes,"en")} core. Its 40–60 h require a separate reforecast: the shared {duration_text(buffer_minutes, "en")} CAP buffer is reserved for delays and rework, not optional scope.')+'</p>'
             if path.name == 'changes.html' and ('Сохранены все часы проектов' in plain or 'All arm425' in plain):
                 return '<p>'+bi('Редакция 4.6: все 127 заданий пересмотрены под опыт учащегося. Новые темы получили 701 ч изучения вместо 525. Реализация — 1 235 ч, проверка — 664 ч. Три физических проекта и критерии приёмки сохранены; повторные отчёты и общая программная инфраструктура учтены один раз.', 'Revision 4.6: all 127 tasks were reviewed for the learner’s experience. Learning increases from 525 to 701 h; implementation is 1,235 h and verification 664 h. All three physical projects and acceptance criteria remain; shared software and repeated evidence reviews are counted once.')+'</p><p><a href="method.html#hour-review">'+bi('Проверка каждого задания →','Review every task →')+'</a></p>'
             if path.name in {'projects.html', 'method.html', 'growth.html', 'curriculum.html'}:
@@ -557,7 +594,7 @@ def main():
                     refs = ', '.join(f'<a href="curriculum.html#{k}">{k}</a>' for k in ids)
                     rows.append('<tr><td>'+bi(ru,en)+f'</td><td>{amount(round(value*60))}</td><td>{refs}</td></tr>')
                 rows += ['<tr><td>'+bi('Обязательная программа','Required programme')+f'</td><td>{amount(core_minutes)}</td><td>{fmt(by_id["G4"]["end"])}</td></tr>',
-                         '<tr><td>'+bi('Свободная ёмкость','Unallocated capacity')+'</td><td>0</td><td>'+bi('Средняя рабочая оценка без отдельного процента на переделки','Nominal effort without a blanket rework percentage')+'</td></tr>',
+                         '<tr><td>'+bi('Общий резерв CAP','Shared CAP buffer')+f'</td><td>{amount(buffer_minutes)}</td><td>'+bi('Зарезервирован на задержки и переделки; не свободная ёмкость для новых проектов','Reserved for delays and rework; not discretionary capacity for new projects')+'</td></tr>',
                          '<tr><td>'+bi('Доступное время','Available capacity')+f'</td><td>{amount(capacity_minutes)}</td><td>'+bi(f'{workday_count} рабочих дней по {duration_text(DAY_MINUTES)}',f'{workday_count} workdays at {duration_text(DAY_MINUTES, "en")}')+'</td></tr>']
                 return '<table><thead><tr><th>'+bi('Часть','Part')+'</th><th>'+bi('Часы','Hours')+'</th><th>'+bi('Этапы','Stages')+'</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
             text = replace_elements(text, lambda t, a: t == 'table', method_summary)
@@ -638,13 +675,21 @@ def main():
                 parts.append('<details id="guide-CAP"><summary>'+bi('Запас на задержки и переделки','Buffer for delays and rework')+'</summary><div><p>'+BUFFER+'</p></div></details>')
             else:
                 guide = guides.get(stage) or ('<details id="guide-'+stage+'"><summary>'+stage+' · '+bi(by_id[stage]['title'])+'</summary><div><p>'+bi(by_id[stage].get('rationale', {'ru': '', 'en': ''}))+'</p><div class="reading-route" data-reading-stage="'+stage+'"></div></div></details>')
+                date_note = '<p class="small">'+bi(
+                    f'Весь этап: {dates(by_id[stage])}; {amount(by_id[stage]["minutes"])} ч, уже распределены в календаре.',
+                    f'Complete stage: {dates(by_id[stage])}; {amount(by_id[stage]["minutes"])} h, already allocated in the calendar.')+'</p>'
+                guide, replaced = re.subn(
+                    r'<p class="small">(?:(?!</p>).)*(?:Весь этап:|Complete stage:).*?</p>',
+                    date_note, guide, count=1, flags=re.S)
+                if not replaced:
+                    guide = re.sub(r'</summary>', '</summary>'+date_note, guide, count=1)
                 parts.append(update_reading_block(guide, stage, by_id, literature, '../'))
         parts.append('<div class="panel"><h3>'+bi('Закрытие месяца','Month-end check')+'</h3><p>'+bi('Записать фактические часы, результаты и PASS/HOLD. Если работа задерживается, пересчитать прогноз; непройденные проверки не засчитывать.', 'Record actual hours, outcomes and PASS/HOLD. If work is delayed, reforecast completion; do not mark unmet gates as passed.')+'</p></div><div class="month-nav">')
         for neighbor in [month_index-1,month_index+1]:
             if 0 <= neighbor < len(months):
                 target = months[neighbor]['page'][7:]
                 parts.append(f'<a href="{target}">{label(target[:7])}</a>')
-        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 26.12.2026 · 40 ч/неделю, без отпусков.',f'Calendar {VERSION} · 26 December 2026 · 40 h/week, no vacation.')+'</footer></main></div></body></html>')
+        parts.append('</div><footer>'+bi(f'Календарь {VERSION} · 27.12.2026 · 40 ч/неделю, без отпусков.',f'Calendar {VERSION} · 27 December 2026 · 40 h/week, no vacation.')+'</footer></main></div></body></html>')
         pages[ROOT/month['page']] = '\n'.join(parts)
     # Remove obsolete months before the active programme; keep later URLs usable.
     active_month_paths = {ROOT / month['page'] for month in months}
@@ -658,7 +703,7 @@ def main():
     for path, text in pages.items():
         path.write_text(text)
     procurement['baseline_hours_unchanged'] = hours(core_minutes)
-    procurement['calendar_updated_on'] = '2026-11-11'
+    procurement['calendar_updated_on'] = '2026-12-27'
     write_json('procurement.json', procurement)
     print(f'Rendered {len(months)} months, {len(items)} stages; {by_id["G4"]["end"]} + {buffer_minutes} buffer minutes.')
 

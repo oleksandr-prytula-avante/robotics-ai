@@ -672,8 +672,8 @@
       "courses": [],
       "status": "no_purchase",
       "note": {
-        "ru": "Это резерв/свободная ёмкость, не учебная тема. Выбирать курс только под выявленный пробел; заранее резерв не заполнять.",
-        "en": "This is contingency/free capacity, not a teaching topic. Select a course only for an identified gap; leave the reserve unallocated."
+        "ru": "Риск R1 покрывается общим CAP-резервом на задержки и переделки; это не отдельный учебный трек и не свободные часы для elective. Любую дополнительную работу добавлять только с пересчётом.",
+        "en": "R1 risk draws on the shared CAP contingency for delays and rework; it is not a separate teaching track or elective capacity. Add extra work only with a reforecast."
       },
       "title": {
         "ru": "Резерв: новая инженерная база и первая нога",
@@ -1016,8 +1016,8 @@
       "courses": [],
       "status": "no_purchase",
       "note": {
-        "ru": "Это резерв/свободная ёмкость, не учебная тема. Выбирать курс только под выявленный пробел; заранее резерв не заполнять.",
-        "en": "This is contingency/free capacity, not a teaching topic. Select a course only for an identified gap; leave the reserve unallocated."
+        "ru": "Это направление риска в общем CAP-резерве на задержки и переделки, не учебная тема и не свободные часы для elective. Не заполнять резерв заранее; дополнительную работу добавлять только с пересчётом.",
+        "en": "This risk draws on the shared CAP contingency for delays and rework, not elective capacity or a teaching topic. Do not pre-allocate the buffer; add extra work only with a reforecast."
       },
       "title": {
         "ru": "Резерв: хвост и итоговые исправления",
@@ -1028,7 +1028,7 @@
       "courses": [],
       "status": "no_purchase",
       "note": {
-        "ru": "Отдельный курс не нужен: собрать воспроизводимый release, протоколы и доказательства по трём проектам. Покупка общего курса не заменяет приёмку.",
+        "ru": "Отдельный курс не нужен: собрать воспроизводимый release, протоколы и доказательства по четырём устройствам. Покупка общего курса не заменяет приёмку.",
         "en": "No separate course needed: assemble a reproducible release, protocols and evidence for all four devices. A general course does not replace acceptance."
       },
       "title": {
@@ -1044,20 +1044,20 @@
         "en": "Do not buy a new course. Apply the section PASS/HOLD criteria; revisit the relevant module course for specific gaps."
       },
       "title": {
-        "ru": "Три проекта: итоговая приёмка",
-        "en": "Three projects: final acceptance"
+        "ru": "Четыре устройства: итоговая приёмка",
+        "en": "Four devices: final acceptance"
       }
     },
     "CAP": {
       "courses": [],
       "status": "no_purchase",
       "note": {
-        "ru": "Это резерв/свободная ёмкость, не учебная тема. Выбирать курс только под выявленный пробел; заранее резерв не заполнять.",
-        "en": "This is contingency/free capacity, not a teaching topic. Select a course only for an identified gap; leave the reserve unallocated."
+        "ru": "Общий CAP-резерв на задержки и переделки, не учебная тема и не свободные часы для elective. Не заполнять его заранее; дополнительную работу добавлять только с пересчётом.",
+        "en": "The shared CAP contingency for delays and rework, not a teaching topic or elective capacity. Do not pre-allocate it; add extra work only with a reforecast."
       },
       "title": {
-        "ru": "Запас на задержки и переделки до конца 2028",
-        "en": "Buffer for delays and rework through 2028"
+        "ru": "Запас на задержки и переделки до 31.10.2028",
+        "en": "Buffer for delays and rework through 31 October 2028"
       }
     }
   },

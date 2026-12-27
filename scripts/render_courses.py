@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / 'courses.json').read_text())
 COURSES = {c['id']: c for c in DATA['courses']}
+LEARNING_HOURS = json.loads((ROOT / 'literature.json').read_text())['learning_hours_total']
 
 def esc(value):
     return html.escape(str(value), quote=True)
@@ -46,7 +47,7 @@ for cid in DATA['starter']:
     c = COURSES[cid]
     parts.append(f'<li>{link(cid, True)} · ${c["price_usd_snapshot"]:.2f}</li>')
 starter_total = sum(round(COURSES[cid]['price_usd_snapshot'] * 100) for cid in DATA['starter']) / 100
-parts.append('</ol><p>'+bi(f'Эти три курса стоили ${starter_total:.2f} на момент проверки. C++ брать, если диагностика M01 выявила пробелы; ROS и математику проходить параллельно с заданиями. Следующая очередь: электроника → один CAD → ESP-IDF.', f'These three courses totalled ${starter_total:.2f} at verification. Buy C++ if the M01 diagnostic finds gaps; study ROS and mathematics alongside the tasks. Next: electronics → one CAD tool → ESP-IDF.')+'</p><p>'+bi('Видео заменяет часть изучения внутри секции. Полную длительность всех курсов нельзя добавлять к плану как обязательную: часы практики и проверки сохраняются, дополнительное обучение требует пересчёта.', 'Video replaces part of a section’s study time. Full course durations are not mandatory additions to the plan: retain build and verification time, and reforecast any extra study.')+'</p></section>')
+parts.append('</ol><p>'+bi(f'Эти три курса стоили ${starter_total:.2f} на момент проверки. C++ брать, если диагностика M01 выявила пробелы; ROS и математику проходить параллельно с заданиями. Следующая очередь: электроника → один CAD → ESP-IDF.', f'These three courses totalled ${starter_total:.2f} at verification. Buy C++ if the M01 diagnostic finds gaps; study ROS and mathematics alongside the tasks. Next: electronics → one CAD tool → ESP-IDF.')+'</p><p>'+bi(f'{LEARNING_HOURS} ч — общий объём изучения программы. Рекомендованные фрагменты видео не привязаны к длительности уроков и помесячным заданиям, поэтому календарь не гарантирует покрытие каждого видео. Если смотреть курс, учитывать фактическое время внутри учебных часов и записывать его; полная длительность курса не добавляется автоматически. Дополнительное обучение сверх этих часов требует пересчёта.', f'The programme allocates {LEARNING_HOURS} h to learning in total. Recommended video sections are not mapped to lesson durations or monthly tasks, so the calendar does not guarantee coverage of every video. If watched, count and log actual viewing within learning time; full course durations are not automatically added. Extra study beyond these hours requires a reforecast.')+'</p></section>')
 public_recheck = DATA.get('public_pages_rechecked_on')
 if public_recheck:
     date_ru = '.'.join(reversed(public_recheck.split('-')))

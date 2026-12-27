@@ -1048,8 +1048,8 @@
       "url": "https://www.voron.ua/uk/catalog/050276--plastik-filament-petg-175mm-tsvet-chernyy-1-kg-flament-kolr-chorniy-3dun",
       "seller": "Ворон / Voron",
       "quantity_text": {
-        "ru": "1 катушка 1 кг сначала; остаток по массе из слайсера и фактическому браку, общий для трёх проектов.",
-        "en": "One 1 kg spool first; remainder follows slicer mass and measured failed prints, shared by all three projects."
+        "ru": "1 катушка 1 кг сначала; остаток по массе из слайсера и фактическому браку, общий для четырёх устройств.",
+        "en": "One 1 kg spool first; remainder follows slicer mass and measured failed prints, shared by all four devices."
       },
       "status_label": {
         "ru": "На карточке чёрного PETG указано наличие.",
@@ -9310,5 +9310,5 @@
     "procurement-link-verification.json",
     "procurement-verification.json"
   ],
-  "calendar_updated_on": "2026-11-11"
+  "calendar_updated_on": "2026-12-27"
 }

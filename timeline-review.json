@@ -1,6 +1,6 @@
 {
   "status": "verified_active_calendar",
-  "reviewed_on": "2026-11-18",
+  "reviewed_on": "2026-12-27",
   "source": "estimate.json",
   "verified_calendar": "schedule.json",
   "source_version": "4.9",
@@ -71,7 +71,7 @@
     "2 January is orientation only; study starts Monday 4 January. Mon-Sat at 6 h 40 min = 40 h/week in work weeks; Sundays and vacations (summer 2027, winter 2027/28, including 31 Dec and 1 Jan) are off, other public holidays remain working days in this calendar. Beetroot sessions (Jan-Apr 2027) sit inside these 40 h: their topics are credited in M04/M06/U7, the remainder draws on the CAP buffer. Calendar runs through 31 October 2028 (deadline provides buffer beyond core finish).",
     "All 167 tasks have individual nominal estimates for the stated experience. New learning is not proportionally compressed; shared implementation and evidence reviews are reused.",
     "Routine debugging is included in implementation; no blanket allowance for unpredictable rework is added.",
-    "Selected reading and course study are already included in learning hours.",
+    "Reading has task-linked learning allocations. Selected Udemy course lessons have not been mapped to lesson-level durations or monthly tasks; use them within learning allocations and track actual time, but coverage of every recommendation is not guaranteed.",
     "Dates assume materials are ready and acceptance gates pass; delivery and unattended printing are elapsed time, not active work.",
     "Retain all 906 learning hours and physical trials; the 40-hour week contains the full nominal workload. No vacation or parallel work is assumed."
   ],
