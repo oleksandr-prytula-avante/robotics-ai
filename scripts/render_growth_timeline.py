@@ -98,7 +98,7 @@ def build_model(development, config, core):
                  excluded_dates=config['excluded_dates'], groups=config['groups'],
                  scenarios={})
     for scenario, index in [('low', 0), ('high', 1)]:
-        tracks = [dict(id=key, title=source[key]['title'],
+        tracks = [dict(id=key, code=source[key]['code'], title=source[key]['title'],
                        hours_range=list(hours_range(source[key])),
                        dependencies=[d for d in source[key].get('prerequisites', []) if d in source],
                        minutes=int(hours_range(source[key])[index] * 60)) for key in order]
@@ -161,11 +161,11 @@ def render(model):
                 start_day, end_day = (date.fromisoformat(track[field]) for field in ('start','end'))
                 begin = (start_day-origin).days + parts[0]['day_offset_minutes']/model['daily_minutes']
                 end = (end_day-origin).days + (parts[-1]['day_offset_minutes']+parts[-1]['minutes'])/model['daily_minutes']
-                visible = 'ACT' if key == 'D_IL' else key.replace('G-', '').replace('D_', '').replace('D-H', '')
+                visible = track['code']
                 if len(visible)>9 or (end-begin)/days*100<4:
                     visible = ''
                 for lang in ('ru','en'):
-                    title=f'{key} · {track["title"][lang]} · {fmt(track["start"])} — {fmt(track["end"])}'
+                    title=f'{track["code"]} · {track["title"][lang]} · {fmt(track["start"])} — {fmt(track["end"])}'
                     out.append(f'<a lang="{lang}" class="roadmap-bar" href="#{key}" style="left:{begin/days*100:.5f}%;width:{(end-begin)/days*100:.5f}%" data-growth-track="{key}" title="{html.escape(title)}" aria-label="{html.escape(title)}">{visible}</a>')
             out.append('</div></div>')
         out += ['</div></div><p class="roadmap-caption">'+bi('Одинаковая шкала для обеих оценок. Нажмите на полосу или название в таблице, чтобы открыть задания. На узком экране график прокручивается по горизонтали.', 'Both estimates use the same scale. Select a bar or table title to open the tasks. The chart scrolls horizontally on narrow screens.')+'</p>',
@@ -174,8 +174,8 @@ def render(model):
             out.append('<tr class="growth-group"><th colspan="3">'+bi(group['title'])+'</th></tr>')
             for key in group['tracks']:
                 track=tracks[key]
-                deps = ('<small>'+bi('После: ', 'After: ')+', '.join(f'<a href="#{d}">{d}</a>' for d in track['dependencies'])+'</small>') if track['dependencies'] else ''
-                out.append(f'<tr data-growth-stage="{key}"><td><a href="#{key}"><span class="growth-code">{key}</span>'+bi(track['title'])+'</a>'+deps+'</td><td class="num">'+str(track['minutes']//60)+'</td><td class="growth-dates">'+fmt(track['start'])+'<br>'+fmt(track['end'])+'</td></tr>')
+                deps = ('<small>'+bi('После: ', 'After: ')+', '.join(f'<a href="#{d}">{tracks[d]["code"]}</a>' for d in track['dependencies'])+'</small>') if track['dependencies'] else ''
+                out.append(f'<tr data-growth-stage="{key}"><td><a href="#{key}"><span class="growth-code">{track["code"]}</span>'+bi(track['title'])+'</a>'+deps+'</td><td class="num">'+str(track['minutes']//60)+'</td><td class="growth-dates">'+fmt(track['start'])+'<br>'+fmt(track['end'])+'</td></tr>')
         out.append('</tbody></table></div></div>')
     out += ['</div></fieldset><div class="note"><p>'+bi('Условия: Пн–Сб по 6 ч 40 мин; воскресенье свободно. Работа идёт последовательно, без двойного учёта часов. Направления могут делить один день. QP предшествует MPC, SLAM — навигации. Календарные даты рассчитаны от номинального завершения ядра. Сдвиньте старт после фактической приёмки G4 и пересчитайте сроки по доступной нагрузке.', 'Assumptions: Mon–Sat, 6 h 40 min/day; Sundays off. Work is sequential, with no double-counted hours. Tracks may share one day. QP precedes MPC; SLAM precedes navigation. Calendar dates use the nominal core finish. Start after actual G4 acceptance and recalculate dates at the available workload.')+'</p><p>'+bi('Это прогноз активной работы по одному ограниченному примеру на направление. Нижняя и верхняя оценки не являются вероятностями. Праздники, отпуск, доставка, ожидание вычислений и физическое продолжение ACT отдельно не заложены; при выборе реального проекта нужен пересчёт.', 'This forecasts active work on one bounded example per track. Lower and upper estimates are not probabilities. Holidays, vacation, delivery, compute waits and the ACT physical extension are not separately allocated; reforecast for the chosen real project.')+'</p></div></section><!-- /growth-timeline -->']
     return '\n'.join(out)

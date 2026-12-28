@@ -96,14 +96,11 @@ class ContentTests(unittest.TestCase):
     def test_project_overviews_use_current_stage_effort(self):
         items = read_json('estimate.json')['items']
         projects = (ROOT / 'projects.html').read_text()
-        review = (ROOT / 'hexapod-review.html').read_text()
         stages = ('L1', 'M19', 'M22', 'M23')
         total = sum(items[stage]['hours'] for stage in stages)
         quantity = ' + '.join(f"{stage} {items[stage]['hours']}" for stage in stages)
         for unit in ('ч', 'h'):
             self.assertIn(f'{quantity} = {total} {unit}', projects)
-            for stage in stages:
-                self.assertIn(f"{stage}: {items[stage]['hours']} {unit}", review)
             vision, learning = (items[stage]['hours'] for stage in ('M14', 'M18'))
             self.assertIn(f'M14 {vision} {unit} + M18 {learning} {unit} = {vision + learning} {unit}', projects)
 

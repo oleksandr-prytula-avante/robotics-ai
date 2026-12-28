@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = json.loads((ROOT / 'courses.json').read_text())
 COURSES = {c['id']: c for c in DATA['courses']}
+DEVELOPMENT_CODES = {track['id']: track['code']
+                     for track in json.loads((ROOT / 'development-map.json').read_text())['tracks']}
 LEARNING_HOURS = json.loads((ROOT / 'literature.json').read_text())['learning_hours_total']
 
 def esc(value):
@@ -28,11 +30,12 @@ STATUS = {
     'no_purchase': ('Без новой покупки', 'No new purchase'),
 }
 
-def route_table(routes, group, back):
+def route_table(routes, group, back, display_codes=None):
     rows = []
     for rid, route in routes.items():
         refs = '<br>'.join(link(c, True) for c in route['courses']) or bi('Новая покупка не нужна', 'No new purchase')
-        return_link = f'<a href="{back}#{rid}">{esc(rid)}</a>' if group != 'legacy' else esc(rid)
+        code = (display_codes or {}).get(rid, rid)
+        return_link = f'<a href="{back}#{rid}">{esc(code)}</a>' if group != 'legacy' else esc(rid)
         rows.append(f'<tr id="route-{rid}"><td><b>{return_link}</b><br>{bi(route["title"])}</td><td>{refs}</td><td><span class="tag">{bi(*STATUS[route["status"]])}</span><p>{bi(route["note"])}</p></td></tr>')
     return '<div class="table-wrap"><table><thead><tr><th>'+bi('Секция', 'Section')+'</th><th>'+bi('Курс → карточка и покупка', 'Course → details and purchase')+'</th><th>'+bi('Как использовать', 'How to use')+'</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
 
@@ -83,7 +86,7 @@ for c in DATA['courses']:
         parts.append('<p>'+bi('Секции: ', 'Sections: ')+', '.join(f'<a href="#route-{rid}">{rid}</a>' for rid in uses)+'</p>')
     parts.append(f'<a class="button secondary" href="{esc(c["url"])}">'+bi('Открыть курс на Udemy', 'Open course on Udemy')+'</a><p class="small">'+bi(f'Отдельная покупка доступна при проверке · ${c["price_usd_snapshot"]:.2f} · 15.10.2026', f'Individual purchase available when checked · ${c["price_usd_snapshot"]:.2f} · 15 Oct 2026')+'</p></article>')
 parts.append('</section><section id="legacy"><h2>'+bi('Исходные M01–M24: перенесённые и отложенные темы', 'Original M01–M24: moved and deferred topics')+'</h2><p>'+bi('Остальные M-модули представлены в основной таблице. Здесь пять исходных модулей, которые перенесены или вынесены из ядра программы.', 'The other M modules appear in the core table. These five original modules were moved or deferred outside the core.')+'</p>'+route_table(DATA['legacy_routes'],'legacy','full-syllabus.html')+'</section>')
-parts.append('<section id="growth"><h2>'+bi('Направления развития', 'Development tracks')+'</h2><p>'+bi('Не входят в обязательные покупки и часы основной программы. Пустая строка курсов означает, что надёжное прямое соответствие не выбрано.', 'Outside mandatory purchases and core programme hours. An empty course selection means no reliable direct match was selected.')+'</p>'+route_table(DATA['growth_routes'],'growth','growth.html')+'</section>')
+parts.append('<section id="growth"><h2>'+bi('Направления развития', 'Development tracks')+'</h2><p>'+bi('Не входят в обязательные покупки и часы основной программы. Пустая строка курсов означает, что надёжное прямое соответствие не выбрано.', 'Outside mandatory purchases and core programme hours. An empty course selection means no reliable direct match was selected.')+'</p>'+route_table(DATA['growth_routes'],'growth','growth.html',DEVELOPMENT_CODES)+'</section>')
 parts.append('<footer>'+bi('Проверка: 15.10.2026 · Маршруты дополнены 11.11.2026 для программы 4.8.', 'Verified: 15 October 2026 · Routes updated 11 November 2026 for programme 4.8.')+' <a href="courses.json">'+bi('Данные подборки', 'Selection data')+'</a></footer></main></div></body></html>')
 (ROOT / 'courses.html').write_text('\n'.join(parts)+'\n')
 
@@ -102,10 +105,19 @@ for path in list(ROOT.glob('*.html')) + list((ROOT / 'months').glob('*.html')):
 for filename, key in [('curriculum.html','core_routes'),('growth.html','growth_routes')]:
     path = ROOT / filename
     text = re.sub(r'<!-- udemy-route:.*?<!-- /udemy-route -->','',path.read_text(), flags=re.S)
+    if filename == 'growth.html':
+        text = re.sub(r'<!-- development-code:.*?<!-- /development-code -->', '', text, flags=re.S)
     for rid, route in DATA[key].items():
         refs = ' · '.join(link(cid) for cid in route['courses']) or bi('Новая покупка не нужна.', 'No new purchase needed.')
         block = f'<!-- udemy-route:{rid} --><div class="note course-route"><b>Udemy</b><p>{refs}</p><p>{bi(route["note"])}</p><a href="courses.html#route-{rid}">'+bi('Что смотреть, цены и ограничения →', 'What to watch, prices and limitations →')+'</a></div><!-- /udemy-route -->'
         if filename == 'growth.html':
+            code = DEVELOPMENT_CODES[rid]
+            summary_pattern = rf'(<details\b[^>]*\bid="{re.escape(rid)}"[^>]*>\s*<summary>)'
+            code_block = f'<!-- development-code:{rid} --><span class="growth-code">{esc(code)}</span><!-- /development-code -->'
+            text, summary_count = re.subn(summary_pattern, lambda match: match[1] + code_block,
+                                          text, count=1, flags=re.S)
+            if summary_count != 1:
+                raise ValueError(f'Missing development summary growth.html:{rid}')
             pattern = rf'(<details\b[^>]*\bid="{re.escape(rid)}"[^>]*>.*?</summary><div>)'
         else:
             pattern = rf'(<section\b[^>]*\bid="{re.escape(rid)}"[^>]*>.*?</h2>)'

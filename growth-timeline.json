@@ -94,6 +94,7 @@
       "tracks": [
         {
           "id": "G-ROS-PERFORMANCE",
+          "code": "D14",
           "title": {
             "ru": "Промежуточное ПО ROS и производительность",
             "en": "ROS middleware and performance"
@@ -109,6 +110,7 @@
         },
         {
           "id": "G-SIM-FIDELITY",
+          "code": "D15",
           "title": {
             "ru": "Углублённая модель цифрового двойника",
             "en": "Deeper digital-twin validation"
@@ -124,6 +126,7 @@
         },
         {
           "id": "D_IL",
+          "code": "D11",
           "title": {
             "ru": "Обучение по демонстрациям: BC, DAgger и ACT; система ALOHA",
             "en": "Imitation learning: BC, DAgger and ACT; the ALOHA system"
@@ -139,6 +142,7 @@
         },
         {
           "id": "G-ADV-VISION",
+          "code": "D16",
           "title": {
             "ru": "3D-зрение и обучаемое восприятие",
             "en": "3D vision and learned perception"
@@ -154,6 +158,7 @@
         },
         {
           "id": "G-CONTACT-ML",
+          "code": "D17",
           "title": {
             "ru": "ML для контакта и состояния гексапода",
             "en": "ML for hexapod contact and state"
@@ -169,6 +174,7 @@
         },
         {
           "id": "D_RL",
+          "code": "D12",
           "title": {
             "ru": "Ограниченный PPO и проверка переноса",
             "en": "Bounded PPO and transfer evaluation"
@@ -184,6 +190,7 @@
         },
         {
           "id": "D_NUM",
+          "code": "D3",
           "title": {
             "ru": "Численные методы и дополнительные математические упражнения",
             "en": "Numerical methods and additional mathematics"
@@ -199,6 +206,7 @@
         },
         {
           "id": "D_STATS",
+          "code": "D4",
           "title": {
             "ru": "Расширенная статистика и идентификация",
             "en": "Advanced statistics and identification"
@@ -214,6 +222,7 @@
         },
         {
           "id": "D_KIN",
+          "code": "D5",
           "title": {
             "ru": "Углублённая кинематика и альтернативные представления",
             "en": "Deeper kinematics and alternative representations"
@@ -229,6 +238,7 @@
         },
         {
           "id": "D_DYN",
+          "code": "D6",
           "title": {
             "ru": "Собственный вывод многозвенной динамики",
             "en": "Deriving multibody dynamics"
@@ -244,6 +254,7 @@
         },
         {
           "id": "D-H04-SPECTRUM",
+          "code": "D22",
           "title": {
             "ru": "Расширенный спектральный анализ сигналов",
             "en": "Extended signal spectrum analysis"
@@ -259,6 +270,7 @@
         },
         {
           "id": "D-H07-IDENTIFICATION",
+          "code": "D24",
           "title": {
             "ru": "Параметрическая идентификация привода",
             "en": "Parametric actuator identification"
@@ -274,6 +286,7 @@
         },
         {
           "id": "D_FREQ",
+          "code": "D7",
           "title": {
             "ru": "Частотное управление и расширенная настройка",
             "en": "Frequency-domain control and advanced tuning"
@@ -289,6 +302,7 @@
         },
         {
           "id": "D_STATE",
+          "code": "D8",
           "title": {
             "ru": "KF/EKF, LQR и контактное оценивание",
             "en": "KF/EKF, LQR and contact-aided estimation"
@@ -304,6 +318,7 @@
         },
         {
           "id": "D_FORCE",
+          "code": "D9",
           "title": {
             "ru": "Распределение сил через QP",
             "en": "QP contact-force allocation"
@@ -319,6 +334,7 @@
         },
         {
           "id": "D_MPC",
+          "code": "D10",
           "title": {
             "ru": "MPC и постановка задач управления всем телом",
             "en": "MPC and whole-body formulations"
@@ -336,6 +352,7 @@
         },
         {
           "id": "G-SLAM",
+          "code": "D18",
           "title": {
             "ru": "Локализация и SLAM",
             "en": "Localization and SLAM"
@@ -351,6 +368,7 @@
         },
         {
           "id": "G-NAVIGATION",
+          "code": "D19",
           "title": {
             "ru": "Автономная навигация и сравнение планировщиков",
             "en": "Autonomous navigation and planner comparisons"
@@ -368,6 +386,7 @@
         },
         {
           "id": "G-MULTILANGUAGE",
+          "code": "D13",
           "title": {
             "ru": "Rust и сравнение реализаций",
             "en": "Rust and implementation comparisons"
@@ -383,6 +402,7 @@
         },
         {
           "id": "D-H05-FEA",
+          "code": "D23",
           "title": {
             "ru": "FEA и сходимость по трём сеткам",
             "en": "FEA and three-mesh convergence"
@@ -398,6 +418,7 @@
         },
         {
           "id": "G-SECURITY-HRI",
+          "code": "D20",
           "title": {
             "ru": "Защита, HRI и промышленная интеграция",
             "en": "Security, HRI and industrial integration"
@@ -413,6 +434,7 @@
         },
         {
           "id": "G-ENGINEERING-EVIDENCE",
+          "code": "D21",
           "title": {
             "ru": "Расширенная верификация и инженерная коммуникация",
             "en": "Extended verification and engineering communication"
@@ -1265,6 +1287,7 @@
       "tracks": [
         {
           "id": "G-ROS-PERFORMANCE",
+          "code": "D14",
           "title": {
             "ru": "Промежуточное ПО ROS и производительность",
             "en": "ROS middleware and performance"
@@ -1280,6 +1303,7 @@
         },
         {
           "id": "G-SIM-FIDELITY",
+          "code": "D15",
           "title": {
             "ru": "Углублённая модель цифрового двойника",
             "en": "Deeper digital-twin validation"
@@ -1295,6 +1319,7 @@
         },
         {
           "id": "D_IL",
+          "code": "D11",
           "title": {
             "ru": "Обучение по демонстрациям: BC, DAgger и ACT; система ALOHA",
             "en": "Imitation learning: BC, DAgger and ACT; the ALOHA system"
@@ -1310,6 +1335,7 @@
         },
         {
           "id": "G-ADV-VISION",
+          "code": "D16",
           "title": {
             "ru": "3D-зрение и обучаемое восприятие",
             "en": "3D vision and learned perception"
@@ -1325,6 +1351,7 @@
         },
         {
           "id": "G-CONTACT-ML",
+          "code": "D17",
           "title": {
             "ru": "ML для контакта и состояния гексапода",
             "en": "ML for hexapod contact and state"
@@ -1340,6 +1367,7 @@
         },
         {
           "id": "D_RL",
+          "code": "D12",
           "title": {
             "ru": "Ограниченный PPO и проверка переноса",
             "en": "Bounded PPO and transfer evaluation"
@@ -1355,6 +1383,7 @@
         },
         {
           "id": "D_NUM",
+          "code": "D3",
           "title": {
             "ru": "Численные методы и дополнительные математические упражнения",
             "en": "Numerical methods and additional mathematics"
@@ -1370,6 +1399,7 @@
         },
         {
           "id": "D_STATS",
+          "code": "D4",
           "title": {
             "ru": "Расширенная статистика и идентификация",
             "en": "Advanced statistics and identification"
@@ -1385,6 +1415,7 @@
         },
         {
           "id": "D_KIN",
+          "code": "D5",
           "title": {
             "ru": "Углублённая кинематика и альтернативные представления",
             "en": "Deeper kinematics and alternative representations"
@@ -1400,6 +1431,7 @@
         },
         {
           "id": "D_DYN",
+          "code": "D6",
           "title": {
             "ru": "Собственный вывод многозвенной динамики",
             "en": "Deriving multibody dynamics"
@@ -1415,6 +1447,7 @@
         },
         {
           "id": "D-H04-SPECTRUM",
+          "code": "D22",
           "title": {
             "ru": "Расширенный спектральный анализ сигналов",
             "en": "Extended signal spectrum analysis"
@@ -1430,6 +1463,7 @@
         },
         {
           "id": "D-H07-IDENTIFICATION",
+          "code": "D24",
           "title": {
             "ru": "Параметрическая идентификация привода",
             "en": "Parametric actuator identification"
@@ -1445,6 +1479,7 @@
         },
         {
           "id": "D_FREQ",
+          "code": "D7",
           "title": {
             "ru": "Частотное управление и расширенная настройка",
             "en": "Frequency-domain control and advanced tuning"
@@ -1460,6 +1495,7 @@
         },
         {
           "id": "D_STATE",
+          "code": "D8",
           "title": {
             "ru": "KF/EKF, LQR и контактное оценивание",
             "en": "KF/EKF, LQR and contact-aided estimation"
@@ -1475,6 +1511,7 @@
         },
         {
           "id": "D_FORCE",
+          "code": "D9",
           "title": {
             "ru": "Распределение сил через QP",
             "en": "QP contact-force allocation"
@@ -1490,6 +1527,7 @@
         },
         {
           "id": "D_MPC",
+          "code": "D10",
           "title": {
             "ru": "MPC и постановка задач управления всем телом",
             "en": "MPC and whole-body formulations"
@@ -1507,6 +1545,7 @@
         },
         {
           "id": "G-SLAM",
+          "code": "D18",
           "title": {
             "ru": "Локализация и SLAM",
             "en": "Localization and SLAM"
@@ -1522,6 +1561,7 @@
         },
         {
           "id": "G-NAVIGATION",
+          "code": "D19",
           "title": {
             "ru": "Автономная навигация и сравнение планировщиков",
             "en": "Autonomous navigation and planner comparisons"
@@ -1539,6 +1579,7 @@
         },
         {
           "id": "G-MULTILANGUAGE",
+          "code": "D13",
           "title": {
             "ru": "Rust и сравнение реализаций",
             "en": "Rust and implementation comparisons"
@@ -1554,6 +1595,7 @@
         },
         {
           "id": "D-H05-FEA",
+          "code": "D23",
           "title": {
             "ru": "FEA и сходимость по трём сеткам",
             "en": "FEA and three-mesh convergence"
@@ -1569,6 +1611,7 @@
         },
         {
           "id": "G-SECURITY-HRI",
+          "code": "D20",
           "title": {
             "ru": "Защита, HRI и промышленная интеграция",
             "en": "Security, HRI and industrial integration"
@@ -1584,6 +1627,7 @@
         },
         {
           "id": "G-ENGINEERING-EVIDENCE",
+          "code": "D21",
           "title": {
             "ru": "Расширенная верификация и инженерная коммуникация",
             "en": "Extended verification and engineering communication"

@@ -386,7 +386,7 @@ def main():
             'Why this plan fits within 2027': f'Why this plan fits through {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
         }.items():
             text = text.replace(before, after)
-        if path.name in {'growth.html', 'curriculum.html', 'procurement.html', 'library.html', 'method.html', 'projects.html', 'courses.html', 'hexapod-review.html'}:
+        if path.name in {'growth.html', 'curriculum.html', 'procurement.html', 'library.html', 'method.html', 'projects.html', 'courses.html'}:
             for before, after in {
                 '30.09.2028': DEADLINE.strftime('%d.%m.%Y'),
                 '30 September 2028': f'{DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}',
@@ -408,12 +408,6 @@ def main():
         if path.name == 'procurement.html':
             text = text.replace('Инструменты и комплектующие трёх проектов', 'Инструменты и комплектующие четырёх устройств')
             text = text.replace('Tools and components for three projects', 'Tools and components for four devices')
-        if path.name == 'hexapod-review.html':
-            text = text.replace('согласовано с новым календарём до 31 марта 2027 года', f'согласовано с плановым календарём до {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
-            text = text.replace('aligned with the new calendar through 31 March 2028', f'aligned with the core calendar through {by_id["G4"]["end"][8:10]}.{by_id["G4"]["end"][5:7]}.{by_id["G4"]["end"][:4]}')
-        if path.name == 'changes.html':
-            text = text.replace('Календарь и 2 960 ч сохранены.', f'Архивная оценка 2 960 ч сохранена для аудита; действующий календарь — {duration_text(core_minutes)} до {DEADLINE:%d.%m.%Y}.')
-            text = text.replace('The calendar and 2,960 h are unchanged.', f'The archived 2,960 h estimate remains for audit; the active calendar is {duration_text(core_minutes, "en")} through {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}.')
         if path.name == 'curriculum.html':
             def curriculum_section(block, attrs):
                 key = attrs.get('id')
@@ -481,7 +475,7 @@ def main():
         # A few pre-existing notices are divs rather than paragraphs.
         text = replace_elements(text, lambda t, a: t == 'div' and a.get('class') == 'note',
                                 lambda b, a: '<div class="note">'+POLICY+'</div>' if re.search(r'85 ч|300 ч|3 045|2 января 2027 — ознакомление|2 January 2027:', b) else b)
-        if path.name in {'index.html','method.html','changes.html'}:
+        if path.name in {'index.html','method.html'}:
             text = re.sub(r'<!-- timeline-summary -->.*?<!-- /timeline-summary -->', '', text, flags=re.S)
             text = text.replace('<main class="main">', '<main class="main"><!-- timeline-summary --><section class="note" id="timeline-summary"><p><strong>'+SUMMARY+'</strong></p><p>'+BUFFER+'</p><p>'+POLICY+'</p></section><!-- /timeline-summary -->', 1)
         text = re.sub(r'(Основная программа · |Core programme · |Редакция |Revision )4\.[34567]', lambda m:m[1]+VERSION, text)
@@ -494,9 +488,6 @@ def main():
         text = text.replace('The 300 h allowance is not an extra book list.', f'The {duration_text(buffer_minutes, "en")} buffer is not an extra book list.')
         if path.name == 'growth.html':
             text = text.replace('2 960', '2 720').replace('2,960', '2,720')
-        if path.name == 'changes.html':
-            text = text.replace('<td>300</td><td>300</td><td>0</td>', '<td>300</td><td>0</td><td>−300</td>')
-            text = text.replace('<td>4 155</td><td>2 960</td><td>−1 195</td>', '<td>4 155</td><td>2 720</td><td>−1 495</td>')
         if path.name == 'index.html':
             text = update_homepage(text, schedule, bi, duration, POLICY)
         if path.name == 'library.html':
@@ -550,8 +541,6 @@ def main():
                 return '<p>'+bi('Новые темы получили не меньше времени изучения, чем до прежнего сокращения. Электроника — 120 ч, CAD — 160 ч, MCU — 120 ч, приводной стенд — 104 ч. Время сокращено в знакомой программной работе, повторной обработке данных и оформлении уже выполненных проверок.', 'New topics retain at least their pre-compression learning time. Electronics: 120 h; CAD: 160 h; MCU: 120 h; actuator rig: 104 h. Savings come from familiar coding, shared analysis and reviewing existing evidence.')+'</p>'
             if 'optional tail PCB' in plain.lower() or 'Опциональная плата хвоста не входит' in plain:
                 return '<p>'+bi(f'Опциональная плата хвоста не входит в 340 ч хвоста и {duration_text(core_minutes)} основной программы. Её 40–60 ч требуют отдельного пересчёта: общий CAP-резерв {duration_text(buffer_minutes)} предназначен для задержек и переделок, а не для необязательных задач.', f'The optional tail PCB is outside the tail’s 340 h and the {duration_text(core_minutes,"en")} core. Its 40–60 h require a separate reforecast: the shared {duration_text(buffer_minutes, "en")} CAP buffer is reserved for delays and rework, not optional scope.')+'</p>'
-            if path.name == 'changes.html' and ('Сохранены все часы проектов' in plain or 'All arm425' in plain):
-                return '<p>'+bi('Редакция 4.6: все 127 заданий пересмотрены под опыт учащегося. Новые темы получили 701 ч изучения вместо 525. Реализация — 1 235 ч, проверка — 664 ч. Три физических проекта и критерии приёмки сохранены; повторные отчёты и общая программная инфраструктура учтены один раз.', 'Revision 4.6: all 127 tasks were reviewed for the learner’s experience. Learning increases from 525 to 701 h; implementation is 1,235 h and verification 664 h. All three physical projects and acceptance criteria remain; shared software and repeated evidence reviews are counted once.')+'</p><p><a href="method.html#hour-review">'+bi('Проверка каждого задания →','Review every task →')+'</a></p>'
             if path.name in {'projects.html', 'method.html', 'growth.html', 'curriculum.html'}:
                 block = re.sub(r'425(?= (?:ч|h|hours)\b)', '406', block)
                 block = block.replace('arm’s 425 h', 'arm’s 406 h')
@@ -581,32 +570,6 @@ def main():
                 return block
             text = replace_elements(text, lambda t, a: t == 'tr', stage_summary_row)
             text = text.replace('<strong>2 600</strong>',f'<strong>{amount(core_minutes)}</strong>')
-        if path.name == 'changes.html':
-            def comparison(block, attrs):
-                if 'Revision 3' not in block or 'Mathematics and control' not in block:
-                    return block
-                groups = [
-                    ('Математика и управление','Mathematics and control',1200,['M02','M03','M08','D1','D2','M11','M10','M19']),
-                    ('ПО, ROS и ИИ','Software, ROS and AI',920,['M01','S1','S2','M13','M16','M17','M14','M18','M24']),
-                    ('Аппаратная база и три устройства','Hardware foundations and three devices',1655,['M04','M05','M06','M07','L1','M22','M23','A1','A2','A3','T1','T2','T3']),
-                    ('Общая приёмка','Shared acceptance',80,['G1','G2','G3','G4']),
-                ]
-                rows=[]
-                for ru,en,old,keys in groups:
-                    now=sum(by_id[k]['minutes'] for k in keys)
-                    rows.append('<tr><td>'+bi(ru,en)+f'</td><td>{old}</td><td>{amount(now)}</td><td>−{amount(old*60-now)}</td></tr>')
-                for ru,en,old,now in [('Основные работы','Core work',3855,core_minutes),('Резерв','Allowance',300,0),('Всего','Total',4155,core_minutes)]:
-                    rows.append('<tr><td>'+bi(ru,en)+f'</td><td>{old}</td><td>{amount(now)}</td><td>−{amount(old*60-now)}</td></tr>')
-                return '<table><thead><tr><th>'+bi('Часть','Part')+'</th><th>'+bi('Редакция 3, ч','Revision 3, h')+'</th><th>'+bi(f'Основная программа {START.year}, ч:мин',f'{START.year} core, h:min')+'</th><th>'+bi('Изменение','Change')+'</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'
-            text=replace_elements(text,lambda t,a:t=='table',comparison)
-            text=text.replace('Полный вывод уравнений динамики двухзвенного механизма 2R','Полный вывод пространственной многозвенной динамики').replace('Complete 2R dynamics derivation','Full spatial multibody dynamics derivation')
-            text=text.replace('SLAM/навигация, распределение сил через QP','SLAM/навигация, трёхмерное распределение сил через QP').replace('SLAM/navigation, force-QP/MPC/WBC','SLAM/navigation, 3D force-QP/MPC/WBC')
-            def revision_note(block,attrs):
-                if '701 ч изучения вместо 525' in block:
-                    cats = {c: sum(round(t[c] * 60) for it in estimate['items'].values() if it.get('track') not in {'reserve', 'capacity'} for t in it.get('tasks', [])) for c in ('learn', 'build', 'verify')}
-                    return '<p>'+bi(f'Редакция {VERSION}: ознакомление 2 января, учёба с понедельника 4 января, завершение {DEADLINE:%d.%m.%Y}. Изучение — {duration_text(cats["learn"])}, реализация — {duration_text(cats["build"])}, проверка — {duration_text(cats["verify"])}. План рассчитан на 40 ч в неделю без отпусков и параллельной работы; физические испытания сохранены.', f'Revision {VERSION}: orientation on 2 January, study from Monday 4 January, finish {DEADLINE.day} {EN_MONTHS[DEADLINE.month-1]} {DEADLINE.year}. Learning: {duration_text(cats["learn"], "en")}; implementation: {duration_text(cats["build"], "en")}; verification: {duration_text(cats["verify"], "en")}. The plan uses 40 h/week with no vacation or parallel work; physical trials remain.')+'</p>'
-                return block
-            text=replace_elements(text,lambda t,a:t=='p',revision_note)
         if path.name == 'method.html':
             groups = [
                 ('Математика, кинематика, управление и походка', 'Maths, kinematics, control and gait', ['M02','M03','M08','D1','D2','M11','M10','M20','M19']),

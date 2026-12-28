@@ -38,16 +38,11 @@ def main():
     detail += '</ul></div>'
     label = bi({'ru': 'Шестерёнки и редукторы · 6 ч внутри A1 →',
                 'en': 'Gears and gearboxes · 6 h within A1 →'})
-    note = '<div class="note"><h3>' + bi({
-        'ru': '16 октября 2026: устройство передач перед стендом M07',
-        'en': '16 October 2026: gear fundamentals before the M07 rig'}) + '</h3>'
-    note += f'<p>{bi(lesson["budget"])}</p><a href="curriculum.html#M07-gears">{label}</a></div>'
     outputs = {
         'curriculum.html': (detail, '<div class="reading-route" data-reading-stage="M07">'),
         'library.html': (
             f'<div class="note"><a href="curriculum.html#M07-gears">{label}</a></div>',
             '<main class="main">'),
-        'changes.html': (note, '<div class="note" data-optional-project="TAIL_PCB">'),
     }
     for month in gear_months:
         outputs[f'months/{month}.html'] = (

@@ -48,7 +48,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D3"
     },
     {
       "id": "D_STATS",
@@ -98,7 +99,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D4"
     },
     {
       "id": "D_KIN",
@@ -147,7 +149,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D5"
     },
     {
       "id": "D_DYN",
@@ -197,7 +200,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D6"
     },
     {
       "id": "D_FREQ",
@@ -247,7 +251,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D7"
     },
     {
       "id": "D_STATE",
@@ -301,7 +306,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D8"
     },
     {
       "id": "D_FORCE",
@@ -354,7 +360,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D9"
     },
     {
       "id": "D_MPC",
@@ -405,7 +412,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D10"
     },
     {
       "id": "D_IL",
@@ -489,7 +497,8 @@
       "physical_extension": {
         "ru": "После A3 проверить обратную связь суставов, запись команд оператора и синхронизацию камеры; при отсутствии этих интерфейсов сначала оценить доработку. Предобученную policy для ALOHA нельзя напрямую переносить на другую кинематику. Обучать на данных своей руки; выполнять команды через независимые пределы положения/скорости/рабочей зоны, watchdog и существующий STOP. Измерить задержку и поведение при устаревшем кадре или остановке процесса.",
         "en": "After A3, verify joint feedback, operator-command recording and camera synchronization; estimate interface work first if these are missing. An ALOHA-trained policy cannot be directly transferred to different kinematics. Train on the custom arm’s data; execute through independent position/velocity/workspace limits, watchdog and the existing STOP. Measure latency and stale-frame/process-stop behaviour."
-      }
+      },
+      "code": "D11"
     },
     {
       "id": "D_RL",
@@ -539,7 +548,8 @@
       "estimation_note": {
         "ru": "Отдельная грубая оценка после завершения основной программы и при повторном использовании инфраструктуры. Это не перенесённая автоматически старая сумма, не обязательство и не срок полного освоения области; пересчитать при выборе проекта.",
         "en": "A separate rough estimate assuming completed core and reused infrastructure. It is not an automatically transferred old total, a commitment or time to master the field; re-estimate when choosing a project."
-      }
+      },
+      "code": "D12"
     },
     {
       "id": "G-MULTILANGUAGE",
@@ -579,7 +589,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D13"
     },
     {
       "id": "G-ROS-PERFORMANCE",
@@ -617,7 +628,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D14"
     },
     {
       "id": "G-SIM-FIDELITY",
@@ -656,7 +668,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D15"
     },
     {
       "id": "G-ADV-VISION",
@@ -696,7 +709,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D16"
     },
     {
       "id": "G-CONTACT-ML",
@@ -736,7 +750,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D17"
     },
     {
       "id": "G-SLAM",
@@ -776,7 +791,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D18"
     },
     {
       "id": "G-NAVIGATION",
@@ -816,7 +832,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D19"
     },
     {
       "id": "G-SECURITY-HRI",
@@ -856,7 +873,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D20"
     },
     {
       "id": "G-ENGINEERING-EVIDENCE",
@@ -895,7 +913,8 @@
       "range_scope": {
         "ru": "Диапазон относится к одному выбранному примеру в ветке, а не ко всем исходным упражнениям сразу. Полный объём уточняется при выборе направления.",
         "en": "The range covers one selected example in the branch, not every original exercise at once. Re-estimate full scope when choosing a direction."
-      }
+      },
+      "code": "D21"
     },
     {
       "id": "D-H04-SPECTRUM",
@@ -914,7 +933,8 @@
       },
       "prerequisites": [
         "M04"
-      ]
+      ],
+      "code": "D22"
     },
     {
       "id": "D-H05-FEA",
@@ -933,7 +953,8 @@
       },
       "prerequisites": [
         "M05"
-      ]
+      ],
+      "code": "D23"
     },
     {
       "id": "D-H07-IDENTIFICATION",
@@ -953,7 +974,8 @@
       "prerequisites": [
         "M07",
         "P_SYSTEM_ID"
-      ]
+      ],
+      "code": "D24"
     }
   ],
   "not_in_core_hours": true
