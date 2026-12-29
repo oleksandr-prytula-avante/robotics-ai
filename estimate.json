@@ -617,8 +617,8 @@
             "M09 pp5–6,10"
           ],
           "result": {
-            "ru": "Для одной плоской 2R-цепи самостоятельно получены T и U, уравнения и M/C/g; заданы состояние, равновесие и локальная линеаризация. Энергия, знаки и единицы проверены; готовая библиотека служит независимым эталоном. Квазистатика сопоставлена с движением при ускорении.",
-            "en": "Independently derive T/U, equations and M/C/g for one planar 2R chain; define state, equilibrium and local linearization. Check energy, signs and units against an independent library; compare quasistatics with accelerated motion."
+            "ru": "Для одной плоской 2R-цепи вручную получены T и U, уравнения и M/h/g. На нескольких состояниях выполнена одна пара проверок: обратная динамика находит требуемый момент, прямая восстанавливает ускорение. Заданы равновесие и локальная линеаризация; энергия, знаки и единицы сверены с библиотечным эталоном. Квазистатика сопоставлена с движением при ускорении.",
+            "en": "Manually derive T/U, equations and M/h/g for one planar 2R chain. On several states, perform one inverse-dynamics calculation for required torque and recover acceleration with forward dynamics. Define equilibrium and local linearization; cross-check energy, signs and units against a library reference. Compare quasistatic and accelerated motion."
           },
           "phase": "dynamics_after_leg",
           "refs": [
@@ -628,8 +628,8 @@
         {
           "id": "M09-D",
           "title": {
-            "ru": "Опоры, сцепление и границы устойчивости",
-            "en": "Support, traction and stability limits"
+            "ru": "Опоры, сцепление, устойчивость и ударная нагрузка",
+            "en": "Support, traction, stability and impact loads"
           },
           "learn": 6,
           "build": 9,
@@ -638,17 +638,21 @@
           "source_refs": [
             "M09 pp6–7,10",
             "M19 p15",
-            "M23 p15"
+            "M23 p15",
+            "MIT 8.01SC / OpenStax University Physics Vol. 1",
+            "math-contact"
           ],
           "result": {
-            "ru": "Для реальной геометрии рассчитаны COM/запас статической устойчивости, нагрузки групп опор и ограничения по трению; трёх контактов недостаточно без невырожденности и допустимых реакций. Простой динамический контрпример отделён от гарантии.",
-            "en": "Actual geometry supplies COM/support margins, support-group loads and friction limits; three contacts require nondegenerate geometry and feasible reactions. A simple dynamic counterexample is distinguished from a guarantee."
+            "ru": "Для реальной геометрии вручную рассчитаны COM, запас устойчивости, реакции групп опор и пределы трения. На отдельном расчётном примере прыжка без сопротивления воздуха из z(t)=z₀+v_z₀t−gt²/2 найдены время полёта (в том числе при разной высоте старта и посадки), дальность и скорость перед касанием; по mΔv оценён импульс приземления. От средней силы не переходить к пиковой без длительности и модели контакта. Это расчёт и симуляция, не испытание физического робота прыжком. Три контакта допустимы только при невырожденной геометрии и выполнимых реакциях; динамический контрпример не выдаётся за гарантию устойчивости.",
+            "en": "Manually calculate COM, stability margin, support-group reactions and friction limits for the actual geometry. In a separate no-air-resistance jump example, use z(t)=z₀+v_z₀t−gt²/2 to find flight time (including different launch and landing heights), range and pre-impact speed; estimate landing impulse from mΔv. Do not infer peak force from mean force without a contact duration and model. This is calculation and simulation, not a physical robot jump test. Three contacts are acceptable only with nondegenerate geometry and feasible reactions; a dynamic counterexample is not a stability guarantee."
           },
           "phase": "load_before_leg",
           "refs": [
             "M09 pp6–7,10",
             "M19 p15",
-            "M23 p15"
+            "M23 p15",
+            "MIT 8.01SC / OpenStax University Physics Vol. 1",
+            "math-contact"
           ]
         },
         {
@@ -688,21 +692,21 @@
       },
       "deferred": [
         {
-          "ru": "Полный самостоятельный вывод M, h, g для механизма 2R, параллельные реализации методов Ньютона—Эйлера и Лагранжа, отдельные упражнения по прямой и обратной динамике — D_DYN.",
-          "en": "A full custom 2R M,h,g derivation, parallel Newton–Euler/Lagrange implementations and standalone forward/inverse-dynamics suite move to D_DYN."
+          "ru": "Полная вторая реализация динамики 2R методом Ньютона—Эйлера, систематическое сравнение с обязательным выводом Лагранжа, расширенный набор прямых/обратных динамических сценариев и дополнительные проверки — D_DYN. Базовые ручные расчёты 2R, нагрузок, контакта и прыжка остаются в ядре.",
+          "en": "A second full Newton–Euler implementation of 2R dynamics, systematic comparison with the required Lagrange derivation, an expanded forward/inverse dynamics suite and extra checks move to D_DYN. Foundational hand calculations for 2R, loads, contact and a jump remain in core."
         }
       ],
       "rationale": {
-        "ru": "98 ч не заменяют механику опытом Python: они сохраняют реальные расчёты и измерения, но используют проверенную библиотеку многозвенной динамики. Расчёт статических/ускорительных нагрузок закрывается до силовой сборки ноги; углублённый вывод не блокирует её.",
-        "en": "98 hours retain actual mechanics calculations and measurements while using a trusted multibody library. Static/acceleration load checks precede powered leg assembly; advanced derivation does not block it."
+        "ru": "Основная программа требует объяснимых ручных расчётов: свободных схем, равновесия, COM, реакций, трения, базовой 2R-динамики и отдельного расчётного примера полёта/приземления. Библиотека служит независимым эталоном, а не заменой вывода. Проверки нагрузок выполняются до силовой сборки ноги; второй формализм и расширенная серия моделей остаются углублением.",
+        "en": "The core requires explainable hand calculations: free-body diagrams, equilibrium, COM, reactions, friction, basic 2R dynamics and a separate flight/landing calculation. A library is an independent reference, not a substitute for derivation. Load checks precede powered leg assembly; a second formalism and an expanded model suite remain advanced work."
       },
       "gate": {
         "ru": "Рабочие нагрузка и ускорение укладываются в проверенные пределы; невязка физических измерений не скрыта подгонкой, потеря опоры и сцепления распознаются.",
         "en": "Working load and acceleration fit validated limits; held-out physical residuals are not hidden by fitting, and support/friction failures are recognised."
       },
       "core_reading": {
-        "ru": "Исходный M09, pp3–7: масса/COM/момент инерции, одна ось, энергия, смысл многозвенных M,h,g, контакт/трение/опора; pp7–8 — независимая проверка. M19 p15 и M23 p15 — ограниченные статический/динамический контрпримеры. Полный ручной 2R вывод — направление D_DYN.",
-        "en": "Original M09 pp3–7: mass/COM/inertia, one axis, energy, meaning of multibody M,h,g, contact/friction/support; pp7–8 cover independent validation. M19 p15 and M23 p15 provide bounded static/dynamic counterexamples. Full manual 2R derivation belongs to D_DYN."
+        "ru": "M02 даёт векторы, силы, моменты и простую динамику; M08 — FK, Якобиан и JᵀF. Обязательные M09 pp3–7 включают свободные схемы, инерцию, Ньютона—Эйлера, вывод Лагранжа и 2R M/h/g, прямую/обратную проверку, контакт, трение и удар; pp7–8 — независимую проверку. Добавлен расчёт баллистического полёта и импульса приземления. D_DYN оставлен для второй реализации Ньютона—Эйлера и расширенного сравнения методов.",
+        "en": "M02 supplies vectors, forces, moments and a simple dynamics example; M08 supplies FK, Jacobians and JᵀF. Required M09 pp3–7 cover free-body diagrams, inertia, Newton–Euler, a Lagrange derivation and 2R M/h/g, a forward/inverse check, contact, friction and impact; pp7–8 cover independent validation. A ballistic-flight and landing-impulse calculation is added. D_DYN is reserved for a second Newton–Euler implementation and broader method comparison."
       },
       "execution_segments": [
         {
@@ -5167,8 +5171,8 @@
         {
           "id": "M09-D",
           "title": {
-            "ru": "Опоры, сцепление и границы устойчивости",
-            "en": "Support, traction and stability limits"
+            "ru": "Опоры, сцепление, устойчивость и ударная нагрузка",
+            "en": "Support, traction, stability and impact loads"
           },
           "learn": 7,
           "build": 9,
@@ -5177,17 +5181,21 @@
           "source_refs": [
             "M09 pp6–7,10",
             "M19 p15",
-            "M23 p15"
+            "M23 p15",
+            "MIT 8.01SC / OpenStax University Physics Vol. 1",
+            "math-contact"
           ],
           "result": {
-            "ru": "Для реальной геометрии рассчитаны COM/запас статической устойчивости, нагрузки групп опор и ограничения по трению; трёх контактов недостаточно без невырожденности и допустимых реакций. Простой динамический контрпример отделён от гарантии.",
-            "en": "Actual geometry supplies COM/support margins, support-group loads and friction limits; three contacts require nondegenerate geometry and feasible reactions. A simple dynamic counterexample is distinguished from a guarantee."
+            "ru": "Для реальной геометрии вручную рассчитаны COM, запас устойчивости, реакции групп опор и пределы трения. На отдельном расчётном примере прыжка без сопротивления воздуха из z(t)=z₀+v_z₀t−gt²/2 найдены время полёта (в том числе при разной высоте старта и посадки), дальность и скорость перед касанием; по mΔv оценён импульс приземления. От средней силы не переходить к пиковой без длительности и модели контакта. Это расчёт и симуляция, не испытание физического робота прыжком. Три контакта допустимы только при невырожденной геометрии и выполнимых реакциях; динамический контрпример не выдаётся за гарантию устойчивости.",
+            "en": "Manually calculate COM, stability margin, support-group reactions and friction limits for the actual geometry. In a separate no-air-resistance jump example, use z(t)=z₀+v_z₀t−gt²/2 to find flight time (including different launch and landing heights), range and pre-impact speed; estimate landing impulse from mΔv. Do not infer peak force from mean force without a contact duration and model. This is calculation and simulation, not a physical robot jump test. Three contacts are acceptable only with nondegenerate geometry and feasible reactions; a dynamic counterexample is not a stability guarantee."
           },
           "phase": "load_before_leg",
           "refs": [
             "M09 pp6–7,10",
             "M19 p15",
-            "M23 p15"
+            "M23 p15",
+            "MIT 8.01SC / OpenStax University Physics Vol. 1",
+            "math-contact"
           ]
         }
       ],
@@ -5195,8 +5203,8 @@
       "track": "core",
       "parent": "M09",
       "gate": {
-        "ru": "До L1 зафиксированы масса, позы, опорная нагрузка и расчётные моменты; проверены геометрия опор, трение и запас. Физическая нагрузочная проверка выполняется далее в L1, динамические невязки — в D2.",
-        "en": "Before L1, record mass, poses, support loading and calculated torques; check support geometry, friction and margin. Physical load qualification follows in L1; dynamic residuals are checked in D2."
+        "ru": "До L1 зафиксированы масса, позы, опорная нагрузка и расчётные моменты; проверены геометрия опор, трение и запас. Отдельно вручную решён ограниченный пример полёта/приземления с оговорёнными допущениями; он не разрешает физические прыжки. Физическая нагрузочная проверка выполняется далее в L1, динамические невязки — в D2.",
+        "en": "Before L1, record mass, poses, support loading and calculated torques; check support geometry, friction and margin. Also solve a bounded flight/landing example by hand with explicit assumptions; this does not authorize physical jumps. Physical load qualification follows in L1; dynamic residuals are checked in D2."
       },
       "hours": 42,
       "learn": 14,
@@ -5249,8 +5257,8 @@
         {
           "id": "M09-C",
           "title": {
-            "ru": "Своя двухзвенная модель: энергия, состояние и библиотечный эталон",
-            "en": "Own two-link model: energy, state and library reference"
+            "ru": "Ручной расчёт двухзвенной модели: энергия, динамика и эталон",
+            "en": "Hand-calculated two-link model: energy, dynamics and reference"
           },
           "learn": 6,
           "build": 5,
@@ -5260,8 +5268,8 @@
             "M09 pp5–6,10"
           ],
           "result": {
-            "ru": "Для одной плоской 2R-цепи самостоятельно получены T и U, уравнения и M/C/g; заданы состояние, равновесие и локальная линеаризация. Энергия, знаки и единицы проверены; готовая библиотека служит независимым эталоном. Квазистатика сопоставлена с движением при ускорении.",
-            "en": "Independently derive T/U, equations and M/C/g for one planar 2R chain; define state, equilibrium and local linearization. Check energy, signs and units against an independent library; compare quasistatics with accelerated motion."
+            "ru": "Для одной плоской 2R-цепи вручную получены T и U, уравнения и M/h/g. На нескольких состояниях выполнена одна пара проверок: обратная динамика находит требуемый момент, прямая восстанавливает ускорение. Заданы равновесие и локальная линеаризация; энергия, знаки и единицы сверены с библиотечным эталоном. Квазистатика сопоставлена с движением при ускорении.",
+            "en": "Manually derive T/U, equations and M/h/g for one planar 2R chain. On several states, perform one inverse-dynamics calculation for required torque and recover acceleration with forward dynamics. Define equilibrium and local linearization; cross-check energy, signs and units against a library reference. Compare quasistatic and accelerated motion."
           },
           "phase": "dynamics_after_leg",
           "refs": [
@@ -5297,8 +5305,8 @@
       "track": "core",
       "parent": "M09",
       "gate": {
-        "ru": "Проверенная на отдельных измерениях динамическая модель объясняет нагрузку и допустимое ускорение; невязка, ограничения и область применимости записаны.",
-        "en": "A dynamics model validated on separate measurements explains loading and permissible acceleration; record residuals, limits and applicability."
+        "ru": "Ручной вывод ограниченной плоской 2R-модели, прямой/обратной пары расчётов и независимая проверка проходят; измеренные динамические невязки, ограничения и область применимости записаны.",
+        "en": "A hand-derived bounded planar 2R model, forward/inverse calculation pair and independent check pass; measured dynamic residuals, limits and applicability are recorded."
       },
       "hours": 54,
       "learn": 19,
@@ -6973,8 +6981,8 @@
             {
               "id": "M09-C",
               "title": {
-                "ru": "Своя двухзвенная модель: энергия, состояние и библиотечный эталон",
-                "en": "Own two-link model: energy, state and library reference"
+                "ru": "Ручной расчёт двухзвенной модели: энергия, динамика и эталон",
+                "en": "Hand-calculated two-link model: energy, dynamics and reference"
               },
               "learn": 6,
               "build": 7,
@@ -6984,16 +6992,16 @@
                 "M09 pp5–6,10"
               ],
               "result": {
-                "ru": "Для одной плоской 2R-цепи самостоятельно получены T и U, уравнения и M/C/g; заданы состояние, равновесие и локальная линеаризация. Энергия, знаки и единицы проверены; готовая библиотека служит независимым эталоном. Квазистатика сопоставлена с движением при ускорении.",
-                "en": "Independently derive T/U, equations and M/C/g for one planar 2R chain; define state, equilibrium and local linearization. Check energy, signs and units against an independent library; compare quasistatics with accelerated motion."
+                "ru": "Для одной плоской 2R-цепи вручную получены T и U, уравнения и M/h/g. На нескольких состояниях выполнена одна пара проверок: обратная динамика находит требуемый момент, прямая восстанавливает ускорение. Заданы равновесие и локальная линеаризация; энергия, знаки и единицы сверены с библиотечным эталоном. Квазистатика сопоставлена с движением при ускорении.",
+                "en": "Manually derive T/U, equations and M/h/g for one planar 2R chain. On several states, perform one inverse-dynamics calculation for required torque and recover acceleration with forward dynamics. Define equilibrium and local linearization; cross-check energy, signs and units against a library reference. Compare quasistatic and accelerated motion."
               },
               "phase": "dynamics_after_leg"
             },
             {
               "id": "M09-D",
               "title": {
-                "ru": "Опоры, сцепление и границы устойчивости",
-                "en": "Support, traction and stability limits"
+                "ru": "Опоры, сцепление, устойчивость и ударная нагрузка",
+                "en": "Support, traction, stability and impact loads"
               },
               "learn": 6,
               "build": 9,
@@ -7002,11 +7010,13 @@
               "source_refs": [
                 "M09 pp6–7,10",
                 "M19 p15",
-                "M23 p15"
+                "M23 p15",
+                "MIT 8.01SC / OpenStax University Physics Vol. 1",
+                "math-contact"
               ],
               "result": {
-                "ru": "Для реальной геометрии рассчитаны COM/запас статической устойчивости, нагрузки групп опор и ограничения по трению; трёх контактов недостаточно без невырожденности и допустимых реакций. Простой динамический контрпример отделён от гарантии.",
-                "en": "Actual geometry supplies COM/support margins, support-group loads and friction limits; three contacts require nondegenerate geometry and feasible reactions. A simple dynamic counterexample is distinguished from a guarantee."
+                "ru": "Для реальной геометрии вручную рассчитаны COM, запас устойчивости, реакции групп опор и пределы трения. На отдельном расчётном примере прыжка без сопротивления воздуха из z(t)=z₀+v_z₀t−gt²/2 найдены время полёта (в том числе при разной высоте старта и посадки), дальность и скорость перед касанием; по mΔv оценён импульс приземления. От средней силы не переходить к пиковой без длительности и модели контакта. Это расчёт и симуляция, не испытание физического робота прыжком. Три контакта допустимы только при невырожденной геометрии и выполнимых реакциях; динамический контрпример не выдаётся за гарантию устойчивости.",
+                "en": "Manually calculate COM, stability margin, support-group reactions and friction limits for the actual geometry. In a separate no-air-resistance jump example, use z(t)=z₀+v_z₀t−gt²/2 to find flight time (including different launch and landing heights), range and pre-impact speed; estimate landing impulse from mΔv. Do not infer peak force from mean force without a contact duration and model. This is calculation and simulation, not a physical robot jump test. Three contacts are acceptable only with nondegenerate geometry and feasible reactions; a dynamic counterexample is not a stability guarantee."
               },
               "phase": "load_before_leg"
             },
@@ -7038,26 +7048,26 @@
           ],
           "hours": 98,
           "kept": {
-            "ru": "Статические и динамические нагрузки, энергия, контакты, сцепление, ограничения модели и физическая проверка обязательны.",
-            "en": "Static/dynamic loads, energy, contact, traction, model limits and physical validation remain compulsory."
+            "ru": "Свободные схемы, равновесие, нагрузки, энергия, контакт/трение, ограниченная 2R-динамика, расчёт полёта/приземления, ограничения модели и физическая валидация обязательны.",
+            "en": "Free-body diagrams, equilibrium, loads, energy, contact/friction, bounded 2R dynamics, a flight/landing calculation, model limits and physical validation remain compulsory."
           },
           "deferred": [
             {
-              "ru": "Полный самостоятельный вывод M, h, g для механизма 2R, параллельные реализации методов Ньютона—Эйлера и Лагранжа, отдельные упражнения по прямой и обратной динамике — D_DYN.",
-              "en": "A full custom 2R M,h,g derivation, parallel Newton–Euler/Lagrange implementations and standalone forward/inverse-dynamics suite move to D_DYN."
+              "ru": "В D_DYN перенесены независимая вторая реализация 2R методом Ньютона—Эйлера, систематическое сравнение с обязательным выводом Лагранжа и расширенный набор сценариев/проверок прямой и обратной динамики.",
+              "en": "D_DYN adds an independent second 2R implementation using Newton–Euler, systematic comparison with the required Lagrange derivation, and expanded forward/inverse dynamics scenarios and checks."
             }
           ],
           "rationale": {
-            "ru": "98 ч не заменяют механику опытом Python: они сохраняют реальные расчёты и измерения, но используют проверенную библиотеку многозвенной динамики. Расчёт статических/ускорительных нагрузок закрывается до силовой сборки ноги; углублённый вывод не блокирует её.",
-            "en": "98 hours retain actual mechanics calculations and measurements while using a trusted multibody library. Static/acceleration load checks precede powered leg assembly; advanced derivation does not block it."
+            "ru": "98 ч сохраняют обязательные ручные расчёты и измерения. Библиотека многозвенной динамики служит независимой проверкой, а не заменой базового вывода 2R. Расчёт нагрузок закрывается до силовой сборки ноги; расширенная вторая реализация не блокирует её.",
+            "en": "The 98 h retain required hand calculations and measurements. A multibody library is an independent check, not a substitute for the foundational 2R derivation. Load calculations precede powered leg assembly; the expanded second implementation does not block it."
           },
           "gate": {
             "ru": "Рабочие нагрузка и ускорение укладываются в проверенные пределы; невязка физических измерений не скрыта подгонкой, потеря опоры и сцепления распознаются.",
             "en": "Working load and acceleration fit validated limits; held-out physical residuals are not hidden by fitting, and support/friction failures are recognised."
           },
           "core_reading": {
-            "ru": "Исходный M09, pp3–7: масса/COM/момент инерции, одна ось, энергия, смысл многозвенных M,h,g, контакт/трение/опора; pp7–8 — независимая проверка. M19 p15 и M23 p15 — ограниченные статический/динамический контрпримеры. Полный ручной 2R вывод — направление D_DYN.",
-            "en": "Original M09 pp3–7: mass/COM/inertia, one axis, energy, meaning of multibody M,h,g, contact/friction/support; pp7–8 cover independent validation. M19 p15 and M23 p15 provide bounded static/dynamic counterexamples. Full manual 2R derivation belongs to D_DYN."
+            "ru": "M02 даёт силы, моменты и простую динамику; M08 — FK, Якобиан и JᵀF. Обязательные M09 pp3–7 включают свободные схемы, инерцию, Ньютона—Эйлера, вывод Лагранжа и 2R M/h/g, прямую/обратную проверку, контакт, трение и удар; pp7–8 — независимую проверку. Добавлен расчёт баллистического полёта и импульса приземления. D_DYN оставлен для второй реализации Ньютона—Эйлера и расширенного сравнения методов.",
+            "en": "M02 supplies forces, moments and simple dynamics; M08 supplies FK, Jacobians and JᵀF. Required M09 pp3–7 cover free-body diagrams, inertia, Newton–Euler, a Lagrange derivation and 2R M/h/g, a forward/inverse check, contact, friction and impact; pp7–8 cover independent validation. A ballistic-flight and landing-impulse calculation is added. D_DYN is reserved for a second Newton–Euler implementation and broader method comparison."
           },
           "execution_segments": [
             {
@@ -8530,8 +8540,8 @@
             "D_DYN"
           ],
           "explanation": {
-            "ru": "Физический смысл и независимая сверка с библиотекой входят в основную программу; полный собственный вывод M, h, g изучается отдельно.",
-            "en": "Physical meaning and library cross-check remain core; full custom M,h,g derivation is separate."
+            "ru": "Ограниченный ручной вывод 2R через энергию/Лагранжа, M/h/g и одна прямая/обратная проверка обязательны в M09-C. В D_DYN остаются независимый второй вывод методом Ньютона—Эйлера, более широкая серия сценариев и систематическое сравнение методов.",
+            "en": "A bounded hand derivation of 2R dynamics from energy/Lagrange, M/h/g and one forward/inverse check are compulsory in M09-C. D_DYN adds an independent Newton–Euler derivation, a broader scenario suite and systematic method comparison."
           }
         },
         {

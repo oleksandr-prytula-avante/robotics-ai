@@ -160,8 +160,8 @@
       },
       "themes": [
         {
-          "ru": "Матрица инерции M и векторы h, g для двухзвенной модели 2R; методы Ньютона—Эйлера и Лагранжа, прямая и обратная динамика, энергия.",
-          "en": "2R M,h,g, Newton–Euler/Lagrange, forward/inverse dynamics and energy."
+          "ru": "Независимая реализация метода Ньютона—Эйлера для уже изученной 2R-модели; систематическое сравнение с выводом Лагранжа из ядра, расширенные сценарии прямой/обратной динамики и энергетические проверки.",
+          "en": "An independent Newton–Euler implementation for the core 2R model; systematic comparison with the core Lagrange derivation, expanded forward/inverse dynamics scenarios and energy checks."
         }
       ],
       "prerequisites": [
@@ -173,12 +173,12 @@
         "en": "Start after passing the listed core gates and choosing this direction."
       },
       "results": {
-        "ru": "Самостоятельно выведенная модель 2R согласуется с эталонной библиотечной реализацией по силам и энергии и проверена на фиксированном наборе примеров.",
-        "en": "A custom 2R derivation agrees with a library reference on forces/energy and passes fixed examples."
+        "ru": "Независимая реализация Ньютона—Эйлера согласуется с обязательной моделью 2R, выведенной через энергию/Лагранжа; несколько прямых и обратных сценариев проходят библиоточную, энергетическую и размерностную проверки.",
+        "en": "An independent Newton–Euler implementation agrees with the required energy/Lagrange 2R model; multiple forward/inverse scenarios pass library, energy and dimensional checks."
       },
       "outcome": {
-        "ru": "Самостоятельно выведенная модель 2R согласуется с эталонной библиотечной реализацией по силам и энергии и проверена на фиксированном наборе примеров.",
-        "en": "A custom 2R derivation agrees with a library reference on forces/energy and passes fixed examples."
+        "ru": "Независимая реализация Ньютона—Эйлера согласуется с обязательной моделью 2R, выведенной через энергию/Лагранжа; несколько прямых и обратных сценариев проходят библиоточную, энергетическую и размерностную проверки.",
+        "en": "An independent Newton–Euler implementation agrees with the required energy/Lagrange 2R model; multiple forward/inverse scenarios pass library, energy and dimensional checks."
       },
       "original_refs": [
         "M09 tasks3–7,11–12,pp4–8"
@@ -192,8 +192,8 @@
         "high": 70,
         "unit": "hours",
         "basis": {
-          "ru": "15–25 ч вывода, 15–30 кода и 10–15 независимой сверки; параметры/измерения основной программы уже доступны.",
-          "en": "15–25 hours derivation, 15–30 code and 10–15 independent checks, with core parameters/measurements already available."
+          "ru": "10–15 ч независимого вывода методом Ньютона—Эйлера; 15–30 ч второй реализации и расширенных прямых/обратных сценариев; 15–25 ч независимой, энергетической и размерностной сверки. Параметры/измерения основной программы уже доступны.",
+          "en": "10–15 h for an independent Newton–Euler derivation; 15–30 h for a second implementation and expanded forward/inverse scenarios; 15–25 h for independent, energy and dimensional checks. Core parameters/measurements are already available."
         }
       },
       "not_in_core_total": true,

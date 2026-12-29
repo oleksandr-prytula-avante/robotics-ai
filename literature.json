@@ -1893,6 +1893,7 @@
       },
       "url": "https://underactuated.mit.edu/multibody.html",
       "stages": [
+        "D1",
         "D2",
         "M13",
         "M19"
@@ -4544,6 +4545,13 @@
           }
         },
         {
+          "ref": "math-contact",
+          "selection": {
+            "ru": "The Dynamics of Contact и Compliant Contact Models: разбор силы и импульса, трения и ограничений контактной модели. Для M09-D сопоставить с ручной оценкой импульса приземления; прыжок остаётся расчётным/симуляционным примером.",
+            "en": "The Dynamics of Contact and Compliant Contact Models: interpret force/impulse, friction and contact-model limits. For M09-D, connect this to a hand calculation of landing impulse; the jump remains an analytical/simulation example."
+          }
+        },
+        {
           "ref": "H-SLOCUM",
           "selection": {
             "ru": "Выбранная опора вала, передача нагрузки и крепление. Использовать уже знакомые разделы, проверить один реальный узел.",
@@ -4574,15 +4582,16 @@
           "hours": 7,
           "sources": [
             "math-modern-robotics",
+            "math-contact",
             "H-SLOCUM"
           ],
           "focus": {
-            "ru": "Опоры, сцепление и границы устойчивости",
-            "en": "Support, traction and stability limits"
+            "ru": "Опоры, сцепление, устойчивость и ударная нагрузка",
+            "en": "Support, traction, stability and impact loads"
           },
           "mastery_check": {
-            "ru": "Для реальной геометрии рассчитаны COM/запас статической устойчивости, нагрузки групп опор и ограничения по трению; трёх контактов недостаточно без невырожденности и допустимых реакций. Простой динамический контрпример отделён от гарантии.",
-            "en": "Actual geometry supplies COM/support margins, support-group loads and friction limits; three contacts require nondegenerate geometry and feasible reactions. A simple dynamic counterexample is distinguished from a guarantee."
+            "ru": "Для реальной геометрии вручную рассчитаны COM, запас устойчивости, реакции групп опор и пределы трения. На отдельном расчётном примере прыжка без сопротивления воздуха из z(t)=z₀+v_z₀t−gt²/2 найдены время полёта (в том числе при разной высоте старта и посадки), дальность и скорость перед касанием; по mΔv оценён импульс приземления. От средней силы не переходить к пиковой без длительности и модели контакта. Это расчёт и симуляция, не испытание физического робота прыжком. Три контакта допустимы только при невырожденной геометрии и выполнимых реакциях; динамический контрпример не выдаётся за гарантию устойчивости.",
+            "en": "Manually calculate COM, stability margin, support-group reactions and friction limits for the actual geometry. In a separate no-air-resistance jump example, use z(t)=z₀+v_z₀t−gt²/2 to find flight time (including different launch and landing heights), range and pre-impact speed; estimate landing impulse from mΔv. Do not infer peak force from mean force without a contact duration and model. This is calculation and simulation, not a physical robot jump test. Three contacts are acceptable only with nondegenerate geometry and feasible reactions; a dynamic counterexample is not a stability guarantee."
           }
         }
       ],
@@ -4943,12 +4952,12 @@
             "math-modern-robotics"
           ],
           "focus": {
-            "ru": "Своя 2R-динамика через T−U; матрица инерции, связь звеньев и гравитация; независимый библиотечный эталон.",
-            "en": "Own 2R dynamics from T−U; inertia matrix, link coupling and gravity; independent library reference."
+            "ru": "Своя 2R-динамика через T−U; M/h/g, одна пара прямого/обратного расчёта и независимый библиотечный эталон.",
+            "en": "Own 2R dynamics from T−U; M/h/g, one forward/inverse calculation pair and an independent library reference."
           },
           "mastery_check": {
-            "ru": "Для одной плоской 2R-цепи самостоятельно получены T и U, уравнения и M/C/g; заданы состояние, равновесие и локальная линеаризация. Энергия, знаки и единицы проверены; готовая библиотека служит независимым эталоном. Квазистатика сопоставлена с движением при ускорении.",
-            "en": "Independently derive T/U, equations and M/C/g for one planar 2R chain; define state, equilibrium and local linearization. Check energy, signs and units against an independent library; compare quasistatics with accelerated motion."
+            "ru": "Для одной плоской 2R-цепи вручную получены T и U, уравнения и M/h/g. На нескольких состояниях выполнена одна пара проверок: обратная динамика находит требуемый момент, прямая восстанавливает ускорение. Заданы равновесие и локальная линеаризация; энергия, знаки и единицы сверены с библиотечным эталоном. Квазистатика сопоставлена с движением при ускорении.",
+            "en": "Manually derive T/U, equations and M/h/g for one planar 2R chain. On several states, perform one inverse-dynamics calculation for required torque and recover acceleration with forward dynamics. Define equilibrium and local linearization; cross-check energy, signs and units against a library reference. Compare quasistatic and accelerated motion."
           }
         },
         {

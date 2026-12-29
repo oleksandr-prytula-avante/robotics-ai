@@ -49,14 +49,15 @@
         "en": "Loads → design → measurement"
       },
       "mastery_check": {
-        "ru": "Момент и прогиб из массы/вылета сопоставлены с нагрузочным опытом.",
-        "en": "Compare moment/sag from mass/reach with a load test."
+        "ru": "Схема сил, момент, COM и реакции опор рассчитаны и сверены с нагрузочным опытом; простая траектория полёта и импульс приземления посчитаны с явными допущениями.",
+        "en": "Check a free-body diagram, moment, COM and support reactions against a load test; calculate a simple flight path and landing impulse with explicit assumptions."
       }
     },
     {
       "id": "dynamics",
       "stages": [
         "M07",
+        "D1",
         "D2"
       ],
       "sources": [
@@ -69,8 +70,8 @@
         "en": "Model → energy → state"
       },
       "mastery_check": {
-        "ru": "Своя 2R-модель, равновесие и линеаризация; объяснить M/C/g.",
-        "en": "Own 2R model, equilibrium and linearization; explain M/C/g."
+        "ru": "Самостоятельно вывести M/h/g для плоской 2R-модели, выполнить одну пару прямого/обратного расчёта и объяснить оценки времени полёта и импульса приземления.",
+        "en": "Derive M/h/g for a planar 2R model, complete one forward/inverse calculation pair, and explain flight-time and landing-impulse estimates."
       }
     },
     {

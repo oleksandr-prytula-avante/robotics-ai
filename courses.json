@@ -633,8 +633,8 @@
       ],
       "status": "partial",
       "note": {
-        "ru": "Повторить момент и плечо силы. Собственный расчёт на худшую позу и нагрузку обязателен.",
-        "en": "Review torque and moment arms. Calculate the worst pose and load for your design."
+        "ru": "Обязательны свободная схема, равновесие, момент, COM, реакции опор и худшая расчётная поза; прыжок разбирается расчётно, не физическим испытанием.",
+        "en": "Free-body diagrams, equilibrium, moments, COM, support reactions and the worst load pose are compulsory; the jump is calculated, not physically tested."
       },
       "title": {
         "ru": "Статика и нагрузки до первой ноги",
@@ -716,8 +716,8 @@
       ],
       "status": "partial",
       "note": {
-        "ru": "Control — базовая модель; dynamics — необязательное объяснение вывода. Сравнить прогноз и измерения своей системы.",
-        "en": "Control provides the basic model; dynamics is an optional derivation aid. Compare prediction with measured behaviour."
+        "ru": "Ручной вывод одной плоской 2R-модели, один расчёт прямой/обратной динамики и базовый расчёт полёта/импульса приземления обязательны в ядре. Udemy dynamics — только дополнительное объяснение; D_DYN добавляет независимый вывод Ньютона—Эйлера и расширенные проверки.",
+        "en": "A hand-derived planar 2R model, one forward/inverse dynamics calculation and a basic flight/landing-impulse calculation are compulsory in core. The Udemy dynamics course is supplementary; D_DYN adds an independent Newton–Euler derivation and expanded checks."
       },
       "title": {
         "ru": "Динамика и проверка на готовом стенде",
@@ -1529,16 +1529,19 @@
         "en": "Physics and laboratory work"
       },
       "stages": [
+        "M02",
         "M04",
-        "M07"
+        "M07",
+        "D1",
+        "D2"
       ],
       "watch": [
         {
           "title": "MIT 8.01SC Classical Mechanics",
           "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
           "selection": {
-            "ru": "Законы Ньютона, энергия, импульс, вращение и колебания.",
-            "en": "Newton’s laws, energy, momentum, rotation and oscillations."
+            "ru": "Выбранные темы: движение снаряда, законы Ньютона, энергия и импульс; применить к баллистическому расчёту полёта и оценке импульса приземления.",
+            "en": "Selected topics: projectile motion, Newton’s laws, energy and momentum; apply them to ballistic flight and a landing-impulse estimate."
           }
         },
         {
@@ -1555,8 +1558,8 @@
           "title": "OpenStax University Physics, Vol. 1",
           "url": "https://openstax.org/details/books/university-physics-volume-1",
           "selection": {
-            "ru": "Механика, вращение, колебания. Решить расчётные задачи перед опытами.",
-            "en": "Mechanics, rotation and oscillations. Solve problems before lab work."
+            "ru": "Тома/главы по движению в двух измерениях, движению снаряда и линейному импульсу; решить расчётные задачи полёта и удара до лабораторных работ.",
+            "en": "Selected chapters on two-dimensional/projectile motion and linear momentum; solve flight and impact problems before lab work."
           }
         },
         {
@@ -1580,7 +1583,9 @@
       },
       "stages": [
         "M05",
-        "M07"
+        "M07",
+        "D1",
+        "D2"
       ],
       "watch": [
         {

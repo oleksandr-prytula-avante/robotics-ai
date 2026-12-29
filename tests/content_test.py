@@ -276,6 +276,47 @@ class ContentTests(unittest.TestCase):
         self.assertIn('КАТАЛОГ 4.9 · 26.12.2026', library)
         self.assertIn('не подтверждает текущий каталог', library)
 
+    def test_foundational_mechanics_is_core_and_jump_is_analytical(self):
+        estimates = self.estimate['items']
+        mechanics = estimates['D2']['tasks']
+        planar = next(task for task in mechanics if task['id'] == 'M09-C')
+        support = next(task for task in estimates['D1']['tasks'] if task['id'] == 'M09-D')
+        planar_text = ' '.join(planar['result'].values())
+        support_text = ' '.join(support['result'].values())
+        self.assertIn('M/h/g', planar_text)
+        self.assertIn('forward dynamics', planar_text)
+        self.assertIn('обратная динамика', planar_text)
+        self.assertIn('z(t)=z₀+v_z₀t−gt²/2', support_text)
+        self.assertIn('mΔv', support_text)
+        self.assertIn('not a physical robot jump test', support_text)
+        self.assertIn('не испытание физического робота прыжком', support_text)
+
+        growth = read_json('development-map.json')
+        dyn = next(row for row in growth['tracks'] if row['id'] == 'D_DYN')
+        dyn_text = json.dumps(dyn, ensure_ascii=False)
+        self.assertIn('Newton–Euler', dyn_text)
+        self.assertIn('Lagrange', dyn_text)
+        estimate_text = json.dumps(self.estimate, ensure_ascii=False)
+        self.assertIn('Foundational hand calculations for 2R, loads, contact and a jump remain in core.', estimate_text)
+        curriculum = (ROOT / 'curriculum.html').read_text()
+        report = next(row for row in self.estimate['reports']['math']['rows'] if row['id'] == 'M09')
+        for language in ('ru', 'en'):
+            self.assertIn(html.escape(report['kept'][language]), curriculum)
+            self.assertIn(html.escape(report['rationale'][language]), curriculum)
+            self.assertIn(html.escape(report['deferred'][0][language]), curriculum)
+        for stage in ('D1', 'D2'):
+            for value in self.estimate['items'][stage]['gate'].values():
+                self.assertIn(html.escape(value), curriculum)
+        self.assertNotIn('Full custom 2R M,h,g derivation', curriculum)
+        self.assertNotIn('Полный самостоятельный вывод M, h, g', curriculum)
+
+        courses = read_json('courses.json')
+        physics = next(row for row in courses['academic_route'] if row['title']['en'] == 'Physics and laboratory work')
+        self.assertTrue({'D1', 'D2'} <= set(physics['stages']))
+        statics = next(row for row in courses['academic_route'] if row['title']['en'] == 'Engineering mechanics and strength of materials')
+        self.assertTrue({'D1', 'D2'} <= set(statics['stages']))
+        self.assertEqual(self.schedule['buffer_minutes'], 17460)
+
     def test_inspection_extension_follows_current_g4_calendar(self):
         plan = read_json('inspection-plan.json')
         schedule = self.schedule
